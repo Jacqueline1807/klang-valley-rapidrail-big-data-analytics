@@ -1,5 +1,3 @@
-[200~# RailAnalytics
-
 ## Project Title
 
 **Spatiotemporal Analysis and Prediction of Urban Rail Travel Demand
