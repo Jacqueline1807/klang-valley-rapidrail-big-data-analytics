@@ -648,6 +648,16 @@ over time. Exact reproduction of the submitted dataset
 requires the original source snapshots used during
 project development.
 
+### Supplementary Input Files
+
+The required manual workbooks and collected disruption JSON
+files are submitted separately in
+`RapidRailAnalytics_Required_Inputs.zip`.
+
+Extract the ZIP into the project root directory to restore
+the required input folder structure before rebuilding the
+data engineering pipeline.
+
 ## 15. AI Assistance
 
 AI-assisted code is acknowledged in the relevant script comments.
