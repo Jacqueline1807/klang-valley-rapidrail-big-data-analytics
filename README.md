@@ -98,20 +98,30 @@ https://developer.data.gov.my/realtime-api/gtfs-static.en
 
 ### 3.6 Rapid KL Facebook Announcements
 
-Transport disruption announcements were collected from the official
-Rapid KL Facebook page and stored as JSON files.
+Transport disruption announcements were collected from the official [Rapid KL Facebook page](https://www.facebook.com/myrapid) using keyword-based searches and JavaScript executed through the browser's Developer Tools (DevTools) Console.
 
-The collected announcements underwent manual verification, text
-normalization, date extraction, deduplication, evidence screening
-and geographical entity extraction.
+Three Malay search keywords were used:
 
-Required inputs:
+- `kemaskini` — service updates
+- `gangguan` — service disruptions
+- `kelewatan` — service delays
 
-    01_data/raw/disruption_raw/
-    01_data/manual/disruption_manual_verification (done).xlsx
+Searches were conducted separately for each year from 2023 to 2026. A JavaScript-based collection mechanism using `MutationObserver` captured dynamically loaded posts as the search results were scrolled. The collected records were exported into separate JSON files according to their search year and keyword.
 
-The project combines structured datasets, semi-structured JSON
-records and unstructured announcement text.
+A total of **1,566 raw records across 12 JSON files** were collected.
+
+The collected announcements were imported into R for preprocessing and manual verification, including recovery of missing publication dates, source URLs and incomplete announcement text. Subsequent processing involved text normalization, date extraction, deduplication, evidence screening, disruption classification and geographical entity extraction.
+
+As the collection relied on Facebook search results rather than a complete historical archive, the collected announcements may not represent every transport disruption that occurred during the study period.
+
+**Required inputs:**
+
+- `01_data/raw/disruption_raw/`
+- `01_data/manual/disruption_manual_verification (done).xlsx`
+
+These supplementary inputs are provided separately in `RapidRail_Required_Inputs.zip`.
+
+The project combines structured datasets, semi-structured JSON records and unstructured announcement text.
 
 ## 4. Technologies and Tools
 
