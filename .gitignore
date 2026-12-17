@@ -1,0 +1,36 @@
+.Rproj.user
+.Rhistory
+.RData
+.Ruserdata
+# Temporary files
+.RDataTmp
+derby.log
+/logs/
+/Claude outputs/
+
+# Raw, manual and intermediate data
+/01_data/raw/
+/01_data/manual/
+/01_data/intermediate/
+
+# Keep only the final analytical dataset
+/01_data/processed/*
+!/01_data/processed/rapidrail_integrated_station_daily_2023_2026.parquet
+
+# Keep the final predictor groups
+/01_data/reference/*
+!/01_data/reference/rapidrail_integrated_predictor_groups.rds
+
+# Processing logs and intermediate audits
+/03_outputs/logs/
+/03_outputs/audit/*
+!/03_outputs/audit/rapidrail_final_integration_audit.rds
+
+# Credentials
+.Renviron
+.env
+.env.*
+# Extra scripts and nested project
+/00_setup.R
+/02_code/preprocessing/16_rapidrail_aggregation.R
+/02_code/preprocessing/BDA/
