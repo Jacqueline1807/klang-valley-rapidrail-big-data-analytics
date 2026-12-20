@@ -1,0 +1,20 @@
+"finding","specification","model","term","estimate_pct","lower_pct","upper_pct","p_value"
+"Weekend","Main: eligible, log FE","calendar_model","is_weekend",-35.982660400142,-38.8799840519816,-32.9479924722367,1.98306759375052e-43
+"Weekend","All operational rows","calendar_model_operational","is_weekend",-35.8199282015479,-38.71253256077,-32.7908006618357,2.33576619851319e-43
+"Weekend","Poisson PML","poisson_calendar_model","is_weekend",-30.9229493478998,-36.0210135855896,-25.4186539329409,3.15484354954832e-21
+"Holiday","Main: any-region holiday","calendar_model","holiday_any_region",-32.680203874984,-36.9699532444763,-28.0984993095128,7.08497556327087e-24
+"Holiday","All-region holiday","holiday_sensitivity_model","holiday_all_regions",-33.6445635912449,-38.018405466534,-28.9620737553148,6.65838023511388e-24
+"Holiday","All operational rows","calendar_model_operational","holiday_any_region",-32.5569388367174,-36.8336304805513,-27.9906929323555,6.86717831213041e-24
+"Holiday","Poisson PML","poisson_calendar_model","holiday_any_region",-25.9317557076722,-32.2391361017561,-19.0372658060203,3.83019918513685e-11
+"Primary report","Main: station + month FE","primary_report_model","primary_reportTRUE",-2.9033173197198,-5.72829513891535,0.00631474107144481,0.0504862754749208
+"Primary report","Station + exact-date FE","primary_date_fe_model","primary_reportTRUE",-2.38204650398605,-5.64458944884653,0.993305938548006,0.163289660890622
+"Primary report","Any report (broader definition)","any_report_model","any_reportTRUE",-2.5638148084087,-5.26028189385852,0.209398702809094,0.0694645457756566
+"Primary report","Poisson PML","poisson_sensitivity_model","primary_reportTRUE",-0.582942162721478,-2.00705494787006,0.86186698198385,0.427079174283245
+"Primary report","Drop 10 most-exposed stations","primary_model_drop_top","primary_reportTRUE",-3.42920186001774,-6.50896537976343,-0.247985368058368,0.0350290525822258
+"Rail exposure","Local issue candidate","local_exposure_model","local_issue_exposureTRUE",-0.193573901155486,-7.52755576095845,7.72206544983347,0.960082553073509
+"Rail exposure","Station mention","station_mention_model","station_mention_exposureTRUE",-5.78123035239924,-11.6938121797976,0.52723113789277,0.0714567227639569
+"Rail exposure","Line report","line_report_model","line_report_exposureTRUE",-2.55701970455886,-5.9240240766068,0.930490655655736,0.147733845793577
+"Bus exposure","Combined indicator (model D)","multimodal_model","bus_exposureTRUE",2.65950982029348,-2.91104804337072,8.54968298814074,0.354289110267519
+"Bus exposure","Individual: bus_stop_proximity","retro_bus_stop_proximity_primary_other_report_count","exposedTRUE",-4.91474540462936,-13.1519420553439,4.10371694468934,0.273752346007292
+"Bus exposure","Individual: bus_route_proximity","retro_bus_route_proximity_primary_other_report_count","exposedTRUE",-0.16368832770921,-5.75371506211114,5.75789947471701,0.955301415348555
+"Bus exposure","Individual: bus_route_historical","retro_bus_route_historical_primary_other_report_count","exposedTRUE",-7.99550765327025,-26.6247070696016,15.3634455675554,0.468115221067151

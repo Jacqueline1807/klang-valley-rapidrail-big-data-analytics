@@ -1,0 +1,15 @@
+"day_of_week","weekday_name","holiday_status","observations","mean_ridership","approx_median"
+1,"Monday","Non-holiday",25108,4024.77290106739,2939
+1,"Monday","Public holiday",3601,2626.40155512358,1585
+2,"Tuesday","Non-holiday",27544,4158.15999854778,3017
+2,"Tuesday","Public holiday",1165,2663.24377682403,1691
+3,"Wednesday","Non-holiday",26814,4255.34243305736,3080
+3,"Wednesday","Public holiday",1895,2972.82691292876,1798
+4,"Thursday","Non-holiday",26522,4178.90456979112,3032
+4,"Thursday","Public holiday",2044,2905.87279843444,1743
+5,"Friday","Non-holiday",27836,4179.24392872539,2990
+5,"Friday","Public holiday",730,2777.82191780822,1734
+6,"Saturday","Non-holiday",27272,2996.56226166031,1994
+6,"Saturday","Public holiday",1314,2900.9596651446,1714
+7,"Sunday","Non-holiday",27172,2635.70771382305,1681
+7,"Sunday","Public holiday",1537,2983.04879635654,1725

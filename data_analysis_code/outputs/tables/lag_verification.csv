@@ -1,0 +1,5 @@
+"lag_variable","stored_non_missing","stored_missing","mismatches","missing_but_reference_exists"
+"ridership_lag_1d",200388,20728,0,20542
+"ridership_lag_7d",199392,21724,0,20422
+"ridership_lag_14d",198230,22886,0,20282
+"ridership_lag_28d",195906,25210,0,20002

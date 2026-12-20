@@ -1,0 +1,5 @@
+"feature","lag_days","nonmissing_values","missing_values","missing_in_eligible_rows","exact_calendar_validation"
+"ridership_lag_1d",1,200388,20728,166,TRUE
+"ridership_lag_7d",7,199392,21724,1162,TRUE
+"ridership_lag_14d",14,198230,22886,2324,TRUE
+"ridership_lag_28d",28,195906,25210,4648,TRUE

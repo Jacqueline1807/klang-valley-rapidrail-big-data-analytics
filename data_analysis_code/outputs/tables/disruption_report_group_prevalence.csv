@@ -1,0 +1,6 @@
+"variable","total_observations","known_observations","exposed_observations","exposed_stations","exposed_dates","unknown_observations","exposure_pct","label"
+"retro_station_total_report_count",200554,200554,10008,147,271,0,4.99017720913071,"Any report"
+"retro_station_primary_other_report_count",200554,200554,9359,147,248,0,4.66657359115251,"Primary / other"
+"retro_station_planned_report_count",200554,200554,362,83,20,0,0.180500014958565,"Planned"
+"retro_station_recovery_report_count",200554,200554,579,135,16,0,0.288700300168533,"Recovery"
+"retro_station_secondary_report_count",200554,200554,1168,146,32,0,0.58238678859559,"Secondary"

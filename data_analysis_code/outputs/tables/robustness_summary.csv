@@ -1,0 +1,8 @@
+"finding","primary_method","alternative_method","conclusion"
+"Annual demand changes","Comparable period YoY: +14.1%, +9.7%, +0.5%","Balanced panel YoY: +16.1%, +9.0%, +2.2%","Robust: growth every year under both definitions (rate slows over time)"
+"Weekend association","Eligible population, log FE","All operational rows; Poisson","Robust: same direction, all significant"
+"Holiday association","Any-region holiday","All-region holiday; Poisson","Robust: same direction, all significant"
+"Primary disruption association","Shifted-log FE (station + month)","Exact-date FE; any report; Poisson; drop top stations","Same direction; significance varies by specification"
+"Rail exposure","Local issue candidate","Station mention; line report","Same direction; significance varies by specification"
+"Bus exposure","Combined indicator","Individual mechanisms","Not robust: direction changes"
+"Spatial clustering","Log demand, 4 nearest neighbours","6/8 nearest neighbours; 2 km band","I = 0.34 to 0.45, all p <= 0.001"

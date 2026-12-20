@@ -1,0 +1,8 @@
+data/*
+!data/.gitkeep
+outputs/statistics/
+*.rds
+derby.log
+.Rhistory
+.RData
+.Rproj.user/

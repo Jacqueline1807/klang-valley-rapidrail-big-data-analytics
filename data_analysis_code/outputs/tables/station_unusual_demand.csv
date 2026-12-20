@@ -1,0 +1,1353 @@
+"date","weekday_label","origin","rail_line","daily_ridership","lower","upper","direction","holiday_any_region","holiday_name","retro_station_primary_other_report_count"
+2023-01-01,"Sunday","KG20: Tun Razak Exchange","MRT Kajang",974,1419.75,24835.75,"Low",1,"Tahun Baharu",0
+2023-01-01,"Sunday","SP16: Sungai Besi","LRT Sri Petaling",1547,412.875,1233.875,"High",1,"Tahun Baharu",0
+2023-01-02,"Monday","KG18: Bukit Bintang","MRT Kajang",14203,14778.875,31775.875,"Low",1,"Tahun Baharu (Replacement)",0
+2023-01-02,"Monday","KG20: Tun Razak Exchange","MRT Kajang",1378,1419.75,24835.75,"Low",1,"Tahun Baharu (Replacement)",0
+2023-01-02,"Monday","MR01: KL Sentral","KL Monorail",4580,5175.875,8728.875,"Low",1,"Tahun Baharu (Replacement)",0
+2023-01-02,"Monday","MR09: Medan Tuanku","KL Monorail",1303,1317.125,5500.125,"Low",1,"Tahun Baharu (Replacement)",0
+2023-01-02,"Monday","MR11: Titiwangsa","KL Monorail",1094,1107.375,2162.375,"Low",1,"Tahun Baharu (Replacement)",0
+2023-01-03,"Tuesday","AG02: Sentul","LRT Ampang",4341,561,4193,"High",0,"No listed public holiday",0
+2023-01-03,"Tuesday","SP15: Bandar Tasik Selatan","LRT Sri Petaling",8732,3308,7438,"High",0,"No listed public holiday",0
+2023-01-03,"Tuesday","SP16: Sungai Besi","LRT Sri Petaling",3433,412.875,1233.875,"High",0,"No listed public holiday",0
+2023-01-03,"Tuesday","SP17: Bukit Jalil","LRT Sri Petaling",18045,762,4782,"High",0,"No listed public holiday",0
+2023-01-04,"Wednesday","SP16: Sungai Besi","LRT Sri Petaling",2071,412.875,1233.875,"High",0,"No listed public holiday",0
+2023-01-04,"Wednesday","SP17: Bukit Jalil","LRT Sri Petaling",5065,762,4782,"High",0,"No listed public holiday",0
+2023-01-05,"Thursday","SP16: Sungai Besi","LRT Sri Petaling",1972,412.875,1233.875,"High",0,"No listed public holiday",0
+2023-01-06,"Friday","SP16: Sungai Besi","LRT Sri Petaling",2038,412.875,1233.875,"High",0,"No listed public holiday",0
+2023-01-07,"Saturday","MR01: KL Sentral","KL Monorail",5108,5175.875,8728.875,"Low",0,"No listed public holiday",0
+2023-01-07,"Saturday","SP16: Sungai Besi","LRT Sri Petaling",3311,412.875,1233.875,"High",0,"No listed public holiday",0
+2023-01-07,"Saturday","SP17: Bukit Jalil","LRT Sri Petaling",20922,762,4782,"High",0,"No listed public holiday",0
+2023-01-08,"Sunday","KG20: Tun Razak Exchange","MRT Kajang",1132,1419.75,24835.75,"Low",0,"No listed public holiday",0
+2023-01-08,"Sunday","MR01: KL Sentral","KL Monorail",4558,5175.875,8728.875,"Low",0,"No listed public holiday",0
+2023-01-09,"Monday","SP16: Sungai Besi","LRT Sri Petaling",2048,412.875,1233.875,"High",0,"No listed public holiday",0
+2023-01-10,"Tuesday","SP16: Sungai Besi","LRT Sri Petaling",2074,412.875,1233.875,"High",0,"No listed public holiday",0
+2023-01-11,"Wednesday","SP16: Sungai Besi","LRT Sri Petaling",2121,412.875,1233.875,"High",0,"No listed public holiday",0
+2023-01-12,"Thursday","SP16: Sungai Besi","LRT Sri Petaling",2075,412.875,1233.875,"High",0,"No listed public holiday",0
+2023-01-13,"Friday","SP16: Sungai Besi","LRT Sri Petaling",2186,412.875,1233.875,"High",0,"No listed public holiday",0
+2023-01-13,"Friday","SP17: Bukit Jalil","LRT Sri Petaling",5317,762,4782,"High",0,"No listed public holiday",0
+2023-01-14,"Saturday","SP16: Sungai Besi","LRT Sri Petaling",1311,412.875,1233.875,"High",0,"No listed public holiday",0
+2023-01-15,"Sunday","KG20: Tun Razak Exchange","MRT Kajang",1161,1419.75,24835.75,"Low",0,"No listed public holiday",0
+2023-01-15,"Sunday","MR01: KL Sentral","KL Monorail",4718,5175.875,8728.875,"Low",0,"No listed public holiday",0
+2023-01-15,"Sunday","SP16: Sungai Besi","LRT Sri Petaling",1956,412.875,1233.875,"High",0,"No listed public holiday",0
+2023-01-15,"Sunday","SP17: Bukit Jalil","LRT Sri Petaling",15044,762,4782,"High",0,"No listed public holiday",0
+2023-01-16,"Monday","SP16: Sungai Besi","LRT Sri Petaling",2041,412.875,1233.875,"High",0,"No listed public holiday",0
+2023-01-16,"Monday","SP17: Bukit Jalil","LRT Sri Petaling",6531,762,4782,"High",0,"No listed public holiday",0
+2023-01-17,"Tuesday","SP16: Sungai Besi","LRT Sri Petaling",2142,412.875,1233.875,"High",0,"No listed public holiday",0
+2023-01-18,"Wednesday","SP16: Sungai Besi","LRT Sri Petaling",2087,412.875,1233.875,"High",0,"No listed public holiday",0
+2023-01-19,"Thursday","SP15: Bandar Tasik Selatan","LRT Sri Petaling",7634,3308,7438,"High",0,"No listed public holiday",0
+2023-01-19,"Thursday","SP16: Sungai Besi","LRT Sri Petaling",2067,412.875,1233.875,"High",0,"No listed public holiday",0
+2023-01-20,"Friday","SP15: Bandar Tasik Selatan","LRT Sri Petaling",8384,3308,7438,"High",0,"No listed public holiday",0
+2023-01-20,"Friday","SP16: Sungai Besi","LRT Sri Petaling",2296,412.875,1233.875,"High",0,"No listed public holiday",0
+2023-01-21,"Saturday","KG18: Bukit Bintang","MRT Kajang",14468,14778.875,31775.875,"Low",0,"No listed public holiday",0
+2023-01-21,"Saturday","KG20: Tun Razak Exchange","MRT Kajang",1391,1419.75,24835.75,"Low",0,"No listed public holiday",0
+2023-01-21,"Saturday","KG25: Taman Mutiara","MRT Kajang",2524,2842.25,9270.25,"Low",0,"No listed public holiday",0
+2023-01-21,"Saturday","MR11: Titiwangsa","KL Monorail",1096,1107.375,2162.375,"Low",0,"No listed public holiday",0
+2023-01-22,"Sunday","AG07: Masjid Jamek","LRT Ampang",12256,6058.375,11587.375,"High",1,"Tahun Baharu Cina",0
+2023-01-22,"Sunday","KG20: Tun Razak Exchange","MRT Kajang",795,1419.75,24835.75,"Low",1,"Tahun Baharu Cina",0
+2023-01-22,"Sunday","KG25: Taman Mutiara","MRT Kajang",2330,2842.25,9270.25,"Low",1,"Tahun Baharu Cina",0
+2023-01-22,"Sunday","MR05: Imbi","KL Monorail",7963,2930.5,7526.5,"High",1,"Tahun Baharu Cina",0
+2023-01-23,"Monday","KG20: Tun Razak Exchange","MRT Kajang",1064,1419.75,24835.75,"Low",1,"Tahun Baharu Cina (Hari Kedua)",0
+2023-01-23,"Monday","KG25: Taman Mutiara","MRT Kajang",2649,2842.25,9270.25,"Low",1,"Tahun Baharu Cina (Hari Kedua)",0
+2023-01-24,"Tuesday","KG18: Bukit Bintang","MRT Kajang",14340,14778.875,31775.875,"Low",1,"Tahun Baharu Cina (Replacement)",0
+2023-01-24,"Tuesday","KG20: Tun Razak Exchange","MRT Kajang",1260,1419.75,24835.75,"Low",1,"Tahun Baharu Cina (Replacement)",0
+2023-01-24,"Tuesday","KG25: Taman Mutiara","MRT Kajang",2749,2842.25,9270.25,"Low",1,"Tahun Baharu Cina (Replacement)",0
+2023-01-24,"Tuesday","MR01: KL Sentral","KL Monorail",4831,5175.875,8728.875,"Low",1,"Tahun Baharu Cina (Replacement)",0
+2023-01-24,"Tuesday","MR11: Titiwangsa","KL Monorail",925,1107.375,2162.375,"Low",1,"Tahun Baharu Cina (Replacement)",0
+2023-01-24,"Tuesday","SP15: Bandar Tasik Selatan","LRT Sri Petaling",8189,3308,7438,"High",1,"Tahun Baharu Cina (Replacement)",0
+2023-01-24,"Tuesday","SP24: IOI Puchong Jaya","LRT Sri Petaling",1548,1708,3996,"Low",1,"Tahun Baharu Cina (Replacement)",0
+2023-01-25,"Wednesday","SP15: Bandar Tasik Selatan","LRT Sri Petaling",7907,3308,7438,"High",0,"No listed public holiday",0
+2023-01-25,"Wednesday","SP16: Sungai Besi","LRT Sri Petaling",1604,412.875,1233.875,"High",0,"No listed public holiday",0
+2023-01-26,"Thursday","SP16: Sungai Besi","LRT Sri Petaling",1571,412.875,1233.875,"High",0,"No listed public holiday",0
+2023-01-27,"Friday","SP16: Sungai Besi","LRT Sri Petaling",1693,412.875,1233.875,"High",0,"No listed public holiday",3
+2023-01-28,"Saturday","SP16: Sungai Besi","LRT Sri Petaling",2105,412.875,1233.875,"High",0,"No listed public holiday",0
+2023-01-28,"Saturday","SP17: Bukit Jalil","LRT Sri Petaling",4991,762,4782,"High",0,"No listed public holiday",0
+2023-01-29,"Sunday","KG20: Tun Razak Exchange","MRT Kajang",1097,1419.75,24835.75,"Low",0,"No listed public holiday",0
+2023-01-29,"Sunday","MR01: KL Sentral","KL Monorail",5117,5175.875,8728.875,"Low",0,"No listed public holiday",0
+2023-01-29,"Sunday","SP17: Bukit Jalil","LRT Sri Petaling",12357,762,4782,"High",0,"No listed public holiday",0
+2023-01-30,"Monday","SP16: Sungai Besi","LRT Sri Petaling",1787,412.875,1233.875,"High",0,"No listed public holiday",0
+2023-01-31,"Tuesday","MR11: Titiwangsa","KL Monorail",2273,1107.375,2162.375,"High",0,"No listed public holiday",0
+2023-01-31,"Tuesday","SP16: Sungai Besi","LRT Sri Petaling",1855,412.875,1233.875,"High",0,"No listed public holiday",0
+2023-02-01,"Wednesday","KG18: Bukit Bintang","MRT Kajang",13079,14778.875,31775.875,"Low",1,"Hari Wilayah Persekutuan",0
+2023-02-01,"Wednesday","MR01: KL Sentral","KL Monorail",4839,5175.875,8728.875,"Low",1,"Hari Wilayah Persekutuan",0
+2023-02-01,"Wednesday","MR06: Bukit Bintang","KL Monorail",5880,5950.375,13303.375,"Low",1,"Hari Wilayah Persekutuan",0
+2023-02-02,"Thursday","MR11: Titiwangsa","KL Monorail",2230,1107.375,2162.375,"High",0,"No listed public holiday",0
+2023-02-02,"Thursday","SP16: Sungai Besi","LRT Sri Petaling",1860,412.875,1233.875,"High",0,"No listed public holiday",0
+2023-02-03,"Friday","MR11: Titiwangsa","KL Monorail",2480,1107.375,2162.375,"High",0,"No listed public holiday",0
+2023-02-03,"Friday","SP16: Sungai Besi","LRT Sri Petaling",1900,412.875,1233.875,"High",0,"No listed public holiday",0
+2023-02-04,"Saturday","SP16: Sungai Besi","LRT Sri Petaling",1285,412.875,1233.875,"High",0,"No listed public holiday",0
+2023-02-05,"Sunday","KG20: Tun Razak Exchange","MRT Kajang",1093,1419.75,24835.75,"Low",1,"Hari Thaipusam",0
+2023-02-06,"Monday","AG07: Masjid Jamek","LRT Ampang",5590,6058.375,11587.375,"Low",1,"Hari Thaipusam (Replacement)",0
+2023-02-06,"Monday","KG18: Bukit Bintang","MRT Kajang",13175,14778.875,31775.875,"Low",1,"Hari Thaipusam (Replacement)",0
+2023-02-06,"Monday","KG34: Stadium Kajang","MRT Kajang",1504,1656.375,3625.375,"Low",1,"Hari Thaipusam (Replacement)",0
+2023-02-06,"Monday","KJ11: Kampung Baru","LRT Kelana Jaya",1580,1751.875,4034.875,"Low",1,"Hari Thaipusam (Replacement)",0
+2023-02-06,"Monday","MR01: KL Sentral","KL Monorail",4893,5175.875,8728.875,"Low",1,"Hari Thaipusam (Replacement)",0
+2023-02-07,"Tuesday","MR11: Titiwangsa","KL Monorail",2371,1107.375,2162.375,"High",0,"No listed public holiday",0
+2023-02-07,"Tuesday","SP16: Sungai Besi","LRT Sri Petaling",1908,412.875,1233.875,"High",0,"No listed public holiday",0
+2023-02-08,"Wednesday","MR11: Titiwangsa","KL Monorail",2403,1107.375,2162.375,"High",0,"No listed public holiday",0
+2023-02-08,"Wednesday","SP16: Sungai Besi","LRT Sri Petaling",1898,412.875,1233.875,"High",0,"No listed public holiday",0
+2023-02-09,"Thursday","MR11: Titiwangsa","KL Monorail",2469,1107.375,2162.375,"High",0,"No listed public holiday",0
+2023-02-09,"Thursday","SP16: Sungai Besi","LRT Sri Petaling",1880,412.875,1233.875,"High",0,"No listed public holiday",0
+2023-02-10,"Friday","MR11: Titiwangsa","KL Monorail",2453,1107.375,2162.375,"High",0,"No listed public holiday",0
+2023-02-10,"Friday","SP16: Sungai Besi","LRT Sri Petaling",1945,412.875,1233.875,"High",0,"No listed public holiday",0
+2023-02-11,"Saturday","SP16: Sungai Besi","LRT Sri Petaling",2344,412.875,1233.875,"High",0,"No listed public holiday",0
+2023-02-11,"Saturday","SP17: Bukit Jalil","LRT Sri Petaling",6829,762,4782,"High",0,"No listed public holiday",0
+2023-02-12,"Sunday","KG20: Tun Razak Exchange","MRT Kajang",1221,1419.75,24835.75,"Low",0,"No listed public holiday",0
+2023-02-12,"Sunday","SP17: Bukit Jalil","LRT Sri Petaling",14553,762,4782,"High",0,"No listed public holiday",0
+2023-02-13,"Monday","MR11: Titiwangsa","KL Monorail",2428,1107.375,2162.375,"High",0,"No listed public holiday",0
+2023-02-13,"Monday","SP16: Sungai Besi","LRT Sri Petaling",1868,412.875,1233.875,"High",0,"No listed public holiday",0
+2023-02-14,"Tuesday","MR11: Titiwangsa","KL Monorail",2595,1107.375,2162.375,"High",0,"No listed public holiday",0
+2023-02-14,"Tuesday","SP16: Sungai Besi","LRT Sri Petaling",1879,412.875,1233.875,"High",0,"No listed public holiday",0
+2023-02-15,"Wednesday","MR11: Titiwangsa","KL Monorail",2591,1107.375,2162.375,"High",0,"No listed public holiday",0
+2023-02-15,"Wednesday","SP16: Sungai Besi","LRT Sri Petaling",1929,412.875,1233.875,"High",0,"No listed public holiday",0
+2023-02-16,"Thursday","MR11: Titiwangsa","KL Monorail",2581,1107.375,2162.375,"High",0,"No listed public holiday",0
+2023-02-16,"Thursday","SP16: Sungai Besi","LRT Sri Petaling",1987,412.875,1233.875,"High",0,"No listed public holiday",0
+2023-02-17,"Friday","MR11: Titiwangsa","KL Monorail",2599,1107.375,2162.375,"High",0,"No listed public holiday",0
+2023-02-17,"Friday","SP16: Sungai Besi","LRT Sri Petaling",1930,412.875,1233.875,"High",0,"No listed public holiday",0
+2023-02-18,"Saturday","SP16: Sungai Besi","LRT Sri Petaling",1309,412.875,1233.875,"High",0,"No listed public holiday",0
+2023-02-18,"Saturday","SP17: Bukit Jalil","LRT Sri Petaling",5730,762,4782,"High",0,"No listed public holiday",0
+2023-02-19,"Sunday","KG20: Tun Razak Exchange","MRT Kajang",1274,1419.75,24835.75,"Low",0,"No listed public holiday",0
+2023-02-19,"Sunday","SP17: Bukit Jalil","LRT Sri Petaling",5518,762,4782,"High",0,"No listed public holiday",0
+2023-02-20,"Monday","MR11: Titiwangsa","KL Monorail",2414,1107.375,2162.375,"High",0,"No listed public holiday",0
+2023-02-20,"Monday","SP16: Sungai Besi","LRT Sri Petaling",1815,412.875,1233.875,"High",0,"No listed public holiday",0
+2023-02-21,"Tuesday","MR11: Titiwangsa","KL Monorail",2530,1107.375,2162.375,"High",0,"No listed public holiday",0
+2023-02-21,"Tuesday","SP16: Sungai Besi","LRT Sri Petaling",1896,412.875,1233.875,"High",0,"No listed public holiday",0
+2023-02-22,"Wednesday","MR11: Titiwangsa","KL Monorail",2545,1107.375,2162.375,"High",0,"No listed public holiday",0
+2023-02-22,"Wednesday","SP16: Sungai Besi","LRT Sri Petaling",1912,412.875,1233.875,"High",0,"No listed public holiday",0
+2023-02-23,"Thursday","MR11: Titiwangsa","KL Monorail",2545,1107.375,2162.375,"High",0,"No listed public holiday",0
+2023-02-23,"Thursday","SP16: Sungai Besi","LRT Sri Petaling",1953,412.875,1233.875,"High",0,"No listed public holiday",0
+2023-02-23,"Thursday","SP17: Bukit Jalil","LRT Sri Petaling",5002,762,4782,"High",0,"No listed public holiday",0
+2023-02-24,"Friday","MR11: Titiwangsa","KL Monorail",2644,1107.375,2162.375,"High",0,"No listed public holiday",0
+2023-02-24,"Friday","SP16: Sungai Besi","LRT Sri Petaling",1928,412.875,1233.875,"High",0,"No listed public holiday",0
+2023-02-24,"Friday","SP17: Bukit Jalil","LRT Sri Petaling",5019,762,4782,"High",0,"No listed public holiday",0
+2023-02-26,"Sunday","KG20: Tun Razak Exchange","MRT Kajang",1354,1419.75,24835.75,"Low",0,"No listed public holiday",0
+2023-02-27,"Monday","MR11: Titiwangsa","KL Monorail",2612,1107.375,2162.375,"High",0,"No listed public holiday",0
+2023-02-27,"Monday","SP16: Sungai Besi","LRT Sri Petaling",1748,412.875,1233.875,"High",0,"No listed public holiday",0
+2023-02-28,"Tuesday","MR11: Titiwangsa","KL Monorail",2782,1107.375,2162.375,"High",0,"No listed public holiday",0
+2023-02-28,"Tuesday","SP16: Sungai Besi","LRT Sri Petaling",1851,412.875,1233.875,"High",0,"No listed public holiday",0
+2023-03-01,"Wednesday","MR11: Titiwangsa","KL Monorail",2756,1107.375,2162.375,"High",0,"No listed public holiday",0
+2023-03-01,"Wednesday","SP16: Sungai Besi","LRT Sri Petaling",1864,412.875,1233.875,"High",0,"No listed public holiday",0
+2023-03-02,"Thursday","MR11: Titiwangsa","KL Monorail",2907,1107.375,2162.375,"High",0,"No listed public holiday",0
+2023-03-02,"Thursday","SP16: Sungai Besi","LRT Sri Petaling",1929,412.875,1233.875,"High",0,"No listed public holiday",0
+2023-03-03,"Friday","MR01: KL Sentral","KL Monorail",8879,5175.875,8728.875,"High",0,"No listed public holiday",0
+2023-03-03,"Friday","MR11: Titiwangsa","KL Monorail",2840,1107.375,2162.375,"High",0,"No listed public holiday",0
+2023-03-03,"Friday","SP16: Sungai Besi","LRT Sri Petaling",1911,412.875,1233.875,"High",0,"No listed public holiday",0
+2023-03-04,"Saturday","AG07: Masjid Jamek","LRT Ampang",12085,6058.375,11587.375,"High",0,"No listed public holiday",0
+2023-03-04,"Saturday","MR11: Titiwangsa","KL Monorail",2521,1107.375,2162.375,"High",0,"No listed public holiday",0
+2023-03-04,"Saturday","SP15: Bandar Tasik Selatan","LRT Sri Petaling",9422,3308,7438,"High",0,"No listed public holiday",0
+2023-03-04,"Saturday","SP16: Sungai Besi","LRT Sri Petaling",2884,412.875,1233.875,"High",0,"No listed public holiday",0
+2023-03-04,"Saturday","SP17: Bukit Jalil","LRT Sri Petaling",24188,762,4782,"High",0,"No listed public holiday",0
+2023-03-04,"Saturday","SP18: Sri Petaling","LRT Sri Petaling",2482,-157.125,2425.875,"High",0,"No listed public holiday",0
+2023-03-04,"Saturday","SP19: Awan Besar","LRT Sri Petaling",3989,633.625,3946.625,"High",0,"No listed public holiday",0
+2023-03-05,"Sunday","KG20: Tun Razak Exchange","MRT Kajang",1389,1419.75,24835.75,"Low",0,"No listed public holiday",0
+2023-03-05,"Sunday","MR10: Chow Kit","KL Monorail",5066,2647,5039,"High",0,"No listed public holiday",0
+2023-03-05,"Sunday","SP17: Bukit Jalil","LRT Sri Petaling",11211,762,4782,"High",0,"No listed public holiday",0
+2023-03-06,"Monday","MR11: Titiwangsa","KL Monorail",3303,1107.375,2162.375,"High",0,"No listed public holiday",0
+2023-03-06,"Monday","SP16: Sungai Besi","LRT Sri Petaling",1837,412.875,1233.875,"High",0,"No listed public holiday",0
+2023-03-07,"Tuesday","MR11: Titiwangsa","KL Monorail",3249,1107.375,2162.375,"High",0,"No listed public holiday",0
+2023-03-07,"Tuesday","SP16: Sungai Besi","LRT Sri Petaling",1891,412.875,1233.875,"High",0,"No listed public holiday",0
+2023-03-08,"Wednesday","MR11: Titiwangsa","KL Monorail",3325,1107.375,2162.375,"High",0,"No listed public holiday",0
+2023-03-08,"Wednesday","SP16: Sungai Besi","LRT Sri Petaling",2063,412.875,1233.875,"High",0,"No listed public holiday",0
+2023-03-09,"Thursday","MR11: Titiwangsa","KL Monorail",3251,1107.375,2162.375,"High",0,"No listed public holiday",0
+2023-03-09,"Thursday","SP16: Sungai Besi","LRT Sri Petaling",1856,412.875,1233.875,"High",0,"No listed public holiday",0
+2023-03-10,"Friday","AG07: Masjid Jamek","LRT Ampang",11821,6058.375,11587.375,"High",0,"No listed public holiday",0
+2023-03-10,"Friday","MR01: KL Sentral","KL Monorail",8805,5175.875,8728.875,"High",0,"No listed public holiday",0
+2023-03-10,"Friday","MR11: Titiwangsa","KL Monorail",3449,1107.375,2162.375,"High",0,"No listed public holiday",0
+2023-03-10,"Friday","SP16: Sungai Besi","LRT Sri Petaling",1878,412.875,1233.875,"High",0,"No listed public holiday",0
+2023-03-11,"Saturday","MR11: Titiwangsa","KL Monorail",2522,1107.375,2162.375,"High",0,"No listed public holiday",0
+2023-03-11,"Saturday","SP16: Sungai Besi","LRT Sri Petaling",1394,412.875,1233.875,"High",0,"No listed public holiday",0
+2023-03-12,"Sunday","KG20: Tun Razak Exchange","MRT Kajang",1407,1419.75,24835.75,"Low",0,"No listed public holiday",0
+2023-03-13,"Monday","MR11: Titiwangsa","KL Monorail",3009,1107.375,2162.375,"High",0,"No listed public holiday",0
+2023-03-13,"Monday","SP16: Sungai Besi","LRT Sri Petaling",1964,412.875,1233.875,"High",0,"No listed public holiday",0
+2023-03-14,"Tuesday","MR11: Titiwangsa","KL Monorail",3106,1107.375,2162.375,"High",0,"No listed public holiday",0
+2023-03-14,"Tuesday","SP16: Sungai Besi","LRT Sri Petaling",1972,412.875,1233.875,"High",0,"No listed public holiday",0
+2023-03-15,"Wednesday","MR11: Titiwangsa","KL Monorail",3140,1107.375,2162.375,"High",0,"No listed public holiday",0
+2023-03-15,"Wednesday","SP16: Sungai Besi","LRT Sri Petaling",2118,412.875,1233.875,"High",0,"No listed public holiday",0
+2023-03-16,"Thursday","MR11: Titiwangsa","KL Monorail",2968,1107.375,2162.375,"High",0,"No listed public holiday",0
+2023-03-16,"Thursday","SP16: Sungai Besi","LRT Sri Petaling",1909,412.875,1233.875,"High",0,"No listed public holiday",0
+2023-03-17,"Friday","MR11: Titiwangsa","KL Monorail",2523,1107.375,2162.375,"High",0,"No listed public holiday",0
+2023-03-17,"Friday","SP16: Sungai Besi","LRT Sri Petaling",1314,412.875,1233.875,"High",0,"No listed public holiday",0
+2023-03-20,"Monday","MR11: Titiwangsa","KL Monorail",2334,1107.375,2162.375,"High",0,"No listed public holiday",0
+2023-03-21,"Tuesday","MR11: Titiwangsa","KL Monorail",2438,1107.375,2162.375,"High",0,"No listed public holiday",0
+2023-03-22,"Wednesday","MR11: Titiwangsa","KL Monorail",2457,1107.375,2162.375,"High",0,"No listed public holiday",0
+2023-03-23,"Thursday","MR11: Titiwangsa","KL Monorail",2340,1107.375,2162.375,"High",0,"No listed public holiday",0
+2023-03-24,"Friday","MR11: Titiwangsa","KL Monorail",2441,1107.375,2162.375,"High",0,"No listed public holiday",0
+2023-03-25,"Saturday","KG18: Bukit Bintang","MRT Kajang",14290,14778.875,31775.875,"Low",0,"No listed public holiday",0
+2023-03-25,"Saturday","KG34: Stadium Kajang","MRT Kajang",1451,1656.375,3625.375,"Low",0,"No listed public holiday",0
+2023-03-25,"Saturday","MR01: KL Sentral","KL Monorail",4780,5175.875,8728.875,"Low",0,"No listed public holiday",0
+2023-03-25,"Saturday","MR10: Chow Kit","KL Monorail",2637,2647,5039,"Low",0,"No listed public holiday",0
+2023-03-26,"Sunday","KG18: Bukit Bintang","MRT Kajang",13508,14778.875,31775.875,"Low",0,"No listed public holiday",0
+2023-03-26,"Sunday","KG34: Stadium Kajang","MRT Kajang",1568,1656.375,3625.375,"Low",0,"No listed public holiday",0
+2023-03-26,"Sunday","MR01: KL Sentral","KL Monorail",4365,5175.875,8728.875,"Low",0,"No listed public holiday",0
+2023-03-27,"Monday","MR11: Titiwangsa","KL Monorail",2340,1107.375,2162.375,"High",0,"No listed public holiday",0
+2023-03-28,"Tuesday","MR11: Titiwangsa","KL Monorail",2261,1107.375,2162.375,"High",0,"No listed public holiday",0
+2023-03-29,"Wednesday","MR11: Titiwangsa","KL Monorail",2291,1107.375,2162.375,"High",0,"No listed public holiday",0
+2023-03-30,"Thursday","MR11: Titiwangsa","KL Monorail",2399,1107.375,2162.375,"High",0,"No listed public holiday",0
+2023-03-31,"Friday","MR11: Titiwangsa","KL Monorail",2468,1107.375,2162.375,"High",0,"No listed public holiday",0
+2023-04-02,"Sunday","AG01: Sentul Timur","LRT Ampang",37,419,6539,"Low",0,"No listed public holiday",0
+2023-04-02,"Sunday","AG02: Sentul","LRT Ampang",30,561,4193,"Low",0,"No listed public holiday",0
+2023-04-02,"Sunday","AG03: Titiwangsa","LRT Ampang",7,405.625,4998.625,"Low",0,"No listed public holiday",0
+2023-04-02,"Sunday","AG04: PWTC","LRT Ampang",9,708.5,7580.5,"Low",0,"No listed public holiday",0
+2023-04-02,"Sunday","KG18: Bukit Bintang","MRT Kajang",14192,14778.875,31775.875,"Low",0,"No listed public holiday",0
+2023-04-02,"Sunday","KG20: Tun Razak Exchange","MRT Kajang",1362,1419.75,24835.75,"Low",0,"No listed public holiday",0
+2023-04-02,"Sunday","MR01: KL Sentral","KL Monorail",4644,5175.875,8728.875,"Low",0,"No listed public holiday",0
+2023-04-02,"Sunday","MR11: Titiwangsa","KL Monorail",2492,1107.375,2162.375,"High",0,"No listed public holiday",0
+2023-04-03,"Monday","AG01: Sentul Timur","LRT Ampang",2,419,6539,"Low",0,"No listed public holiday",0
+2023-04-03,"Monday","AG02: Sentul","LRT Ampang",0,561,4193,"Low",0,"No listed public holiday",0
+2023-04-03,"Monday","AG04: PWTC","LRT Ampang",1,708.5,7580.5,"Low",0,"No listed public holiday",0
+2023-04-03,"Monday","MR11: Titiwangsa","KL Monorail",3532,1107.375,2162.375,"High",0,"No listed public holiday",0
+2023-04-04,"Tuesday","AG01: Sentul Timur","LRT Ampang",2,419,6539,"Low",0,"No listed public holiday",0
+2023-04-04,"Tuesday","AG02: Sentul","LRT Ampang",0,561,4193,"Low",0,"No listed public holiday",0
+2023-04-04,"Tuesday","AG04: PWTC","LRT Ampang",1,708.5,7580.5,"Low",0,"No listed public holiday",0
+2023-04-04,"Tuesday","MR11: Titiwangsa","KL Monorail",3060,1107.375,2162.375,"High",0,"No listed public holiday",0
+2023-04-05,"Wednesday","AG01: Sentul Timur","LRT Ampang",4,419,6539,"Low",0,"No listed public holiday",0
+2023-04-05,"Wednesday","AG02: Sentul","LRT Ampang",0,561,4193,"Low",0,"No listed public holiday",0
+2023-04-05,"Wednesday","AG04: PWTC","LRT Ampang",1,708.5,7580.5,"Low",0,"No listed public holiday",0
+2023-04-05,"Wednesday","MR11: Titiwangsa","KL Monorail",3028,1107.375,2162.375,"High",0,"No listed public holiday",0
+2023-04-06,"Thursday","AG01: Sentul Timur","LRT Ampang",2,419,6539,"Low",0,"No listed public holiday",0
+2023-04-06,"Thursday","AG02: Sentul","LRT Ampang",0,561,4193,"Low",0,"No listed public holiday",0
+2023-04-06,"Thursday","AG04: PWTC","LRT Ampang",1,708.5,7580.5,"Low",0,"No listed public holiday",0
+2023-04-06,"Thursday","MR11: Titiwangsa","KL Monorail",3055,1107.375,2162.375,"High",0,"No listed public holiday",1
+2023-04-07,"Friday","AG01: Sentul Timur","LRT Ampang",4,419,6539,"Low",0,"No listed public holiday",0
+2023-04-07,"Friday","AG02: Sentul","LRT Ampang",0,561,4193,"Low",0,"No listed public holiday",0
+2023-04-07,"Friday","AG04: PWTC","LRT Ampang",3,708.5,7580.5,"Low",0,"No listed public holiday",0
+2023-04-07,"Friday","AG07: Masjid Jamek","LRT Ampang",12427,6058.375,11587.375,"High",0,"No listed public holiday",0
+2023-04-07,"Friday","MR11: Titiwangsa","KL Monorail",3077,1107.375,2162.375,"High",0,"No listed public holiday",0
+2023-04-08,"Saturday","AG01: Sentul Timur","LRT Ampang",2,419,6539,"Low",1,"Hari Nuzul Al-Quran",0
+2023-04-08,"Saturday","AG02: Sentul","LRT Ampang",0,561,4193,"Low",1,"Hari Nuzul Al-Quran",0
+2023-04-08,"Saturday","AG04: PWTC","LRT Ampang",0,708.5,7580.5,"Low",1,"Hari Nuzul Al-Quran",0
+2023-04-08,"Saturday","AG07: Masjid Jamek","LRT Ampang",19000,6058.375,11587.375,"High",1,"Hari Nuzul Al-Quran",0
+2023-04-08,"Saturday","MR11: Titiwangsa","KL Monorail",2476,1107.375,2162.375,"High",1,"Hari Nuzul Al-Quran",0
+2023-04-09,"Sunday","AG01: Sentul Timur","LRT Ampang",0,419,6539,"Low",0,"No listed public holiday",0
+2023-04-09,"Sunday","AG02: Sentul","LRT Ampang",1,561,4193,"Low",0,"No listed public holiday",0
+2023-04-09,"Sunday","AG04: PWTC","LRT Ampang",3,708.5,7580.5,"Low",0,"No listed public holiday",0
+2023-04-09,"Sunday","AG07: Masjid Jamek","LRT Ampang",15641,6058.375,11587.375,"High",0,"No listed public holiday",0
+2023-04-09,"Sunday","KG20: Tun Razak Exchange","MRT Kajang",1378,1419.75,24835.75,"Low",0,"No listed public holiday",0
+2023-04-10,"Monday","AG01: Sentul Timur","LRT Ampang",2,419,6539,"Low",0,"No listed public holiday",0
+2023-04-10,"Monday","AG02: Sentul","LRT Ampang",0,561,4193,"Low",0,"No listed public holiday",0
+2023-04-10,"Monday","AG04: PWTC","LRT Ampang",2,708.5,7580.5,"Low",0,"No listed public holiday",0
+2023-04-10,"Monday","AG07: Masjid Jamek","LRT Ampang",11590,6058.375,11587.375,"High",0,"No listed public holiday",0
+2023-04-10,"Monday","MR11: Titiwangsa","KL Monorail",2959,1107.375,2162.375,"High",0,"No listed public holiday",0
+2023-04-11,"Tuesday","AG01: Sentul Timur","LRT Ampang",1,419,6539,"Low",0,"No listed public holiday",0
+2023-04-11,"Tuesday","AG02: Sentul","LRT Ampang",0,561,4193,"Low",0,"No listed public holiday",0
+2023-04-11,"Tuesday","AG04: PWTC","LRT Ampang",0,708.5,7580.5,"Low",0,"No listed public holiday",0
+2023-04-11,"Tuesday","AG07: Masjid Jamek","LRT Ampang",11805,6058.375,11587.375,"High",0,"No listed public holiday",0
+2023-04-11,"Tuesday","MR11: Titiwangsa","KL Monorail",2935,1107.375,2162.375,"High",0,"No listed public holiday",0
+2023-04-12,"Wednesday","AG01: Sentul Timur","LRT Ampang",4,419,6539,"Low",0,"No listed public holiday",0
+2023-04-12,"Wednesday","AG02: Sentul","LRT Ampang",0,561,4193,"Low",0,"No listed public holiday",0
+2023-04-12,"Wednesday","AG04: PWTC","LRT Ampang",0,708.5,7580.5,"Low",0,"No listed public holiday",0
+2023-04-12,"Wednesday","AG07: Masjid Jamek","LRT Ampang",12582,6058.375,11587.375,"High",0,"No listed public holiday",0
+2023-04-12,"Wednesday","MR11: Titiwangsa","KL Monorail",3046,1107.375,2162.375,"High",0,"No listed public holiday",0
+2023-04-13,"Thursday","AG01: Sentul Timur","LRT Ampang",3,419,6539,"Low",0,"No listed public holiday",0
+2023-04-13,"Thursday","AG02: Sentul","LRT Ampang",0,561,4193,"Low",0,"No listed public holiday",0
+2023-04-13,"Thursday","AG04: PWTC","LRT Ampang",0,708.5,7580.5,"Low",0,"No listed public holiday",0
+2023-04-13,"Thursday","AG07: Masjid Jamek","LRT Ampang",12122,6058.375,11587.375,"High",0,"No listed public holiday",0
+2023-04-13,"Thursday","MR11: Titiwangsa","KL Monorail",3007,1107.375,2162.375,"High",0,"No listed public holiday",0
+2023-04-14,"Friday","AG01: Sentul Timur","LRT Ampang",0,419,6539,"Low",0,"No listed public holiday",0
+2023-04-14,"Friday","AG02: Sentul","LRT Ampang",0,561,4193,"Low",0,"No listed public holiday",0
+2023-04-14,"Friday","AG04: PWTC","LRT Ampang",2,708.5,7580.5,"Low",0,"No listed public holiday",0
+2023-04-14,"Friday","AG07: Masjid Jamek","LRT Ampang",13903,6058.375,11587.375,"High",0,"No listed public holiday",0
+2023-04-14,"Friday","MR11: Titiwangsa","KL Monorail",3085,1107.375,2162.375,"High",0,"No listed public holiday",0
+2023-04-15,"Saturday","AG01: Sentul Timur","LRT Ampang",1,419,6539,"Low",0,"No listed public holiday",0
+2023-04-15,"Saturday","AG02: Sentul","LRT Ampang",0,561,4193,"Low",0,"No listed public holiday",0
+2023-04-15,"Saturday","AG04: PWTC","LRT Ampang",1,708.5,7580.5,"Low",0,"No listed public holiday",0
+2023-04-15,"Saturday","AG07: Masjid Jamek","LRT Ampang",18090,6058.375,11587.375,"High",0,"No listed public holiday",0
+2023-04-15,"Saturday","MR11: Titiwangsa","KL Monorail",2375,1107.375,2162.375,"High",0,"No listed public holiday",0
+2023-04-16,"Sunday","AG01: Sentul Timur","LRT Ampang",1,419,6539,"Low",0,"No listed public holiday",0
+2023-04-16,"Sunday","AG02: Sentul","LRT Ampang",0,561,4193,"Low",0,"No listed public holiday",0
+2023-04-16,"Sunday","AG04: PWTC","LRT Ampang",0,708.5,7580.5,"Low",0,"No listed public holiday",0
+2023-04-16,"Sunday","AG07: Masjid Jamek","LRT Ampang",15941,6058.375,11587.375,"High",0,"No listed public holiday",0
+2023-04-16,"Sunday","KG20: Tun Razak Exchange","MRT Kajang",1325,1419.75,24835.75,"Low",0,"No listed public holiday",0
+2023-04-17,"Monday","AG01: Sentul Timur","LRT Ampang",1,419,6539,"Low",0,"No listed public holiday",0
+2023-04-17,"Monday","AG02: Sentul","LRT Ampang",0,561,4193,"Low",0,"No listed public holiday",0
+2023-04-17,"Monday","AG04: PWTC","LRT Ampang",4,708.5,7580.5,"Low",0,"No listed public holiday",0
+2023-04-17,"Monday","AG07: Masjid Jamek","LRT Ampang",12301,6058.375,11587.375,"High",0,"No listed public holiday",0
+2023-04-17,"Monday","MR11: Titiwangsa","KL Monorail",2807,1107.375,2162.375,"High",0,"No listed public holiday",0
+2023-04-18,"Tuesday","AG01: Sentul Timur","LRT Ampang",0,419,6539,"Low",0,"No listed public holiday",0
+2023-04-18,"Tuesday","AG02: Sentul","LRT Ampang",0,561,4193,"Low",0,"No listed public holiday",0
+2023-04-18,"Tuesday","AG04: PWTC","LRT Ampang",1,708.5,7580.5,"Low",0,"No listed public holiday",0
+2023-04-18,"Tuesday","AG07: Masjid Jamek","LRT Ampang",12666,6058.375,11587.375,"High",0,"No listed public holiday",0
+2023-04-18,"Tuesday","MR11: Titiwangsa","KL Monorail",2954,1107.375,2162.375,"High",0,"No listed public holiday",0
+2023-04-19,"Wednesday","AG01: Sentul Timur","LRT Ampang",1,419,6539,"Low",0,"No listed public holiday",0
+2023-04-19,"Wednesday","AG02: Sentul","LRT Ampang",0,561,4193,"Low",0,"No listed public holiday",0
+2023-04-19,"Wednesday","AG04: PWTC","LRT Ampang",1,708.5,7580.5,"Low",0,"No listed public holiday",0
+2023-04-19,"Wednesday","AG07: Masjid Jamek","LRT Ampang",13428,6058.375,11587.375,"High",0,"No listed public holiday",0
+2023-04-19,"Wednesday","MR11: Titiwangsa","KL Monorail",2895,1107.375,2162.375,"High",0,"No listed public holiday",0
+2023-04-20,"Thursday","AG01: Sentul Timur","LRT Ampang",2,419,6539,"Low",0,"No listed public holiday",0
+2023-04-20,"Thursday","AG02: Sentul","LRT Ampang",0,561,4193,"Low",0,"No listed public holiday",0
+2023-04-20,"Thursday","AG04: PWTC","LRT Ampang",0,708.5,7580.5,"Low",0,"No listed public holiday",0
+2023-04-20,"Thursday","AG07: Masjid Jamek","LRT Ampang",11655,6058.375,11587.375,"High",0,"No listed public holiday",0
+2023-04-20,"Thursday","MR11: Titiwangsa","KL Monorail",2572,1107.375,2162.375,"High",0,"No listed public holiday",0
+2023-04-21,"Friday","AG01: Sentul Timur","LRT Ampang",1,419,6539,"Low",1,"Hari Kelepasan Am Tambahan",0
+2023-04-21,"Friday","AG02: Sentul","LRT Ampang",0,561,4193,"Low",1,"Hari Kelepasan Am Tambahan",0
+2023-04-21,"Friday","AG04: PWTC","LRT Ampang",0,708.5,7580.5,"Low",1,"Hari Kelepasan Am Tambahan",0
+2023-04-21,"Friday","KG05: Kwasa Sentral","MRT Kajang",1149,1207.75,4841.75,"Low",1,"Hari Kelepasan Am Tambahan",0
+2023-04-21,"Friday","KG20: Tun Razak Exchange","MRT Kajang",1205,1419.75,24835.75,"Low",1,"Hari Kelepasan Am Tambahan",0
+2023-04-21,"Friday","KJ11: Kampung Baru","LRT Kelana Jaya",1426,1751.875,4034.875,"Low",1,"Hari Kelepasan Am Tambahan",0
+2023-04-22,"Saturday","AG01: Sentul Timur","LRT Ampang",0,419,6539,"Low",1,"Hari Raya Puasa",0
+2023-04-22,"Saturday","AG02: Sentul","LRT Ampang",0,561,4193,"Low",1,"Hari Raya Puasa",0
+2023-04-22,"Saturday","AG04: PWTC","LRT Ampang",0,708.5,7580.5,"Low",1,"Hari Raya Puasa",0
+2023-04-22,"Saturday","KG20: Tun Razak Exchange","MRT Kajang",1190,1419.75,24835.75,"Low",1,"Hari Raya Puasa",0
+2023-04-22,"Saturday","MR10: Chow Kit","KL Monorail",5325,2647,5039,"High",1,"Hari Raya Puasa",0
+2023-04-22,"Saturday","PYL17: Titiwangsa","MRT Putrajaya",215,222.5,1034.5,"Low",1,"Hari Raya Puasa",0
+2023-04-23,"Sunday","AG01: Sentul Timur","LRT Ampang",2,419,6539,"Low",1,"Hari Raya Puasa (Hari Kedua)",0
+2023-04-23,"Sunday","AG02: Sentul","LRT Ampang",0,561,4193,"Low",1,"Hari Raya Puasa (Hari Kedua)",0
+2023-04-23,"Sunday","AG04: PWTC","LRT Ampang",3,708.5,7580.5,"Low",1,"Hari Raya Puasa (Hari Kedua)",0
+2023-04-23,"Sunday","KG20: Tun Razak Exchange","MRT Kajang",1182,1419.75,24835.75,"Low",1,"Hari Raya Puasa (Hari Kedua)",0
+2023-04-23,"Sunday","KJ14: Pasar Seni","LRT Kelana Jaya",18664,4487.625,16966.625,"High",1,"Hari Raya Puasa (Hari Kedua)",0
+2023-04-23,"Sunday","MR10: Chow Kit","KL Monorail",7369,2647,5039,"High",1,"Hari Raya Puasa (Hari Kedua)",0
+2023-04-24,"Monday","AG01: Sentul Timur","LRT Ampang",0,419,6539,"Low",1,"Hari Raya Puasa (Hari Kedua) (Replacement)",0
+2023-04-24,"Monday","AG02: Sentul","LRT Ampang",0,561,4193,"Low",1,"Hari Raya Puasa (Hari Kedua) (Replacement)",0
+2023-04-24,"Monday","AG04: PWTC","LRT Ampang",0,708.5,7580.5,"Low",1,"Hari Raya Puasa (Hari Kedua) (Replacement)",0
+2023-04-24,"Monday","AG07: Masjid Jamek","LRT Ampang",5792,6058.375,11587.375,"Low",1,"Hari Raya Puasa (Hari Kedua) (Replacement)",0
+2023-04-24,"Monday","KG20: Tun Razak Exchange","MRT Kajang",1352,1419.75,24835.75,"Low",1,"Hari Raya Puasa (Hari Kedua) (Replacement)",0
+2023-04-24,"Monday","PYL29: Sungai Besi","MRT Putrajaya",353,357.875,2504.875,"Low",1,"Hari Raya Puasa (Hari Kedua) (Replacement)",0
+2023-04-25,"Tuesday","AG01: Sentul Timur","LRT Ampang",0,419,6539,"Low",0,"No listed public holiday",0
+2023-04-25,"Tuesday","AG02: Sentul","LRT Ampang",0,561,4193,"Low",0,"No listed public holiday",0
+2023-04-25,"Tuesday","AG04: PWTC","LRT Ampang",3,708.5,7580.5,"Low",0,"No listed public holiday",0
+2023-04-26,"Wednesday","AG01: Sentul Timur","LRT Ampang",0,419,6539,"Low",0,"No listed public holiday",0
+2023-04-26,"Wednesday","AG02: Sentul","LRT Ampang",0,561,4193,"Low",0,"No listed public holiday",0
+2023-04-26,"Wednesday","AG04: PWTC","LRT Ampang",0,708.5,7580.5,"Low",0,"No listed public holiday",0
+2023-04-26,"Wednesday","MR11: Titiwangsa","KL Monorail",2253,1107.375,2162.375,"High",0,"No listed public holiday",0
+2023-04-27,"Thursday","AG01: Sentul Timur","LRT Ampang",0,419,6539,"Low",0,"No listed public holiday",0
+2023-04-27,"Thursday","AG02: Sentul","LRT Ampang",0,561,4193,"Low",0,"No listed public holiday",0
+2023-04-27,"Thursday","AG04: PWTC","LRT Ampang",0,708.5,7580.5,"Low",0,"No listed public holiday",0
+2023-04-27,"Thursday","MR11: Titiwangsa","KL Monorail",2359,1107.375,2162.375,"High",0,"No listed public holiday",0
+2023-04-28,"Friday","AG01: Sentul Timur","LRT Ampang",0,419,6539,"Low",0,"No listed public holiday",0
+2023-04-28,"Friday","AG02: Sentul","LRT Ampang",0,561,4193,"Low",0,"No listed public holiday",0
+2023-04-28,"Friday","AG04: PWTC","LRT Ampang",0,708.5,7580.5,"Low",0,"No listed public holiday",0
+2023-04-28,"Friday","MR11: Titiwangsa","KL Monorail",2507,1107.375,2162.375,"High",0,"No listed public holiday",0
+2023-04-29,"Saturday","AG01: Sentul Timur","LRT Ampang",0,419,6539,"Low",0,"No listed public holiday",0
+2023-04-29,"Saturday","AG02: Sentul","LRT Ampang",0,561,4193,"Low",0,"No listed public holiday",0
+2023-04-29,"Saturday","AG04: PWTC","LRT Ampang",0,708.5,7580.5,"Low",0,"No listed public holiday",0
+2023-04-30,"Sunday","AG01: Sentul Timur","LRT Ampang",0,419,6539,"Low",0,"No listed public holiday",0
+2023-04-30,"Sunday","AG02: Sentul","LRT Ampang",0,561,4193,"Low",0,"No listed public holiday",0
+2023-04-30,"Sunday","AG04: PWTC","LRT Ampang",0,708.5,7580.5,"Low",0,"No listed public holiday",0
+2023-05-01,"Monday","AG01: Sentul Timur","LRT Ampang",0,419,6539,"Low",1,"Hari Pekerja",0
+2023-05-01,"Monday","AG02: Sentul","LRT Ampang",0,561,4193,"Low",1,"Hari Pekerja",0
+2023-05-01,"Monday","AG04: PWTC","LRT Ampang",0,708.5,7580.5,"Low",1,"Hari Pekerja",0
+2023-05-02,"Tuesday","AG01: Sentul Timur","LRT Ampang",0,419,6539,"Low",0,"No listed public holiday",0
+2023-05-02,"Tuesday","AG02: Sentul","LRT Ampang",0,561,4193,"Low",0,"No listed public holiday",0
+2023-05-02,"Tuesday","AG04: PWTC","LRT Ampang",1,708.5,7580.5,"Low",0,"No listed public holiday",0
+2023-05-02,"Tuesday","MR11: Titiwangsa","KL Monorail",2740,1107.375,2162.375,"High",0,"No listed public holiday",0
+2023-05-03,"Wednesday","AG01: Sentul Timur","LRT Ampang",0,419,6539,"Low",0,"No listed public holiday",0
+2023-05-03,"Wednesday","AG02: Sentul","LRT Ampang",0,561,4193,"Low",0,"No listed public holiday",0
+2023-05-03,"Wednesday","AG04: PWTC","LRT Ampang",0,708.5,7580.5,"Low",0,"No listed public holiday",0
+2023-05-03,"Wednesday","MR11: Titiwangsa","KL Monorail",2989,1107.375,2162.375,"High",0,"No listed public holiday",0
+2023-05-04,"Thursday","AG01: Sentul Timur","LRT Ampang",0,419,6539,"Low",1,"Hari Wesak",0
+2023-05-04,"Thursday","AG02: Sentul","LRT Ampang",0,561,4193,"Low",1,"Hari Wesak",0
+2023-05-04,"Thursday","AG04: PWTC","LRT Ampang",0,708.5,7580.5,"Low",1,"Hari Wesak",0
+2023-05-04,"Thursday","AG07: Masjid Jamek","LRT Ampang",5673,6058.375,11587.375,"Low",1,"Hari Wesak",0
+2023-05-05,"Friday","AG01: Sentul Timur","LRT Ampang",0,419,6539,"Low",0,"No listed public holiday",0
+2023-05-05,"Friday","AG02: Sentul","LRT Ampang",0,561,4193,"Low",0,"No listed public holiday",0
+2023-05-05,"Friday","AG04: PWTC","LRT Ampang",0,708.5,7580.5,"Low",0,"No listed public holiday",0
+2023-05-05,"Friday","MR11: Titiwangsa","KL Monorail",2593,1107.375,2162.375,"High",0,"No listed public holiday",0
+2023-05-06,"Saturday","AG01: Sentul Timur","LRT Ampang",0,419,6539,"Low",0,"No listed public holiday",0
+2023-05-06,"Saturday","AG02: Sentul","LRT Ampang",0,561,4193,"Low",0,"No listed public holiday",0
+2023-05-06,"Saturday","AG04: PWTC","LRT Ampang",0,708.5,7580.5,"Low",0,"No listed public holiday",0
+2023-05-07,"Sunday","AG01: Sentul Timur","LRT Ampang",0,419,6539,"Low",0,"No listed public holiday",0
+2023-05-07,"Sunday","AG02: Sentul","LRT Ampang",0,561,4193,"Low",0,"No listed public holiday",0
+2023-05-07,"Sunday","AG04: PWTC","LRT Ampang",0,708.5,7580.5,"Low",0,"No listed public holiday",0
+2023-05-07,"Sunday","KG20: Tun Razak Exchange","MRT Kajang",1358,1419.75,24835.75,"Low",0,"No listed public holiday",1
+2023-05-07,"Sunday","MR01: KL Sentral","KL Monorail",5046,5175.875,8728.875,"Low",0,"No listed public holiday",0
+2023-05-08,"Monday","AG01: Sentul Timur","LRT Ampang",0,419,6539,"Low",0,"No listed public holiday",1
+2023-05-08,"Monday","AG02: Sentul","LRT Ampang",0,561,4193,"Low",0,"No listed public holiday",1
+2023-05-08,"Monday","AG04: PWTC","LRT Ampang",0,708.5,7580.5,"Low",0,"No listed public holiday",1
+2023-05-08,"Monday","MR11: Titiwangsa","KL Monorail",2851,1107.375,2162.375,"High",0,"No listed public holiday",0
+2023-05-09,"Tuesday","AG01: Sentul Timur","LRT Ampang",0,419,6539,"Low",0,"No listed public holiday",0
+2023-05-09,"Tuesday","AG02: Sentul","LRT Ampang",0,561,4193,"Low",0,"No listed public holiday",0
+2023-05-09,"Tuesday","AG04: PWTC","LRT Ampang",0,708.5,7580.5,"Low",0,"No listed public holiday",0
+2023-05-09,"Tuesday","MR11: Titiwangsa","KL Monorail",2891,1107.375,2162.375,"High",0,"No listed public holiday",0
+2023-05-10,"Wednesday","AG01: Sentul Timur","LRT Ampang",1,419,6539,"Low",0,"No listed public holiday",0
+2023-05-10,"Wednesday","AG02: Sentul","LRT Ampang",0,561,4193,"Low",0,"No listed public holiday",0
+2023-05-10,"Wednesday","AG04: PWTC","LRT Ampang",0,708.5,7580.5,"Low",0,"No listed public holiday",0
+2023-05-10,"Wednesday","MR11: Titiwangsa","KL Monorail",2887,1107.375,2162.375,"High",0,"No listed public holiday",0
+2023-05-11,"Thursday","AG01: Sentul Timur","LRT Ampang",3,419,6539,"Low",0,"No listed public holiday",1
+2023-05-11,"Thursday","AG02: Sentul","LRT Ampang",5,561,4193,"Low",0,"No listed public holiday",1
+2023-05-11,"Thursday","AG04: PWTC","LRT Ampang",4,708.5,7580.5,"Low",0,"No listed public holiday",1
+2023-05-11,"Thursday","MR11: Titiwangsa","KL Monorail",2902,1107.375,2162.375,"High",0,"No listed public holiday",1
+2023-05-12,"Friday","MR11: Titiwangsa","KL Monorail",2260,1107.375,2162.375,"High",0,"No listed public holiday",0
+2023-05-20,"Saturday","SP17: Bukit Jalil","LRT Sri Petaling",6965,762,4782,"High",0,"No listed public holiday",0
+2023-05-26,"Friday","MR11: Titiwangsa","KL Monorail",2229,1107.375,2162.375,"High",0,"No listed public holiday",0
+2023-05-27,"Saturday","AG04: PWTC","LRT Ampang",13503,708.5,7580.5,"High",0,"No listed public holiday",0
+2023-05-27,"Saturday","AG07: Masjid Jamek","LRT Ampang",12695,6058.375,11587.375,"High",0,"No listed public holiday",0
+2023-05-27,"Saturday","MR11: Titiwangsa","KL Monorail",2212,1107.375,2162.375,"High",0,"No listed public holiday",0
+2023-05-28,"Sunday","AG04: PWTC","LRT Ampang",11876,708.5,7580.5,"High",0,"No listed public holiday",0
+2023-05-29,"Monday","AG04: PWTC","LRT Ampang",10593,708.5,7580.5,"High",0,"No listed public holiday",0
+2023-05-29,"Monday","AG07: Masjid Jamek","LRT Ampang",12485,6058.375,11587.375,"High",0,"No listed public holiday",0
+2023-05-29,"Monday","MR11: Titiwangsa","KL Monorail",2189,1107.375,2162.375,"High",0,"No listed public holiday",0
+2023-05-30,"Tuesday","AG04: PWTC","LRT Ampang",11232,708.5,7580.5,"High",0,"No listed public holiday",0
+2023-05-30,"Tuesday","AG07: Masjid Jamek","LRT Ampang",12210,6058.375,11587.375,"High",0,"No listed public holiday",0
+2023-05-30,"Tuesday","MR11: Titiwangsa","KL Monorail",2295,1107.375,2162.375,"High",0,"No listed public holiday",0
+2023-05-31,"Wednesday","AG04: PWTC","LRT Ampang",12488,708.5,7580.5,"High",0,"No listed public holiday",0
+2023-05-31,"Wednesday","AG07: Masjid Jamek","LRT Ampang",12996,6058.375,11587.375,"High",0,"No listed public holiday",0
+2023-05-31,"Wednesday","MR11: Titiwangsa","KL Monorail",2390,1107.375,2162.375,"High",0,"No listed public holiday",0
+2023-06-01,"Thursday","AG04: PWTC","LRT Ampang",11901,708.5,7580.5,"High",0,"No listed public holiday",0
+2023-06-01,"Thursday","AG07: Masjid Jamek","LRT Ampang",12574,6058.375,11587.375,"High",0,"No listed public holiday",0
+2023-06-01,"Thursday","MR11: Titiwangsa","KL Monorail",2467,1107.375,2162.375,"High",0,"No listed public holiday",0
+2023-06-02,"Friday","AG04: PWTC","LRT Ampang",11998,708.5,7580.5,"High",0,"No listed public holiday",0
+2023-06-02,"Friday","AG07: Masjid Jamek","LRT Ampang",13673,6058.375,11587.375,"High",0,"No listed public holiday",0
+2023-06-02,"Friday","MR11: Titiwangsa","KL Monorail",2241,1107.375,2162.375,"High",0,"No listed public holiday",0
+2023-06-03,"Saturday","AG04: PWTC","LRT Ampang",15843,708.5,7580.5,"High",0,"No listed public holiday",0
+2023-06-03,"Saturday","AG07: Masjid Jamek","LRT Ampang",13104,6058.375,11587.375,"High",0,"No listed public holiday",0
+2023-06-03,"Saturday","MR11: Titiwangsa","KL Monorail",2178,1107.375,2162.375,"High",0,"No listed public holiday",0
+2023-06-04,"Sunday","AG04: PWTC","LRT Ampang",12043,708.5,7580.5,"High",0,"No listed public holiday",0
+2023-06-04,"Sunday","AG07: Masjid Jamek","LRT Ampang",12414,6058.375,11587.375,"High",0,"No listed public holiday",0
+2023-06-05,"Monday","PYL17: Titiwangsa","MRT Putrajaya",214,222.5,1034.5,"Low",1,"Hari Keputeraan Seri Paduka Baginda Yang di-Pertuan Agong",0
+2023-06-11,"Sunday","PYL17: Titiwangsa","MRT Putrajaya",222,222.5,1034.5,"Low",0,"No listed public holiday",0
+2023-06-25,"Sunday","PYL17: Titiwangsa","MRT Putrajaya",207,222.5,1034.5,"Low",0,"No listed public holiday",0
+2023-06-29,"Thursday","PYL17: Titiwangsa","MRT Putrajaya",220,222.5,1034.5,"Low",1,"Hari Raya Qurban",0
+2023-07-02,"Sunday","AG07: Masjid Jamek","LRT Ampang",5656,6058.375,11587.375,"Low",0,"No listed public holiday",0
+2023-07-02,"Sunday","KG20: Tun Razak Exchange","MRT Kajang",1414,1419.75,24835.75,"Low",0,"No listed public holiday",0
+2023-07-02,"Sunday","KJ11: Kampung Baru","LRT Kelana Jaya",1620,1751.875,4034.875,"Low",0,"No listed public holiday",0
+2023-07-02,"Sunday","PYL17: Titiwangsa","MRT Putrajaya",219,222.5,1034.5,"Low",0,"No listed public holiday",0
+2023-07-15,"Saturday","AG07: Masjid Jamek","LRT Ampang",14144,6058.375,11587.375,"High",0,"No listed public holiday",0
+2023-07-19,"Wednesday","AG07: Masjid Jamek","LRT Ampang",5956,6058.375,11587.375,"Low",1,"Awal Muharam (Maal Hijrah)",0
+2023-07-23,"Sunday","AG07: Masjid Jamek","LRT Ampang",5931,6058.375,11587.375,"Low",0,"No listed public holiday",0
+2023-07-23,"Sunday","MR01: KL Sentral","KL Monorail",4954,5175.875,8728.875,"Low",0,"No listed public holiday",0
+2023-07-29,"Saturday","SP17: Bukit Jalil","LRT Sri Petaling",10974,762,4782,"High",0,"No listed public holiday",0
+2023-08-11,"Friday","SP17: Bukit Jalil","LRT Sri Petaling",5144,762,4782,"High",0,"No listed public holiday",0
+2023-08-13,"Sunday","KG20: Tun Razak Exchange","MRT Kajang",1409,1419.75,24835.75,"Low",0,"No listed public holiday",0
+2023-08-18,"Friday","SP17: Bukit Jalil","LRT Sri Petaling",4976,762,4782,"High",0,"No listed public holiday",0
+2023-08-30,"Wednesday","AG07: Masjid Jamek","LRT Ampang",15967,6058.375,11587.375,"High",0,"No listed public holiday",0
+2023-08-30,"Wednesday","MR11: Titiwangsa","KL Monorail",2305,1107.375,2162.375,"High",0,"No listed public holiday",0
+2023-08-31,"Thursday","MR05: Imbi","KL Monorail",7581,2930.5,7526.5,"High",1,"Hari Kebangsaan",0
+2023-08-31,"Thursday","MR10: Chow Kit","KL Monorail",5395,2647,5039,"High",1,"Hari Kebangsaan",0
+2023-08-31,"Thursday","PYL41: Putrajaya Sentral","MRT Putrajaya",11040,27.875,5222.875,"High",1,"Hari Kebangsaan",0
+2023-08-31,"Thursday","SP17: Bukit Jalil","LRT Sri Petaling",6192,762,4782,"High",1,"Hari Kebangsaan",0
+2023-09-03,"Sunday","PYL17: Titiwangsa","MRT Putrajaya",222,222.5,1034.5,"Low",0,"No listed public holiday",0
+2023-09-09,"Saturday","SP17: Bukit Jalil","LRT Sri Petaling",6457,762,4782,"High",0,"No listed public holiday",0
+2023-09-16,"Saturday","AG07: Masjid Jamek","LRT Ampang",22497,6058.375,11587.375,"High",1,"Hari Malaysia",0
+2023-09-16,"Saturday","KJ14: Pasar Seni","LRT Kelana Jaya",19707,4487.625,16966.625,"High",1,"Hari Malaysia",0
+2023-09-30,"Saturday","AG07: Masjid Jamek","LRT Ampang",14441,6058.375,11587.375,"High",0,"No listed public holiday",0
+2023-10-01,"Sunday","AG07: Masjid Jamek","LRT Ampang",12667,6058.375,11587.375,"High",0,"No listed public holiday",0
+2023-10-08,"Sunday","MR10: Chow Kit","KL Monorail",5125,2647,5039,"High",0,"No listed public holiday",0
+2023-10-13,"Friday","SP15: Bandar Tasik Selatan","LRT Sri Petaling",8003,3308,7438,"High",0,"No listed public holiday",0
+2023-10-13,"Friday","SP16: Sungai Besi","LRT Sri Petaling",1687,412.875,1233.875,"High",0,"No listed public holiday",0
+2023-10-13,"Friday","SP17: Bukit Jalil","LRT Sri Petaling",16416,762,4782,"High",0,"No listed public holiday",0
+2023-10-17,"Tuesday","SP16: Sungai Besi","LRT Sri Petaling",1450,412.875,1233.875,"High",0,"No listed public holiday",0
+2023-10-17,"Tuesday","SP17: Bukit Jalil","LRT Sri Petaling",12697,762,4782,"High",0,"No listed public holiday",0
+2023-10-22,"Sunday","AG07: Masjid Jamek","LRT Ampang",12127,6058.375,11587.375,"High",0,"No listed public holiday",0
+2023-10-24,"Tuesday","SP17: Bukit Jalil","LRT Sri Petaling",5026,762,4782,"High",0,"No listed public holiday",0
+2023-11-10,"Friday","MR11: Titiwangsa","KL Monorail",2249,1107.375,2162.375,"High",0,"No listed public holiday",0
+2023-11-10,"Friday","SP15: Bandar Tasik Selatan","LRT Sri Petaling",7965,3308,7438,"High",0,"No listed public holiday",0
+2023-11-11,"Saturday","MR05: Imbi","KL Monorail",8186,2930.5,7526.5,"High",0,"No listed public holiday",0
+2023-11-11,"Saturday","MR06: Bukit Bintang","KL Monorail",13994,5950.375,13303.375,"High",0,"No listed public holiday",0
+2023-11-12,"Sunday","KJ14: Pasar Seni","LRT Kelana Jaya",22366,4487.625,16966.625,"High",1,"Hari Deepavali",0
+2023-11-12,"Sunday","MR01: KL Sentral","KL Monorail",8921,5175.875,8728.875,"High",1,"Hari Deepavali",0
+2023-11-12,"Sunday","MR05: Imbi","KL Monorail",9636,2930.5,7526.5,"High",1,"Hari Deepavali",0
+2023-11-12,"Sunday","MR06: Bukit Bintang","KL Monorail",15970,5950.375,13303.375,"High",1,"Hari Deepavali",0
+2023-11-12,"Sunday","MR10: Chow Kit","KL Monorail",6827,2647,5039,"High",1,"Hari Deepavali",0
+2023-11-16,"Thursday","SP17: Bukit Jalil","LRT Sri Petaling",8044,762,4782,"High",0,"No listed public holiday",0
+2023-11-22,"Wednesday","PYL29: Sungai Besi","MRT Putrajaya",2976,357.875,2504.875,"High",0,"No listed public holiday",0
+2023-11-22,"Wednesday","SP15: Bandar Tasik Selatan","LRT Sri Petaling",9584,3308,7438,"High",0,"No listed public holiday",0
+2023-11-22,"Wednesday","SP16: Sungai Besi","LRT Sri Petaling",1792,412.875,1233.875,"High",0,"No listed public holiday",0
+2023-11-22,"Wednesday","SP17: Bukit Jalil","LRT Sri Petaling",36421,762,4782,"High",0,"No listed public holiday",0
+2023-11-22,"Wednesday","SP18: Sri Petaling","LRT Sri Petaling",4534,-157.125,2425.875,"High",0,"No listed public holiday",0
+2023-11-22,"Wednesday","SP19: Awan Besar","LRT Sri Petaling",4917,633.625,3946.625,"High",0,"No listed public holiday",0
+2023-11-22,"Wednesday","SP24: IOI Puchong Jaya","LRT Sri Petaling",4375,1708,3996,"High",0,"No listed public holiday",0
+2023-11-24,"Friday","MR11: Titiwangsa","KL Monorail",2173,1107.375,2162.375,"High",0,"No listed public holiday",0
+2023-12-02,"Saturday","KG20: Tun Razak Exchange","MRT Kajang",30271,1419.75,24835.75,"High",0,"No listed public holiday",0
+2023-12-03,"Sunday","KG20: Tun Razak Exchange","MRT Kajang",25959,1419.75,24835.75,"High",0,"No listed public holiday",0
+2023-12-03,"Sunday","MR10: Chow Kit","KL Monorail",5377,2647,5039,"High",0,"No listed public holiday",0
+2023-12-08,"Friday","AG07: Masjid Jamek","LRT Ampang",12444,6058.375,11587.375,"High",0,"No listed public holiday",0
+2023-12-08,"Friday","KJ11: Kampung Baru","LRT Kelana Jaya",4053,1751.875,4034.875,"High",0,"No listed public holiday",0
+2023-12-08,"Friday","MR11: Titiwangsa","KL Monorail",2231,1107.375,2162.375,"High",0,"No listed public holiday",0
+2023-12-08,"Friday","PYL29: Sungai Besi","MRT Putrajaya",3977,357.875,2504.875,"High",0,"No listed public holiday",0
+2023-12-08,"Friday","SP15: Bandar Tasik Selatan","LRT Sri Petaling",11266,3308,7438,"High",0,"No listed public holiday",0
+2023-12-08,"Friday","SP16: Sungai Besi","LRT Sri Petaling",1997,412.875,1233.875,"High",0,"No listed public holiday",0
+2023-12-08,"Friday","SP17: Bukit Jalil","LRT Sri Petaling",32618,762,4782,"High",0,"No listed public holiday",0
+2023-12-08,"Friday","SP18: Sri Petaling","LRT Sri Petaling",2611,-157.125,2425.875,"High",0,"No listed public holiday",0
+2023-12-08,"Friday","SP19: Awan Besar","LRT Sri Petaling",4344,633.625,3946.625,"High",0,"No listed public holiday",0
+2023-12-09,"Saturday","MR05: Imbi","KL Monorail",7791,2930.5,7526.5,"High",0,"No listed public holiday",0
+2023-12-09,"Saturday","SP17: Bukit Jalil","LRT Sri Petaling",8095,762,4782,"High",0,"No listed public holiday",0
+2023-12-10,"Sunday","MR05: Imbi","KL Monorail",7594,2930.5,7526.5,"High",0,"No listed public holiday",0
+2023-12-10,"Sunday","MR10: Chow Kit","KL Monorail",5636,2647,5039,"High",0,"No listed public holiday",0
+2023-12-10,"Sunday","SP16: Sungai Besi","LRT Sri Petaling",1303,412.875,1233.875,"High",0,"No listed public holiday",0
+2023-12-10,"Sunday","SP17: Bukit Jalil","LRT Sri Petaling",8939,762,4782,"High",0,"No listed public holiday",0
+2023-12-15,"Friday","SP17: Bukit Jalil","LRT Sri Petaling",6501,762,4782,"High",0,"No listed public holiday",0
+2023-12-17,"Sunday","MR10: Chow Kit","KL Monorail",5081,2647,5039,"High",0,"No listed public holiday",0
+2023-12-19,"Tuesday","MR11: Titiwangsa","KL Monorail",2205,1107.375,2162.375,"High",0,"No listed public holiday",0
+2023-12-20,"Wednesday","MR11: Titiwangsa","KL Monorail",2195,1107.375,2162.375,"High",0,"No listed public holiday",0
+2023-12-22,"Friday","MR11: Titiwangsa","KL Monorail",2250,1107.375,2162.375,"High",0,"No listed public holiday",0
+2023-12-23,"Saturday","KG05: Kwasa Sentral","MRT Kajang",4930,1207.75,4841.75,"High",0,"No listed public holiday",0
+2023-12-23,"Saturday","KJ10: KLCC","LRT Kelana Jaya",37916,6112.125,36077.125,"High",0,"No listed public holiday",0
+2023-12-23,"Saturday","MR05: Imbi","KL Monorail",7608,2930.5,7526.5,"High",0,"No listed public holiday",0
+2023-12-23,"Saturday","MR06: Bukit Bintang","KL Monorail",13694,5950.375,13303.375,"High",0,"No listed public holiday",0
+2023-12-24,"Sunday","KG18: Bukit Bintang","MRT Kajang",38333,14778.875,31775.875,"High",0,"No listed public holiday",0
+2023-12-24,"Sunday","KG20: Tun Razak Exchange","MRT Kajang",28899,1419.75,24835.75,"High",0,"No listed public holiday",0
+2023-12-24,"Sunday","KJ10: KLCC","LRT Kelana Jaya",41963,6112.125,36077.125,"High",0,"No listed public holiday",0
+2023-12-24,"Sunday","MR04: Hang Tuah","KL Monorail",8468,1400,7938,"High",0,"No listed public holiday",0
+2023-12-24,"Sunday","MR05: Imbi","KL Monorail",9333,2930.5,7526.5,"High",0,"No listed public holiday",0
+2023-12-24,"Sunday","MR06: Bukit Bintang","KL Monorail",18021,5950.375,13303.375,"High",0,"No listed public holiday",0
+2023-12-24,"Sunday","MR10: Chow Kit","KL Monorail",5522,2647,5039,"High",0,"No listed public holiday",0
+2023-12-25,"Monday","KG18: Bukit Bintang","MRT Kajang",31880,14778.875,31775.875,"High",1,"Hari Krismas",0
+2023-12-25,"Monday","KG20: Tun Razak Exchange","MRT Kajang",28099,1419.75,24835.75,"High",1,"Hari Krismas",0
+2023-12-25,"Monday","MR05: Imbi","KL Monorail",7556,2930.5,7526.5,"High",1,"Hari Krismas",0
+2023-12-25,"Monday","MR06: Bukit Bintang","KL Monorail",14813,5950.375,13303.375,"High",1,"Hari Krismas",0
+2023-12-30,"Saturday","MR05: Imbi","KL Monorail",7576,2930.5,7526.5,"High",0,"No listed public holiday",0
+2023-12-31,"Sunday","AG07: Masjid Jamek","LRT Ampang",14267,6058.375,11587.375,"High",0,"No listed public holiday",0
+2023-12-31,"Sunday","KG18: Bukit Bintang","MRT Kajang",44499,14778.875,31775.875,"High",0,"No listed public holiday",0
+2023-12-31,"Sunday","KG20: Tun Razak Exchange","MRT Kajang",34753,1419.75,24835.75,"High",0,"No listed public holiday",0
+2023-12-31,"Sunday","KG21: Cochrane","MRT Kajang",13137,4304.125,11967.125,"High",0,"No listed public holiday",0
+2023-12-31,"Sunday","KG22: Maluri","MRT Kajang",21507,4526.375,19551.375,"High",0,"No listed public holiday",0
+2023-12-31,"Sunday","KG34: Stadium Kajang","MRT Kajang",3715,1656.375,3625.375,"High",0,"No listed public holiday",0
+2023-12-31,"Sunday","KJ10: KLCC","LRT Kelana Jaya",37690,6112.125,36077.125,"High",0,"No listed public holiday",0
+2023-12-31,"Sunday","KJ11: Kampung Baru","LRT Kelana Jaya",4656,1751.875,4034.875,"High",0,"No listed public holiday",0
+2023-12-31,"Sunday","KJ14: Pasar Seni","LRT Kelana Jaya",19641,4487.625,16966.625,"High",0,"No listed public holiday",0
+2023-12-31,"Sunday","MR01: KL Sentral","KL Monorail",10337,5175.875,8728.875,"High",0,"No listed public holiday",0
+2023-12-31,"Sunday","MR04: Hang Tuah","KL Monorail",8450,1400,7938,"High",0,"No listed public holiday",0
+2023-12-31,"Sunday","MR05: Imbi","KL Monorail",9758,2930.5,7526.5,"High",0,"No listed public holiday",0
+2023-12-31,"Sunday","MR06: Bukit Bintang","KL Monorail",21813,5950.375,13303.375,"High",0,"No listed public holiday",0
+2023-12-31,"Sunday","MR10: Chow Kit","KL Monorail",7426,2647,5039,"High",0,"No listed public holiday",0
+2023-12-31,"Sunday","MR11: Titiwangsa","KL Monorail",2439,1107.375,2162.375,"High",0,"No listed public holiday",0
+2023-12-31,"Sunday","SP24: IOI Puchong Jaya","LRT Sri Petaling",4259,1708,3996,"High",0,"No listed public holiday",0
+2024-01-01,"Monday","MR10: Chow Kit","KL Monorail",5818,2647,5039,"High",1,"Tahun Baharu",0
+2024-01-13,"Saturday","SP17: Bukit Jalil","LRT Sri Petaling",9631,762,4782,"High",0,"No listed public holiday",0
+2024-02-09,"Friday","AG07: Masjid Jamek","LRT Ampang",12219,6058.375,11587.375,"High",0,"No listed public holiday",0
+2024-02-09,"Friday","MR10: Chow Kit","KL Monorail",5168,2647,5039,"High",0,"No listed public holiday",0
+2024-02-09,"Friday","SP15: Bandar Tasik Selatan","LRT Sri Petaling",7480,3308,7438,"High",0,"No listed public holiday",0
+2024-02-10,"Saturday","AG07: Masjid Jamek","LRT Ampang",16076,6058.375,11587.375,"High",1,"Tahun Baharu Cina",0
+2024-02-10,"Saturday","KG34: Stadium Kajang","MRT Kajang",3969,1656.375,3625.375,"High",1,"Tahun Baharu Cina",0
+2024-02-10,"Saturday","KJ11: Kampung Baru","LRT Kelana Jaya",4218,1751.875,4034.875,"High",1,"Tahun Baharu Cina",0
+2024-02-10,"Saturday","KJ14: Pasar Seni","LRT Kelana Jaya",22104,4487.625,16966.625,"High",1,"Tahun Baharu Cina",0
+2024-02-10,"Saturday","MR01: KL Sentral","KL Monorail",9927,5175.875,8728.875,"High",1,"Tahun Baharu Cina",0
+2024-02-10,"Saturday","MR05: Imbi","KL Monorail",9630,2930.5,7526.5,"High",1,"Tahun Baharu Cina",0
+2024-02-10,"Saturday","MR06: Bukit Bintang","KL Monorail",15938,5950.375,13303.375,"High",1,"Tahun Baharu Cina",0
+2024-02-10,"Saturday","MR10: Chow Kit","KL Monorail",7817,2647,5039,"High",1,"Tahun Baharu Cina",0
+2024-02-10,"Saturday","SP16: Sungai Besi","LRT Sri Petaling",298,412.875,1233.875,"Low",1,"Tahun Baharu Cina",0
+2024-02-10,"Saturday","SP17: Bukit Jalil","LRT Sri Petaling",471,762,4782,"Low",1,"Tahun Baharu Cina",0
+2024-02-11,"Sunday","AG07: Masjid Jamek","LRT Ampang",15649,6058.375,11587.375,"High",1,"Tahun Baharu Cina (Hari Kedua)",0
+2024-02-11,"Sunday","KG34: Stadium Kajang","MRT Kajang",3761,1656.375,3625.375,"High",1,"Tahun Baharu Cina (Hari Kedua)",0
+2024-02-11,"Sunday","KJ14: Pasar Seni","LRT Kelana Jaya",22177,4487.625,16966.625,"High",1,"Tahun Baharu Cina (Hari Kedua)",0
+2024-02-11,"Sunday","MR01: KL Sentral","KL Monorail",9085,5175.875,8728.875,"High",1,"Tahun Baharu Cina (Hari Kedua)",0
+2024-02-11,"Sunday","MR05: Imbi","KL Monorail",9438,2930.5,7526.5,"High",1,"Tahun Baharu Cina (Hari Kedua)",0
+2024-02-11,"Sunday","MR06: Bukit Bintang","KL Monorail",16303,5950.375,13303.375,"High",1,"Tahun Baharu Cina (Hari Kedua)",0
+2024-02-11,"Sunday","MR10: Chow Kit","KL Monorail",10208,2647,5039,"High",1,"Tahun Baharu Cina (Hari Kedua)",0
+2024-02-12,"Monday","MR10: Chow Kit","KL Monorail",5513,2647,5039,"High",1,"Tahun Baharu Cina (Hari Kedua) (Replacement)",0
+2024-02-12,"Monday","SP15: Bandar Tasik Selatan","LRT Sri Petaling",7853,3308,7438,"High",1,"Tahun Baharu Cina (Hari Kedua) (Replacement)",0
+2024-02-18,"Sunday","MR01: KL Sentral","KL Monorail",5044,5175.875,8728.875,"Low",0,"No listed public holiday",0
+2024-02-24,"Saturday","SP16: Sungai Besi","LRT Sri Petaling",1351,412.875,1233.875,"High",0,"No listed public holiday",0
+2024-02-24,"Saturday","SP17: Bukit Jalil","LRT Sri Petaling",17635,762,4782,"High",0,"No listed public holiday",0
+2024-02-25,"Sunday","MR10: Chow Kit","KL Monorail",5052,2647,5039,"High",0,"No listed public holiday",0
+2024-03-03,"Sunday","MR10: Chow Kit","KL Monorail",5826,2647,5039,"High",0,"No listed public holiday",0
+2024-03-10,"Sunday","MR10: Chow Kit","KL Monorail",6601,2647,5039,"High",0,"No listed public holiday",0
+2024-03-16,"Saturday","MR01: KL Sentral","KL Monorail",4912,5175.875,8728.875,"Low",0,"No listed public holiday",0
+2024-03-17,"Sunday","MR01: KL Sentral","KL Monorail",4428,5175.875,8728.875,"Low",0,"No listed public holiday",0
+2024-03-23,"Saturday","MR01: KL Sentral","KL Monorail",5088,5175.875,8728.875,"Low",0,"No listed public holiday",0
+2024-03-24,"Sunday","MR01: KL Sentral","KL Monorail",4800,5175.875,8728.875,"Low",0,"No listed public holiday",0
+2024-03-26,"Tuesday","SP17: Bukit Jalil","LRT Sri Petaling",7447,762,4782,"High",0,"No listed public holiday",0
+2024-03-28,"Thursday","MR01: KL Sentral","KL Monorail",5090,5175.875,8728.875,"Low",1,"Hari Nuzul Al-Quran",0
+2024-03-29,"Friday","AG07: Masjid Jamek","LRT Ampang",12857,6058.375,11587.375,"High",0,"No listed public holiday",0
+2024-03-30,"Saturday","AG07: Masjid Jamek","LRT Ampang",13553,6058.375,11587.375,"High",0,"No listed public holiday",0
+2024-03-31,"Sunday","AG07: Masjid Jamek","LRT Ampang",11596,6058.375,11587.375,"High",0,"No listed public holiday",0
+2024-03-31,"Sunday","MR01: KL Sentral","KL Monorail",5053,5175.875,8728.875,"Low",0,"No listed public holiday",0
+2024-04-05,"Friday","AG07: Masjid Jamek","LRT Ampang",13809,6058.375,11587.375,"High",0,"No listed public holiday",0
+2024-04-06,"Saturday","AG07: Masjid Jamek","LRT Ampang",12216,6058.375,11587.375,"High",0,"No listed public holiday",0
+2024-04-07,"Sunday","AG07: Masjid Jamek","LRT Ampang",11950,6058.375,11587.375,"High",0,"No listed public holiday",0
+2024-04-07,"Sunday","MR10: Chow Kit","KL Monorail",6092,2647,5039,"High",0,"No listed public holiday",0
+2024-04-09,"Tuesday","MR10: Chow Kit","KL Monorail",6386,2647,5039,"High",0,"No listed public holiday",0
+2024-04-10,"Wednesday","AG07: Masjid Jamek","LRT Ampang",12698,6058.375,11587.375,"High",1,"Hari Raya Puasa",0
+2024-04-10,"Wednesday","KG34: Stadium Kajang","MRT Kajang",3888,1656.375,3625.375,"High",1,"Hari Raya Puasa",0
+2024-04-10,"Wednesday","KJ10: KLCC","LRT Kelana Jaya",36430,6112.125,36077.125,"High",1,"Hari Raya Puasa",0
+2024-04-10,"Wednesday","KJ14: Pasar Seni","LRT Kelana Jaya",18168,4487.625,16966.625,"High",1,"Hari Raya Puasa",0
+2024-04-10,"Wednesday","MR06: Bukit Bintang","KL Monorail",14615,5950.375,13303.375,"High",1,"Hari Raya Puasa",0
+2024-04-10,"Wednesday","MR10: Chow Kit","KL Monorail",7654,2647,5039,"High",1,"Hari Raya Puasa",0
+2024-04-11,"Thursday","KG34: Stadium Kajang","MRT Kajang",3836,1656.375,3625.375,"High",1,"Hari Raya Puasa (Hari Kedua)",0
+2024-04-11,"Thursday","KJ14: Pasar Seni","LRT Kelana Jaya",17610,4487.625,16966.625,"High",1,"Hari Raya Puasa (Hari Kedua)",0
+2024-04-11,"Thursday","MR06: Bukit Bintang","KL Monorail",14516,5950.375,13303.375,"High",1,"Hari Raya Puasa (Hari Kedua)",0
+2024-04-11,"Thursday","MR10: Chow Kit","KL Monorail",9380,2647,5039,"High",1,"Hari Raya Puasa (Hari Kedua)",0
+2024-04-12,"Friday","MR10: Chow Kit","KL Monorail",5660,2647,5039,"High",0,"No listed public holiday",0
+2024-04-13,"Saturday","AG07: Masjid Jamek","LRT Ampang",5794,6058.375,11587.375,"Low",0,"No listed public holiday",0
+2024-04-14,"Sunday","AG07: Masjid Jamek","LRT Ampang",5976,6058.375,11587.375,"Low",0,"No listed public holiday",0
+2024-04-14,"Sunday","KG25: Taman Mutiara","MRT Kajang",2602,2842.25,9270.25,"Low",0,"No listed public holiday",0
+2024-04-14,"Sunday","KJ11: Kampung Baru","LRT Kelana Jaya",1741,1751.875,4034.875,"Low",0,"No listed public holiday",0
+2024-04-14,"Sunday","MR01: KL Sentral","KL Monorail",4961,5175.875,8728.875,"Low",0,"No listed public holiday",0
+2024-04-14,"Sunday","SP15: Bandar Tasik Selatan","LRT Sri Petaling",7831,3308,7438,"High",0,"No listed public holiday",0
+2024-04-27,"Saturday","SP17: Bukit Jalil","LRT Sri Petaling",6237,762,4782,"High",0,"No listed public holiday",0
+2024-05-07,"Tuesday","MR01: KL Sentral","KL Monorail",3125,5175.875,8728.875,"Low",0,"No listed public holiday",9
+2024-05-07,"Tuesday","MR05: Imbi","KL Monorail",1271,2930.5,7526.5,"Low",0,"No listed public holiday",9
+2024-05-07,"Tuesday","MR06: Bukit Bintang","KL Monorail",3902,5950.375,13303.375,"Low",0,"No listed public holiday",9
+2024-05-08,"Wednesday","MR01: KL Sentral","KL Monorail",3788,5175.875,8728.875,"Low",0,"No listed public holiday",0
+2024-05-08,"Wednesday","MR05: Imbi","KL Monorail",2245,2930.5,7526.5,"Low",0,"No listed public holiday",0
+2024-05-08,"Wednesday","MR06: Bukit Bintang","KL Monorail",3251,5950.375,13303.375,"Low",0,"No listed public holiday",0
+2024-05-08,"Wednesday","MR10: Chow Kit","KL Monorail",2458,2647,5039,"Low",0,"No listed public holiday",0
+2024-05-12,"Sunday","MR10: Chow Kit","KL Monorail",5740,2647,5039,"High",0,"No listed public holiday",0
+2024-05-17,"Friday","AG07: Masjid Jamek","LRT Ampang",11883,6058.375,11587.375,"High",0,"No listed public holiday",0
+2024-05-18,"Saturday","AG07: Masjid Jamek","LRT Ampang",12594,6058.375,11587.375,"High",0,"No listed public holiday",0
+2024-05-22,"Wednesday","AG07: Masjid Jamek","LRT Ampang",5994,6058.375,11587.375,"Low",1,"Hari Wesak",0
+2024-05-24,"Friday","AG04: PWTC","LRT Ampang",10504,708.5,7580.5,"High",0,"No listed public holiday",0
+2024-05-25,"Saturday","AG04: PWTC","LRT Ampang",18487,708.5,7580.5,"High",0,"No listed public holiday",0
+2024-05-26,"Sunday","AG04: PWTC","LRT Ampang",17139,708.5,7580.5,"High",0,"No listed public holiday",0
+2024-05-27,"Monday","AG04: PWTC","LRT Ampang",12748,708.5,7580.5,"High",0,"No listed public holiday",0
+2024-05-28,"Tuesday","AG04: PWTC","LRT Ampang",13614,708.5,7580.5,"High",0,"No listed public holiday",0
+2024-05-29,"Wednesday","AG04: PWTC","LRT Ampang",16208,708.5,7580.5,"High",0,"No listed public holiday",0
+2024-05-30,"Thursday","AG04: PWTC","LRT Ampang",16990,708.5,7580.5,"High",0,"No listed public holiday",0
+2024-05-31,"Friday","AG04: PWTC","LRT Ampang",17265,708.5,7580.5,"High",0,"No listed public holiday",0
+2024-06-01,"Saturday","AG04: PWTC","LRT Ampang",24219,708.5,7580.5,"High",0,"No listed public holiday",0
+2024-06-01,"Saturday","MR05: Imbi","KL Monorail",7534,2930.5,7526.5,"High",0,"No listed public holiday",0
+2024-06-02,"Sunday","AG04: PWTC","LRT Ampang",18357,708.5,7580.5,"High",0,"No listed public holiday",0
+2024-06-02,"Sunday","KG34: Stadium Kajang","MRT Kajang",3628,1656.375,3625.375,"High",0,"No listed public holiday",0
+2024-06-02,"Sunday","MR05: Imbi","KL Monorail",8390,2930.5,7526.5,"High",0,"No listed public holiday",0
+2024-06-02,"Sunday","MR06: Bukit Bintang","KL Monorail",13749,5950.375,13303.375,"High",0,"No listed public holiday",0
+2024-06-02,"Sunday","MR10: Chow Kit","KL Monorail",5766,2647,5039,"High",0,"No listed public holiday",0
+2024-06-08,"Saturday","SP17: Bukit Jalil","LRT Sri Petaling",5523,762,4782,"High",0,"No listed public holiday",0
+2024-06-09,"Sunday","MR10: Chow Kit","KL Monorail",5493,2647,5039,"High",0,"No listed public holiday",0
+2024-06-09,"Sunday","SP17: Bukit Jalil","LRT Sri Petaling",5076,762,4782,"High",0,"No listed public holiday",0
+2024-06-11,"Tuesday","SP17: Bukit Jalil","LRT Sri Petaling",6834,762,4782,"High",0,"No listed public holiday",0
+2024-06-14,"Friday","SP15: Bandar Tasik Selatan","LRT Sri Petaling",7710,3308,7438,"High",0,"No listed public holiday",0
+2024-06-16,"Sunday","MR10: Chow Kit","KL Monorail",6904,2647,5039,"High",0,"No listed public holiday",0
+2024-06-17,"Monday","MR10: Chow Kit","KL Monorail",6552,2647,5039,"High",1,"Hari Raya Qurban",0
+2024-06-18,"Tuesday","MR10: Chow Kit","KL Monorail",5510,2647,5039,"High",0,"No listed public holiday",1
+2024-06-18,"Tuesday","SP15: Bandar Tasik Selatan","LRT Sri Petaling",7638,3308,7438,"High",0,"No listed public holiday",1
+2024-06-22,"Saturday","SP17: Bukit Jalil","LRT Sri Petaling",5245,762,4782,"High",0,"No listed public holiday",0
+2024-06-23,"Sunday","AG01: Sentul Timur","LRT Ampang",6807,419,6539,"High",0,"No listed public holiday",0
+2024-06-23,"Sunday","AG02: Sentul","LRT Ampang",4941,561,4193,"High",0,"No listed public holiday",0
+2024-07-07,"Sunday","KJ14: Pasar Seni","LRT Kelana Jaya",18243,4487.625,16966.625,"High",1,"Awal Muharam (Maal Hijrah)",0
+2024-07-07,"Sunday","MR10: Chow Kit","KL Monorail",5890,2647,5039,"High",1,"Awal Muharam (Maal Hijrah)",0
+2024-07-19,"Friday","MR01: KL Sentral","KL Monorail",4700,5175.875,8728.875,"Low",0,"No listed public holiday",3
+2024-07-27,"Saturday","SP17: Bukit Jalil","LRT Sri Petaling",9662,762,4782,"High",0,"No listed public holiday",0
+2024-08-04,"Sunday","MR10: Chow Kit","KL Monorail",5192,2647,5039,"High",0,"No listed public holiday",0
+2024-08-11,"Sunday","MR10: Chow Kit","KL Monorail",5210,2647,5039,"High",0,"No listed public holiday",0
+2024-08-17,"Saturday","MR03: Maharajalela","KL Monorail",3154,7,2033,"High",0,"No listed public holiday",0
+2024-08-18,"Sunday","MR10: Chow Kit","KL Monorail",5213,2647,5039,"High",0,"No listed public holiday",0
+2024-08-24,"Saturday","PYL29: Sungai Besi","MRT Putrajaya",2855,357.875,2504.875,"High",0,"No listed public holiday",0
+2024-08-24,"Saturday","SP15: Bandar Tasik Selatan","LRT Sri Petaling",7460,3308,7438,"High",0,"No listed public holiday",0
+2024-08-24,"Saturday","SP16: Sungai Besi","LRT Sri Petaling",1576,412.875,1233.875,"High",0,"No listed public holiday",0
+2024-08-24,"Saturday","SP17: Bukit Jalil","LRT Sri Petaling",21396,762,4782,"High",0,"No listed public holiday",0
+2024-08-31,"Saturday","KG18: Bukit Bintang","MRT Kajang",31815,14778.875,31775.875,"High",1,"Hari Kebangsaan",0
+2024-08-31,"Saturday","KJ14: Pasar Seni","LRT Kelana Jaya",18330,4487.625,16966.625,"High",1,"Hari Kebangsaan",0
+2024-08-31,"Saturday","MR06: Bukit Bintang","KL Monorail",13967,5950.375,13303.375,"High",1,"Hari Kebangsaan",0
+2024-08-31,"Saturday","MR10: Chow Kit","KL Monorail",6747,2647,5039,"High",1,"Hari Kebangsaan",0
+2024-08-31,"Saturday","PYL15: Jalan Ipoh","MRT Putrajaya",2225,-266.375,1306.625,"High",1,"Hari Kebangsaan",0
+2024-08-31,"Saturday","PYL41: Putrajaya Sentral","MRT Putrajaya",11531,27.875,5222.875,"High",1,"Hari Kebangsaan",0
+2024-09-01,"Sunday","MR01: KL Sentral","KL Monorail",4730,5175.875,8728.875,"Low",0,"No listed public holiday",0
+2024-09-04,"Wednesday","SP17: Bukit Jalil","LRT Sri Petaling",4805,762,4782,"High",0,"No listed public holiday",0
+2024-09-08,"Sunday","MR10: Chow Kit","KL Monorail",5201,2647,5039,"High",0,"No listed public holiday",0
+2024-09-13,"Friday","SP15: Bandar Tasik Selatan","LRT Sri Petaling",7519,3308,7438,"High",0,"No listed public holiday",0
+2024-09-15,"Sunday","AG07: Masjid Jamek","LRT Ampang",13028,6058.375,11587.375,"High",0,"No listed public holiday",0
+2024-09-15,"Sunday","KG18: Bukit Bintang","MRT Kajang",32144,14778.875,31775.875,"High",0,"No listed public holiday",0
+2024-09-15,"Sunday","KJ14: Pasar Seni","LRT Kelana Jaya",19005,4487.625,16966.625,"High",0,"No listed public holiday",0
+2024-09-15,"Sunday","MR06: Bukit Bintang","KL Monorail",14768,5950.375,13303.375,"High",0,"No listed public holiday",0
+2024-09-15,"Sunday","MR10: Chow Kit","KL Monorail",6231,2647,5039,"High",0,"No listed public holiday",0
+2024-09-16,"Monday","MR10: Chow Kit","KL Monorail",5487,2647,5039,"High",1,"Hari Malaysia; Hari Keputeraan Nabi Muhammad S.A.W. (Maulidur Rasul)",0
+2024-09-17,"Tuesday","SP15: Bandar Tasik Selatan","LRT Sri Petaling",8273,3308,7438,"High",0,"No listed public holiday",0
+2024-09-17,"Tuesday","SP17: Bukit Jalil","LRT Sri Petaling",11887,762,4782,"High",0,"No listed public holiday",0
+2024-09-22,"Sunday","MR01: KL Sentral","KL Monorail",5081,5175.875,8728.875,"Low",0,"No listed public holiday",0
+2024-10-05,"Saturday","AG07: Masjid Jamek","LRT Ampang",13284,6058.375,11587.375,"High",0,"No listed public holiday",0
+2024-10-06,"Sunday","AG07: Masjid Jamek","LRT Ampang",15479,6058.375,11587.375,"High",0,"No listed public holiday",0
+2024-10-06,"Sunday","KJ14: Pasar Seni","LRT Kelana Jaya",19070,4487.625,16966.625,"High",0,"No listed public holiday",0
+2024-10-06,"Sunday","MR10: Chow Kit","KL Monorail",6133,2647,5039,"High",0,"No listed public holiday",0
+2024-10-13,"Sunday","KJ14: Pasar Seni","LRT Kelana Jaya",17712,4487.625,16966.625,"High",0,"No listed public holiday",0
+2024-10-13,"Sunday","MR10: Chow Kit","KL Monorail",5750,2647,5039,"High",0,"No listed public holiday",0
+2024-10-20,"Sunday","MR10: Chow Kit","KL Monorail",5105,2647,5039,"High",0,"No listed public holiday",0
+2024-10-24,"Thursday","SP17: Bukit Jalil","LRT Sri Petaling",5219,762,4782,"High",0,"No listed public holiday",0
+2024-10-25,"Friday","SP17: Bukit Jalil","LRT Sri Petaling",5866,762,4782,"High",0,"No listed public holiday",0
+2024-10-26,"Saturday","SP16: Sungai Besi","LRT Sri Petaling",1604,412.875,1233.875,"High",0,"No listed public holiday",0
+2024-10-26,"Saturday","SP17: Bukit Jalil","LRT Sri Petaling",24303,762,4782,"High",0,"No listed public holiday",0
+2024-10-26,"Saturday","SP18: Sri Petaling","LRT Sri Petaling",2939,-157.125,2425.875,"High",0,"No listed public holiday",0
+2024-10-26,"Saturday","SP19: Awan Besar","LRT Sri Petaling",5017,633.625,3946.625,"High",0,"No listed public holiday",0
+2024-10-26,"Saturday","SP24: IOI Puchong Jaya","LRT Sri Petaling",4676,1708,3996,"High",0,"No listed public holiday",0
+2024-10-31,"Thursday","KG18: Bukit Bintang","MRT Kajang",32062,14778.875,31775.875,"High",1,"Hari Deepavali",0
+2024-10-31,"Thursday","MR05: Imbi","KL Monorail",7654,2930.5,7526.5,"High",1,"Hari Deepavali",0
+2024-10-31,"Thursday","MR06: Bukit Bintang","KL Monorail",13390,5950.375,13303.375,"High",1,"Hari Deepavali",0
+2024-10-31,"Thursday","MR10: Chow Kit","KL Monorail",5436,2647,5039,"High",1,"Hari Deepavali",0
+2024-11-10,"Sunday","MR10: Chow Kit","KL Monorail",5481,2647,5039,"High",0,"No listed public holiday",0
+2024-11-17,"Sunday","MR10: Chow Kit","KL Monorail",5337,2647,5039,"High",0,"No listed public holiday",0
+2024-11-21,"Thursday","SP17: Bukit Jalil","LRT Sri Petaling",8880,762,4782,"High",0,"No listed public holiday",0
+2024-11-23,"Saturday","MR03: Maharajalela","KL Monorail",2118,7,2033,"High",0,"No listed public holiday",0
+2024-11-23,"Saturday","SP17: Bukit Jalil","LRT Sri Petaling",15450,762,4782,"High",0,"No listed public holiday",0
+2024-11-30,"Saturday","MR06: Bukit Bintang","KL Monorail",13917,5950.375,13303.375,"High",0,"No listed public holiday",0
+2024-11-30,"Saturday","SP17: Bukit Jalil","LRT Sri Petaling",5509,762,4782,"High",0,"No listed public holiday",0
+2024-12-01,"Sunday","MR10: Chow Kit","KL Monorail",5822,2647,5039,"High",0,"No listed public holiday",0
+2024-12-06,"Friday","PYL34: UPM","MRT Putrajaya",2488,-74.625,2468.375,"High",0,"No listed public holiday",0
+2024-12-07,"Saturday","MR06: Bukit Bintang","KL Monorail",13393,5950.375,13303.375,"High",0,"No listed public holiday",0
+2024-12-07,"Saturday","SP17: Bukit Jalil","LRT Sri Petaling",5695,762,4782,"High",0,"No listed public holiday",0
+2024-12-08,"Sunday","KJ14: Pasar Seni","LRT Kelana Jaya",17155,4487.625,16966.625,"High",0,"No listed public holiday",1
+2024-12-08,"Sunday","MR10: Chow Kit","KL Monorail",6033,2647,5039,"High",0,"No listed public holiday",0
+2024-12-11,"Wednesday","MR10: Chow Kit","KL Monorail",5118,2647,5039,"High",1,"Hari Keputeraan Sultan Selangor",0
+2024-12-14,"Saturday","KG17: Merdeka","MRT Kajang",5578,-930.5,5155.5,"High",0,"No listed public holiday",0
+2024-12-14,"Saturday","MR03: Maharajalela","KL Monorail",6639,7,2033,"High",0,"No listed public holiday",0
+2024-12-14,"Saturday","MR06: Bukit Bintang","KL Monorail",14440,5950.375,13303.375,"High",0,"No listed public holiday",0
+2024-12-15,"Sunday","MR10: Chow Kit","KL Monorail",5473,2647,5039,"High",0,"No listed public holiday",0
+2024-12-20,"Friday","SP15: Bandar Tasik Selatan","LRT Sri Petaling",9190,3308,7438,"High",0,"No listed public holiday",0
+2024-12-20,"Friday","SP16: Sungai Besi","LRT Sri Petaling",1391,412.875,1233.875,"High",0,"No listed public holiday",0
+2024-12-20,"Friday","SP17: Bukit Jalil","LRT Sri Petaling",10552,762,4782,"High",0,"No listed public holiday",0
+2024-12-21,"Saturday","KG18: Bukit Bintang","MRT Kajang",32314,14778.875,31775.875,"High",0,"No listed public holiday",0
+2024-12-21,"Saturday","KJ10: KLCC","LRT Kelana Jaya",38070,6112.125,36077.125,"High",0,"No listed public holiday",0
+2024-12-21,"Saturday","MR06: Bukit Bintang","KL Monorail",14277,5950.375,13303.375,"High",0,"No listed public holiday",0
+2024-12-22,"Sunday","KG18: Bukit Bintang","MRT Kajang",33201,14778.875,31775.875,"High",0,"No listed public holiday",0
+2024-12-22,"Sunday","KJ10: KLCC","LRT Kelana Jaya",36676,6112.125,36077.125,"High",0,"No listed public holiday",0
+2024-12-22,"Sunday","KJ14: Pasar Seni","LRT Kelana Jaya",17984,4487.625,16966.625,"High",0,"No listed public holiday",0
+2024-12-22,"Sunday","MR06: Bukit Bintang","KL Monorail",14640,5950.375,13303.375,"High",0,"No listed public holiday",0
+2024-12-22,"Sunday","MR10: Chow Kit","KL Monorail",5529,2647,5039,"High",0,"No listed public holiday",0
+2024-12-23,"Monday","MR06: Bukit Bintang","KL Monorail",13836,5950.375,13303.375,"High",0,"No listed public holiday",0
+2024-12-24,"Tuesday","KG18: Bukit Bintang","MRT Kajang",37368,14778.875,31775.875,"High",0,"No listed public holiday",0
+2024-12-24,"Tuesday","MR06: Bukit Bintang","KL Monorail",15127,5950.375,13303.375,"High",0,"No listed public holiday",0
+2024-12-25,"Wednesday","KG18: Bukit Bintang","MRT Kajang",43731,14778.875,31775.875,"High",1,"Hari Krismas",0
+2024-12-25,"Wednesday","KG20: Tun Razak Exchange","MRT Kajang",24937,1419.75,24835.75,"High",1,"Hari Krismas",0
+2024-12-25,"Wednesday","KG21: Cochrane","MRT Kajang",12878,4304.125,11967.125,"High",1,"Hari Krismas",0
+2024-12-25,"Wednesday","MR05: Imbi","KL Monorail",9757,2930.5,7526.5,"High",1,"Hari Krismas",0
+2024-12-25,"Wednesday","MR06: Bukit Bintang","KL Monorail",18773,5950.375,13303.375,"High",1,"Hari Krismas",0
+2024-12-25,"Wednesday","MR10: Chow Kit","KL Monorail",5558,2647,5039,"High",1,"Hari Krismas",0
+2024-12-31,"Tuesday","AG07: Masjid Jamek","LRT Ampang",16145,6058.375,11587.375,"High",0,"No listed public holiday",0
+2024-12-31,"Tuesday","KG16: Pasar Seni","MRT Kajang",11176,3074.5,9656.5,"High",0,"No listed public holiday",0
+2024-12-31,"Tuesday","KG18: Bukit Bintang","MRT Kajang",49848,14778.875,31775.875,"High",0,"No listed public holiday",0
+2024-12-31,"Tuesday","KG20: Tun Razak Exchange","MRT Kajang",35874,1419.75,24835.75,"High",0,"No listed public holiday",0
+2024-12-31,"Tuesday","KG21: Cochrane","MRT Kajang",12838,4304.125,11967.125,"High",0,"No listed public holiday",0
+2024-12-31,"Tuesday","KG22: Maluri","MRT Kajang",24430,4526.375,19551.375,"High",0,"No listed public holiday",0
+2024-12-31,"Tuesday","KG34: Stadium Kajang","MRT Kajang",3950,1656.375,3625.375,"High",0,"No listed public holiday",0
+2024-12-31,"Tuesday","KJ10: KLCC","LRT Kelana Jaya",46914,6112.125,36077.125,"High",0,"No listed public holiday",0
+2024-12-31,"Tuesday","KJ11: Kampung Baru","LRT Kelana Jaya",5611,1751.875,4034.875,"High",0,"No listed public holiday",0
+2024-12-31,"Tuesday","KJ14: Pasar Seni","LRT Kelana Jaya",17920,4487.625,16966.625,"High",0,"No listed public holiday",0
+2024-12-31,"Tuesday","MR01: KL Sentral","KL Monorail",10505,5175.875,8728.875,"High",0,"No listed public holiday",0
+2024-12-31,"Tuesday","MR04: Hang Tuah","KL Monorail",8456,1400,7938,"High",0,"No listed public holiday",0
+2024-12-31,"Tuesday","MR06: Bukit Bintang","KL Monorail",21800,5950.375,13303.375,"High",0,"No listed public holiday",0
+2024-12-31,"Tuesday","MR10: Chow Kit","KL Monorail",8520,2647,5039,"High",0,"No listed public holiday",0
+2024-12-31,"Tuesday","MR11: Titiwangsa","KL Monorail",2530,1107.375,2162.375,"High",0,"No listed public holiday",0
+2024-12-31,"Tuesday","PYL17: Titiwangsa","MRT Putrajaya",1208,222.5,1034.5,"High",0,"No listed public holiday",0
+2024-12-31,"Tuesday","PYL34: UPM","MRT Putrajaya",2671,-74.625,2468.375,"High",0,"No listed public holiday",0
+2024-12-31,"Tuesday","PYL39: Cyberjaya Utara","MRT Putrajaya",2538,-135.5,2460.5,"High",0,"No listed public holiday",0
+2025-01-01,"Wednesday","KG18: Bukit Bintang","MRT Kajang",32217,14778.875,31775.875,"High",1,"Tahun Baharu",0
+2025-01-01,"Wednesday","KJ14: Pasar Seni","LRT Kelana Jaya",18442,4487.625,16966.625,"High",1,"Tahun Baharu",0
+2025-01-01,"Wednesday","MR05: Imbi","KL Monorail",7906,2930.5,7526.5,"High",1,"Tahun Baharu",0
+2025-01-01,"Wednesday","MR06: Bukit Bintang","KL Monorail",15019,5950.375,13303.375,"High",1,"Tahun Baharu",0
+2025-01-01,"Wednesday","MR10: Chow Kit","KL Monorail",7614,2647,5039,"High",1,"Tahun Baharu",0
+2025-01-02,"Thursday","KJ11: Kampung Baru","LRT Kelana Jaya",4079,1751.875,4034.875,"High",0,"No listed public holiday",0
+2025-01-10,"Friday","SP17: Bukit Jalil","LRT Sri Petaling",4816,762,4782,"High",0,"No listed public holiday",0
+2025-01-11,"Saturday","MR03: Maharajalela","KL Monorail",2137,7,2033,"High",0,"No listed public holiday",0
+2025-01-12,"Sunday","KJ14: Pasar Seni","LRT Kelana Jaya",17595,4487.625,16966.625,"High",0,"No listed public holiday",0
+2025-01-12,"Sunday","MR10: Chow Kit","KL Monorail",5625,2647,5039,"High",0,"No listed public holiday",0
+2025-01-29,"Wednesday","AG07: Masjid Jamek","LRT Ampang",14103,6058.375,11587.375,"High",1,"Tahun Baharu Cina",0
+2025-01-29,"Wednesday","KG18: Bukit Bintang","MRT Kajang",33098,14778.875,31775.875,"High",1,"Tahun Baharu Cina",0
+2025-01-29,"Wednesday","KG34: Stadium Kajang","MRT Kajang",4416,1656.375,3625.375,"High",1,"Tahun Baharu Cina",0
+2025-01-29,"Wednesday","KJ11: Kampung Baru","LRT Kelana Jaya",5434,1751.875,4034.875,"High",1,"Tahun Baharu Cina",0
+2025-01-29,"Wednesday","KJ14: Pasar Seni","LRT Kelana Jaya",25775,4487.625,16966.625,"High",1,"Tahun Baharu Cina",0
+2025-01-29,"Wednesday","MR01: KL Sentral","KL Monorail",10625,5175.875,8728.875,"High",1,"Tahun Baharu Cina",0
+2025-01-29,"Wednesday","MR05: Imbi","KL Monorail",9316,2930.5,7526.5,"High",1,"Tahun Baharu Cina",0
+2025-01-29,"Wednesday","MR06: Bukit Bintang","KL Monorail",17909,5950.375,13303.375,"High",1,"Tahun Baharu Cina",0
+2025-01-29,"Wednesday","MR10: Chow Kit","KL Monorail",7596,2647,5039,"High",1,"Tahun Baharu Cina",0
+2025-01-29,"Wednesday","SP15: Bandar Tasik Selatan","LRT Sri Petaling",7983,3308,7438,"High",1,"Tahun Baharu Cina",0
+2025-01-30,"Thursday","KJ14: Pasar Seni","LRT Kelana Jaya",21118,4487.625,16966.625,"High",1,"Tahun Baharu Cina (Hari Kedua)",0
+2025-01-30,"Thursday","MR05: Imbi","KL Monorail",7758,2930.5,7526.5,"High",1,"Tahun Baharu Cina (Hari Kedua)",0
+2025-01-30,"Thursday","MR06: Bukit Bintang","KL Monorail",14465,5950.375,13303.375,"High",1,"Tahun Baharu Cina (Hari Kedua)",0
+2025-01-30,"Thursday","MR10: Chow Kit","KL Monorail",6141,2647,5039,"High",1,"Tahun Baharu Cina (Hari Kedua)",0
+2025-02-01,"Saturday","SP17: Bukit Jalil","LRT Sri Petaling",8014,762,4782,"High",1,"Hari Wilayah Persekutuan",0
+2025-02-02,"Sunday","SP15: Bandar Tasik Selatan","LRT Sri Petaling",8436,3308,7438,"High",0,"No listed public holiday",0
+2025-02-03,"Monday","SP15: Bandar Tasik Selatan","LRT Sri Petaling",7495,3308,7438,"High",0,"No listed public holiday",0
+2025-02-08,"Saturday","MR06: Bukit Bintang","KL Monorail",13415,5950.375,13303.375,"High",0,"No listed public holiday",0
+2025-02-09,"Sunday","KJ14: Pasar Seni","LRT Kelana Jaya",19579,4487.625,16966.625,"High",0,"No listed public holiday",0
+2025-02-09,"Sunday","MR10: Chow Kit","KL Monorail",5554,2647,5039,"High",0,"No listed public holiday",0
+2025-02-12,"Wednesday","SP17: Bukit Jalil","LRT Sri Petaling",7286,762,4782,"High",0,"No listed public holiday",0
+2025-02-15,"Saturday","SP16: Sungai Besi","LRT Sri Petaling",1298,412.875,1233.875,"High",0,"No listed public holiday",0
+2025-02-15,"Saturday","SP17: Bukit Jalil","LRT Sri Petaling",20419,762,4782,"High",0,"No listed public holiday",0
+2025-02-15,"Saturday","SP19: Awan Besar","LRT Sri Petaling",4285,633.625,3946.625,"High",0,"No listed public holiday",0
+2025-02-15,"Saturday","SP24: IOI Puchong Jaya","LRT Sri Petaling",4151,1708,3996,"High",0,"No listed public holiday",0
+2025-02-18,"Tuesday","SP17: Bukit Jalil","LRT Sri Petaling",8744,762,4782,"High",0,"No listed public holiday",0
+2025-02-23,"Sunday","MR10: Chow Kit","KL Monorail",5111,2647,5039,"High",0,"No listed public holiday",0
+2025-02-24,"Monday","SP17: Bukit Jalil","LRT Sri Petaling",5512,762,4782,"High",0,"No listed public holiday",0
+2025-03-02,"Sunday","MR01: KL Sentral","KL Monorail",4588,5175.875,8728.875,"Low",0,"No listed public holiday",0
+2025-03-09,"Sunday","MR01: KL Sentral","KL Monorail",5154,5175.875,8728.875,"Low",0,"No listed public holiday",0
+2025-03-15,"Saturday","AG07: Masjid Jamek","LRT Ampang",11663,6058.375,11587.375,"High",0,"No listed public holiday",0
+2025-03-18,"Tuesday","MR01: KL Sentral","KL Monorail",4986,5175.875,8728.875,"Low",1,"Hari Nuzul Al-Quran",0
+2025-03-18,"Tuesday","MR11: Titiwangsa","KL Monorail",1098,1107.375,2162.375,"Low",1,"Hari Nuzul Al-Quran",0
+2025-03-21,"Friday","AG07: Masjid Jamek","LRT Ampang",12201,6058.375,11587.375,"High",0,"No listed public holiday",0
+2025-03-22,"Saturday","AG06: Bandaraya","LRT Ampang",11686,-580.75,11231.25,"High",0,"No listed public holiday",0
+2025-03-22,"Saturday","AG07: Masjid Jamek","LRT Ampang",13101,6058.375,11587.375,"High",0,"No listed public holiday",0
+2025-03-23,"Sunday","MR01: KL Sentral","KL Monorail",5136,5175.875,8728.875,"Low",0,"No listed public holiday",0
+2025-03-28,"Friday","AG07: Masjid Jamek","LRT Ampang",11760,6058.375,11587.375,"High",0,"No listed public holiday",0
+2025-03-30,"Sunday","MR10: Chow Kit","KL Monorail",6907,2647,5039,"High",0,"No listed public holiday",0
+2025-03-31,"Monday","KJ14: Pasar Seni","LRT Kelana Jaya",17506,4487.625,16966.625,"High",1,"Hari Raya Puasa",0
+2025-03-31,"Monday","MR06: Bukit Bintang","KL Monorail",15410,5950.375,13303.375,"High",1,"Hari Raya Puasa",0
+2025-03-31,"Monday","MR10: Chow Kit","KL Monorail",7664,2647,5039,"High",1,"Hari Raya Puasa",0
+2025-04-01,"Tuesday","MR06: Bukit Bintang","KL Monorail",13344,5950.375,13303.375,"High",1,"Hari Raya Puasa (Hari Kedua)",0
+2025-04-01,"Tuesday","MR10: Chow Kit","KL Monorail",8522,2647,5039,"High",1,"Hari Raya Puasa (Hari Kedua)",0
+2025-04-02,"Wednesday","MR10: Chow Kit","KL Monorail",5489,2647,5039,"High",0,"No listed public holiday",0
+2025-04-05,"Saturday","AG07: Masjid Jamek","LRT Ampang",5248,6058.375,11587.375,"Low",0,"No listed public holiday",0
+2025-04-06,"Sunday","AG07: Masjid Jamek","LRT Ampang",5980,6058.375,11587.375,"Low",0,"No listed public holiday",0
+2025-04-06,"Sunday","SP15: Bandar Tasik Selatan","LRT Sri Petaling",7881,3308,7438,"High",0,"No listed public holiday",0
+2025-04-26,"Saturday","SP16: Sungai Besi","LRT Sri Petaling",1258,412.875,1233.875,"High",0,"No listed public holiday",0
+2025-04-26,"Saturday","SP17: Bukit Jalil","LRT Sri Petaling",13729,762,4782,"High",0,"No listed public holiday",0
+2025-05-01,"Thursday","KG21: Cochrane","MRT Kajang",12154,4304.125,11967.125,"High",1,"Hari Pekerja",0
+2025-05-10,"Saturday","SP17: Bukit Jalil","LRT Sri Petaling",19364,762,4782,"High",0,"No listed public holiday",0
+2025-05-10,"Saturday","SP19: Awan Besar","LRT Sri Petaling",3998,633.625,3946.625,"High",0,"No listed public holiday",0
+2025-05-11,"Sunday","KJ14: Pasar Seni","LRT Kelana Jaya",19815,4487.625,16966.625,"High",0,"No listed public holiday",0
+2025-05-11,"Sunday","MR05: Imbi","KL Monorail",7630,2930.5,7526.5,"High",0,"No listed public holiday",0
+2025-05-11,"Sunday","MR06: Bukit Bintang","KL Monorail",13650,5950.375,13303.375,"High",0,"No listed public holiday",0
+2025-05-11,"Sunday","MR10: Chow Kit","KL Monorail",5155,2647,5039,"High",0,"No listed public holiday",0
+2025-05-17,"Saturday","SP17: Bukit Jalil","LRT Sri Petaling",5902,762,4782,"High",0,"No listed public holiday",0
+2025-05-23,"Friday","AG04: PWTC","LRT Ampang",11454,708.5,7580.5,"High",0,"No listed public holiday",0
+2025-05-24,"Saturday","AG04: PWTC","LRT Ampang",19197,708.5,7580.5,"High",0,"No listed public holiday",0
+2025-05-25,"Sunday","AG04: PWTC","LRT Ampang",14290,708.5,7580.5,"High",0,"No listed public holiday",0
+2025-05-26,"Monday","AG04: PWTC","LRT Ampang",9088,708.5,7580.5,"High",0,"No listed public holiday",0
+2025-05-27,"Tuesday","AG04: PWTC","LRT Ampang",9185,708.5,7580.5,"High",0,"No listed public holiday",0
+2025-05-28,"Wednesday","AG04: PWTC","LRT Ampang",10142,708.5,7580.5,"High",0,"No listed public holiday",0
+2025-05-28,"Wednesday","PYL29: Sungai Besi","MRT Putrajaya",2908,357.875,2504.875,"High",0,"No listed public holiday",0
+2025-05-28,"Wednesday","SP15: Bandar Tasik Selatan","LRT Sri Petaling",8227,3308,7438,"High",0,"No listed public holiday",0
+2025-05-28,"Wednesday","SP16: Sungai Besi","LRT Sri Petaling",1378,412.875,1233.875,"High",0,"No listed public holiday",0
+2025-05-28,"Wednesday","SP17: Bukit Jalil","LRT Sri Petaling",23011,762,4782,"High",0,"No listed public holiday",0
+2025-05-28,"Wednesday","SP19: Awan Besar","LRT Sri Petaling",4335,633.625,3946.625,"High",0,"No listed public holiday",0
+2025-05-28,"Wednesday","SP24: IOI Puchong Jaya","LRT Sri Petaling",4212,1708,3996,"High",0,"No listed public holiday",0
+2025-05-29,"Thursday","AG04: PWTC","LRT Ampang",16344,708.5,7580.5,"High",0,"No listed public holiday",0
+2025-05-30,"Friday","AG04: PWTC","LRT Ampang",18673,708.5,7580.5,"High",0,"No listed public holiday",0
+2025-05-30,"Friday","SP15: Bandar Tasik Selatan","LRT Sri Petaling",8125,3308,7438,"High",0,"No listed public holiday",0
+2025-05-31,"Saturday","AG04: PWTC","LRT Ampang",25344,708.5,7580.5,"High",0,"No listed public holiday",0
+2025-05-31,"Saturday","KG21: Cochrane","MRT Kajang",13025,4304.125,11967.125,"High",0,"No listed public holiday",0
+2025-05-31,"Saturday","MR06: Bukit Bintang","KL Monorail",13967,5950.375,13303.375,"High",0,"No listed public holiday",0
+2025-06-01,"Sunday","AG04: PWTC","LRT Ampang",23146,708.5,7580.5,"High",0,"No listed public holiday",0
+2025-06-01,"Sunday","KG16: Pasar Seni","MRT Kajang",9821,3074.5,9656.5,"High",0,"No listed public holiday",0
+2025-06-01,"Sunday","KG18: Bukit Bintang","MRT Kajang",32820,14778.875,31775.875,"High",0,"No listed public holiday",0
+2025-06-01,"Sunday","KG21: Cochrane","MRT Kajang",12226,4304.125,11967.125,"High",0,"No listed public holiday",0
+2025-06-01,"Sunday","KJ14: Pasar Seni","LRT Kelana Jaya",21459,4487.625,16966.625,"High",0,"No listed public holiday",0
+2025-06-01,"Sunday","MR05: Imbi","KL Monorail",8034,2930.5,7526.5,"High",0,"No listed public holiday",0
+2025-06-01,"Sunday","MR06: Bukit Bintang","KL Monorail",15192,5950.375,13303.375,"High",0,"No listed public holiday",0
+2025-06-01,"Sunday","MR10: Chow Kit","KL Monorail",5465,2647,5039,"High",0,"No listed public holiday",0
+2025-06-07,"Saturday","MR06: Bukit Bintang","KL Monorail",14507,5950.375,13303.375,"High",1,"Hari Raya Qurban",0
+2025-06-07,"Saturday","MR10: Chow Kit","KL Monorail",7208,2647,5039,"High",1,"Hari Raya Qurban",0
+2025-06-08,"Sunday","KJ14: Pasar Seni","LRT Kelana Jaya",17939,4487.625,16966.625,"High",0,"No listed public holiday",0
+2025-06-08,"Sunday","MR10: Chow Kit","KL Monorail",6890,2647,5039,"High",0,"No listed public holiday",0
+2025-06-09,"Monday","SP15: Bandar Tasik Selatan","LRT Sri Petaling",8072,3308,7438,"High",0,"No listed public holiday",0
+2025-06-10,"Tuesday","PYL29: Sungai Besi","MRT Putrajaya",3301,357.875,2504.875,"High",0,"No listed public holiday",0
+2025-06-10,"Tuesday","SP15: Bandar Tasik Selatan","LRT Sri Petaling",8667,3308,7438,"High",0,"No listed public holiday",0
+2025-06-10,"Tuesday","SP16: Sungai Besi","LRT Sri Petaling",1517,412.875,1233.875,"High",0,"No listed public holiday",0
+2025-06-10,"Tuesday","SP17: Bukit Jalil","LRT Sri Petaling",16703,762,4782,"High",0,"No listed public holiday",0
+2025-06-21,"Saturday","SP17: Bukit Jalil","LRT Sri Petaling",6753,762,4782,"High",0,"No listed public holiday",1
+2025-06-22,"Sunday","AG01: Sentul Timur","LRT Ampang",9359,419,6539,"High",0,"No listed public holiday",0
+2025-06-22,"Sunday","AG02: Sentul","LRT Ampang",7425,561,4193,"High",0,"No listed public holiday",0
+2025-07-06,"Sunday","KJ14: Pasar Seni","LRT Kelana Jaya",17645,4487.625,16966.625,"High",0,"No listed public holiday",0
+2025-07-06,"Sunday","MR10: Chow Kit","KL Monorail",5430,2647,5039,"High",0,"No listed public holiday",0
+2025-07-11,"Friday","MR03: Maharajalela","KL Monorail",2364,7,2033,"High",0,"No listed public holiday",0
+2025-07-13,"Sunday","KJ14: Pasar Seni","LRT Kelana Jaya",17403,4487.625,16966.625,"High",0,"No listed public holiday",0
+2025-07-13,"Sunday","MR10: Chow Kit","KL Monorail",5263,2647,5039,"High",0,"No listed public holiday",0
+2025-07-18,"Friday","MR03: Maharajalela","KL Monorail",2522,7,2033,"High",0,"No listed public holiday",0
+2025-07-19,"Saturday","MR03: Maharajalela","KL Monorail",2604,7,2033,"High",0,"No listed public holiday",0
+2025-07-19,"Saturday","SP17: Bukit Jalil","LRT Sri Petaling",6912,762,4782,"High",0,"No listed public holiday",0
+2025-07-26,"Saturday","AG07: Masjid Jamek","LRT Ampang",16600,6058.375,11587.375,"High",0,"No listed public holiday",0
+2025-08-02,"Saturday","KJ14: Pasar Seni","LRT Kelana Jaya",17267,4487.625,16966.625,"High",0,"No listed public holiday",0
+2025-08-03,"Sunday","KJ14: Pasar Seni","LRT Kelana Jaya",18727,4487.625,16966.625,"High",0,"No listed public holiday",0
+2025-08-09,"Saturday","KJ14: Pasar Seni","LRT Kelana Jaya",17621,4487.625,16966.625,"High",0,"No listed public holiday",0
+2025-08-09,"Saturday","MR04: Hang Tuah","KL Monorail",8111,1400,7938,"High",0,"No listed public holiday",0
+2025-08-10,"Sunday","KJ14: Pasar Seni","LRT Kelana Jaya",18915,4487.625,16966.625,"High",0,"No listed public holiday",0
+2025-08-10,"Sunday","MR10: Chow Kit","KL Monorail",5478,2647,5039,"High",0,"No listed public holiday",0
+2025-08-15,"Friday","SP17: Bukit Jalil","LRT Sri Petaling",5627,762,4782,"High",0,"No listed public holiday",0
+2025-08-16,"Saturday","MR04: Hang Tuah","KL Monorail",8003,1400,7938,"High",0,"No listed public holiday",0
+2025-08-17,"Sunday","KJ14: Pasar Seni","LRT Kelana Jaya",17325,4487.625,16966.625,"High",0,"No listed public holiday",0
+2025-08-17,"Sunday","MR10: Chow Kit","KL Monorail",5137,2647,5039,"High",0,"No listed public holiday",0
+2025-08-22,"Friday","SP17: Bukit Jalil","LRT Sri Petaling",5656,762,4782,"High",0,"No listed public holiday",0
+2025-08-23,"Saturday","PYL33: Serdang Jaya","MRT Putrajaya",1300,53.875,1168.875,"High",0,"No listed public holiday",0
+2025-08-23,"Saturday","SP17: Bukit Jalil","LRT Sri Petaling",5636,762,4782,"High",0,"No listed public holiday",0
+2025-08-24,"Sunday","AG07: Masjid Jamek","LRT Ampang",13501,6058.375,11587.375,"High",0,"No listed public holiday",0
+2025-08-24,"Sunday","PYL33: Serdang Jaya","MRT Putrajaya",1199,53.875,1168.875,"High",0,"No listed public holiday",0
+2025-08-29,"Friday","MR03: Maharajalela","KL Monorail",2124,7,2033,"High",0,"No listed public holiday",0
+2025-08-30,"Saturday","AG07: Masjid Jamek","LRT Ampang",13677,6058.375,11587.375,"High",0,"No listed public holiday",0
+2025-08-30,"Saturday","KG18: Bukit Bintang","MRT Kajang",32786,14778.875,31775.875,"High",0,"No listed public holiday",0
+2025-08-30,"Saturday","KJ11: Kampung Baru","LRT Kelana Jaya",4798,1751.875,4034.875,"High",0,"No listed public holiday",0
+2025-08-30,"Saturday","KJ14: Pasar Seni","LRT Kelana Jaya",17934,4487.625,16966.625,"High",0,"No listed public holiday",0
+2025-08-30,"Saturday","MR03: Maharajalela","KL Monorail",2246,7,2033,"High",0,"No listed public holiday",0
+2025-08-30,"Saturday","MR06: Bukit Bintang","KL Monorail",14728,5950.375,13303.375,"High",0,"No listed public holiday",0
+2025-08-31,"Sunday","AG07: Masjid Jamek","LRT Ampang",11711,6058.375,11587.375,"High",1,"Hari Kebangsaan",0
+2025-08-31,"Sunday","KG16: Pasar Seni","MRT Kajang",9896,3074.5,9656.5,"High",1,"Hari Kebangsaan",0
+2025-08-31,"Sunday","KG18: Bukit Bintang","MRT Kajang",33762,14778.875,31775.875,"High",1,"Hari Kebangsaan",0
+2025-08-31,"Sunday","KG34: Stadium Kajang","MRT Kajang",3834,1656.375,3625.375,"High",1,"Hari Kebangsaan",0
+2025-08-31,"Sunday","KJ14: Pasar Seni","LRT Kelana Jaya",24548,4487.625,16966.625,"High",1,"Hari Kebangsaan",0
+2025-08-31,"Sunday","MR05: Imbi","KL Monorail",8224,2930.5,7526.5,"High",1,"Hari Kebangsaan",0
+2025-08-31,"Sunday","MR06: Bukit Bintang","KL Monorail",15903,5950.375,13303.375,"High",1,"Hari Kebangsaan",0
+2025-08-31,"Sunday","MR10: Chow Kit","KL Monorail",6593,2647,5039,"High",1,"Hari Kebangsaan",0
+2025-08-31,"Sunday","PYL41: Putrajaya Sentral","MRT Putrajaya",9916,27.875,5222.875,"High",1,"Hari Kebangsaan",0
+2025-09-04,"Thursday","SP17: Bukit Jalil","LRT Sri Petaling",7843,762,4782,"High",0,"No listed public holiday",0
+2025-09-12,"Friday","SP15: Bandar Tasik Selatan","LRT Sri Petaling",7543,3308,7438,"High",0,"No listed public holiday",0
+2025-09-12,"Friday","SP17: Bukit Jalil","LRT Sri Petaling",5429,762,4782,"High",0,"No listed public holiday",0
+2025-09-13,"Saturday","KG20: Tun Razak Exchange","MRT Kajang",26511,1419.75,24835.75,"High",0,"No listed public holiday",0
+2025-09-14,"Sunday","KG16: Pasar Seni","MRT Kajang",9735,3074.5,9656.5,"High",0,"No listed public holiday",0
+2025-09-14,"Sunday","KJ14: Pasar Seni","LRT Kelana Jaya",20800,4487.625,16966.625,"High",0,"No listed public holiday",1
+2025-09-14,"Sunday","MR05: Imbi","KL Monorail",7813,2930.5,7526.5,"High",0,"No listed public holiday",0
+2025-09-14,"Sunday","MR06: Bukit Bintang","KL Monorail",14528,5950.375,13303.375,"High",0,"No listed public holiday",0
+2025-09-14,"Sunday","MR10: Chow Kit","KL Monorail",5200,2647,5039,"High",0,"No listed public holiday",0
+2025-09-15,"Monday","KJ14: Pasar Seni","LRT Kelana Jaya",20146,4487.625,16966.625,"High",1,"Hari Kelepasan Am Tambahan",0
+2025-09-15,"Monday","MR05: Imbi","KL Monorail",7738,2930.5,7526.5,"High",1,"Hari Kelepasan Am Tambahan",0
+2025-09-15,"Monday","MR06: Bukit Bintang","KL Monorail",14445,5950.375,13303.375,"High",1,"Hari Kelepasan Am Tambahan",0
+2025-09-15,"Monday","PYL18: Hospital Kuala Lumpur","MRT Putrajaya",3836,-70,3488,"High",1,"Hari Kelepasan Am Tambahan",0
+2025-09-23,"Tuesday","PYL34: UPM","MRT Putrajaya",2501,-74.625,2468.375,"High",0,"No listed public holiday",5
+2025-09-27,"Saturday","MR03: Maharajalela","KL Monorail",2502,7,2033,"High",0,"No listed public holiday",0
+2025-10-04,"Saturday","KG16: Pasar Seni","MRT Kajang",10149,3074.5,9656.5,"High",0,"No listed public holiday",0
+2025-10-04,"Saturday","KJ14: Pasar Seni","LRT Kelana Jaya",17555,4487.625,16966.625,"High",0,"No listed public holiday",0
+2025-10-04,"Saturday","MR03: Maharajalela","KL Monorail",5399,7,2033,"High",0,"No listed public holiday",0
+2025-10-04,"Saturday","MR04: Hang Tuah","KL Monorail",8158,1400,7938,"High",0,"No listed public holiday",0
+2025-10-04,"Saturday","MR06: Bukit Bintang","KL Monorail",13782,5950.375,13303.375,"High",0,"No listed public holiday",0
+2025-10-05,"Sunday","KG16: Pasar Seni","MRT Kajang",10349,3074.5,9656.5,"High",0,"No listed public holiday",0
+2025-10-05,"Sunday","KJ14: Pasar Seni","LRT Kelana Jaya",19450,4487.625,16966.625,"High",0,"No listed public holiday",0
+2025-10-05,"Sunday","MR03: Maharajalela","KL Monorail",6694,7,2033,"High",0,"No listed public holiday",0
+2025-10-05,"Sunday","MR10: Chow Kit","KL Monorail",5072,2647,5039,"High",0,"No listed public holiday",0
+2025-10-08,"Wednesday","SP17: Bukit Jalil","LRT Sri Petaling",5129,762,4782,"High",0,"No listed public holiday",0
+2025-10-10,"Friday","MR09: Medan Tuanku","KL Monorail",6433,1317.125,5500.125,"High",0,"No listed public holiday",0
+2025-10-11,"Saturday","MR04: Hang Tuah","KL Monorail",7969,1400,7938,"High",0,"No listed public holiday",0
+2025-10-11,"Saturday","MR09: Medan Tuanku","KL Monorail",6646,1317.125,5500.125,"High",0,"No listed public holiday",0
+2025-10-14,"Tuesday","SP17: Bukit Jalil","LRT Sri Petaling",7848,762,4782,"High",0,"No listed public holiday",0
+2025-10-17,"Friday","PYL34: UPM","MRT Putrajaya",2479,-74.625,2468.375,"High",0,"No listed public holiday",0
+2025-10-17,"Friday","SP15: Bandar Tasik Selatan","LRT Sri Petaling",8034,3308,7438,"High",0,"No listed public holiday",0
+2025-10-19,"Sunday","KJ14: Pasar Seni","LRT Kelana Jaya",21674,4487.625,16966.625,"High",0,"No listed public holiday",0
+2025-10-19,"Sunday","MR05: Imbi","KL Monorail",7742,2930.5,7526.5,"High",0,"No listed public holiday",0
+2025-10-19,"Sunday","MR06: Bukit Bintang","KL Monorail",14439,5950.375,13303.375,"High",0,"No listed public holiday",0
+2025-10-19,"Sunday","MR10: Chow Kit","KL Monorail",5379,2647,5039,"High",0,"No listed public holiday",0
+2025-10-24,"Friday","MR03: Maharajalela","KL Monorail",2062,7,2033,"High",0,"No listed public holiday",0
+2025-10-25,"Saturday","KG04: Kwasa Damansara","MRT Kajang",4417,-998,3526,"High",0,"No listed public holiday",1
+2025-10-25,"Saturday","MR11: Titiwangsa","KL Monorail",2443,1107.375,2162.375,"High",0,"No listed public holiday",0
+2025-10-25,"Saturday","PYL04: Sungai Buloh","MRT Putrajaya",710,1184.875,4741.875,"Low",0,"No listed public holiday",1
+2025-10-25,"Saturday","PYL05: Damansara Damai","MRT Putrajaya",22,194.25,3776.25,"Low",0,"No listed public holiday",1
+2025-10-25,"Saturday","PYL09: Metro Prima","MRT Putrajaya",258,281,3867,"Low",0,"No listed public holiday",1
+2025-10-25,"Saturday","PYL10: Kepong Baru","MRT Putrajaya",87,152.375,2313.375,"Low",0,"No listed public holiday",1
+2025-10-25,"Saturday","PYL17: Titiwangsa","MRT Putrajaya",2101,222.5,1034.5,"High",0,"No listed public holiday",1
+2025-10-25,"Saturday","SP16: Sungai Besi","LRT Sri Petaling",2376,412.875,1233.875,"High",0,"No listed public holiday",0
+2025-10-25,"Saturday","SP17: Bukit Jalil","LRT Sri Petaling",14097,762,4782,"High",0,"No listed public holiday",0
+2025-10-25,"Saturday","SP26: Taman Perindustrian Puchong","LRT Sri Petaling",4583,-210.5,2571.5,"High",0,"No listed public holiday",0
+2025-10-26,"Sunday","MR11: Titiwangsa","KL Monorail",2234,1107.375,2162.375,"High",0,"No listed public holiday",0
+2025-10-26,"Sunday","PYL03: Kampung Selamat","MRT Putrajaya",223,260.5,2402.5,"Low",0,"No listed public holiday",1
+2025-10-26,"Sunday","PYL05: Damansara Damai","MRT Putrajaya",84,194.25,3776.25,"Low",0,"No listed public holiday",1
+2025-10-26,"Sunday","PYL09: Metro Prima","MRT Putrajaya",235,281,3867,"Low",0,"No listed public holiday",1
+2025-10-26,"Sunday","PYL17: Titiwangsa","MRT Putrajaya",1577,222.5,1034.5,"High",0,"No listed public holiday",1
+2025-10-27,"Monday","PYL17: Titiwangsa","MRT Putrajaya",1192,222.5,1034.5,"High",0,"No listed public holiday",1
+2025-10-27,"Monday","SP16: Sungai Besi","LRT Sri Petaling",1238,412.875,1233.875,"High",0,"No listed public holiday",2
+2025-10-31,"Friday","SP17: Bukit Jalil","LRT Sri Petaling",4954,762,4782,"High",0,"No listed public holiday",0
+2025-11-08,"Saturday","KJ14: Pasar Seni","LRT Kelana Jaya",17226,4487.625,16966.625,"High",0,"No listed public holiday",0
+2025-11-09,"Sunday","KJ14: Pasar Seni","LRT Kelana Jaya",18694,4487.625,16966.625,"High",0,"No listed public holiday",0
+2025-11-09,"Sunday","MR10: Chow Kit","KL Monorail",5166,2647,5039,"High",0,"No listed public holiday",0
+2025-11-15,"Saturday","MR04: Hang Tuah","KL Monorail",8799,1400,7938,"High",0,"No listed public holiday",0
+2025-11-15,"Saturday","SP17: Bukit Jalil","LRT Sri Petaling",4900,762,4782,"High",0,"No listed public holiday",0
+2025-11-18,"Tuesday","SP17: Bukit Jalil","LRT Sri Petaling",6507,762,4782,"High",0,"No listed public holiday",0
+2025-11-22,"Saturday","MR04: Hang Tuah","KL Monorail",8669,1400,7938,"High",0,"No listed public holiday",0
+2025-11-29,"Saturday","MR04: Hang Tuah","KL Monorail",8802,1400,7938,"High",0,"No listed public holiday",0
+2025-12-05,"Friday","PYL34: UPM","MRT Putrajaya",2690,-74.625,2468.375,"High",0,"No listed public holiday",0
+2025-12-06,"Saturday","MR04: Hang Tuah","KL Monorail",8922,1400,7938,"High",0,"No listed public holiday",0
+2025-12-07,"Sunday","KJ14: Pasar Seni","LRT Kelana Jaya",17665,4487.625,16966.625,"High",0,"No listed public holiday",0
+2025-12-13,"Saturday","SP17: Bukit Jalil","LRT Sri Petaling",6811,762,4782,"High",0,"No listed public holiday",0
+2025-12-14,"Sunday","SP17: Bukit Jalil","LRT Sri Petaling",13977,762,4782,"High",0,"No listed public holiday",0
+2025-12-19,"Friday","SP15: Bandar Tasik Selatan","LRT Sri Petaling",7993,3308,7438,"High",0,"No listed public holiday",0
+2025-12-20,"Saturday","MR04: Hang Tuah","KL Monorail",8596,1400,7938,"High",0,"No listed public holiday",0
+2025-12-24,"Wednesday","KG18: Bukit Bintang","MRT Kajang",34139,14778.875,31775.875,"High",0,"No listed public holiday",0
+2025-12-24,"Wednesday","KG21: Cochrane","MRT Kajang",12003,4304.125,11967.125,"High",0,"No listed public holiday",0
+2025-12-25,"Thursday","KG18: Bukit Bintang","MRT Kajang",39916,14778.875,31775.875,"High",1,"Hari Krismas",0
+2025-12-25,"Thursday","KG20: Tun Razak Exchange","MRT Kajang",25273,1419.75,24835.75,"High",1,"Hari Krismas",0
+2025-12-25,"Thursday","KG21: Cochrane","MRT Kajang",12530,4304.125,11967.125,"High",1,"Hari Krismas",0
+2025-12-25,"Thursday","MR04: Hang Tuah","KL Monorail",9424,1400,7938,"High",1,"Hari Krismas",0
+2025-12-25,"Thursday","MR05: Imbi","KL Monorail",9263,2930.5,7526.5,"High",1,"Hari Krismas",0
+2025-12-25,"Thursday","MR06: Bukit Bintang","KL Monorail",17235,5950.375,13303.375,"High",1,"Hari Krismas",0
+2025-12-27,"Saturday","MR04: Hang Tuah","KL Monorail",7991,1400,7938,"High",0,"No listed public holiday",0
+2025-12-27,"Saturday","MR06: Bukit Bintang","KL Monorail",14144,5950.375,13303.375,"High",0,"No listed public holiday",0
+2025-12-27,"Saturday","SP16: Sungai Besi","LRT Sri Petaling",1572,412.875,1233.875,"High",0,"No listed public holiday",0
+2025-12-27,"Saturday","SP17: Bukit Jalil","LRT Sri Petaling",14715,762,4782,"High",0,"No listed public holiday",0
+2025-12-31,"Wednesday","AG07: Masjid Jamek","LRT Ampang",13269,6058.375,11587.375,"High",0,"No listed public holiday",0
+2025-12-31,"Wednesday","AG09: Hang Tuah","LRT Ampang",5728,1967.75,5377.75,"High",0,"No listed public holiday",0
+2025-12-31,"Wednesday","KG05: Kwasa Sentral","MRT Kajang",5612,1207.75,4841.75,"High",0,"No listed public holiday",0
+2025-12-31,"Wednesday","KG08: Mutiara Damansara","MRT Kajang",12081,502.375,9529.375,"High",0,"No listed public holiday",0
+2025-12-31,"Wednesday","KG16: Pasar Seni","MRT Kajang",12530,3074.5,9656.5,"High",0,"No listed public holiday",0
+2025-12-31,"Wednesday","KG18: Bukit Bintang","MRT Kajang",52397,14778.875,31775.875,"High",0,"No listed public holiday",0
+2025-12-31,"Wednesday","KG20: Tun Razak Exchange","MRT Kajang",33217,1419.75,24835.75,"High",0,"No listed public holiday",0
+2025-12-31,"Wednesday","KG21: Cochrane","MRT Kajang",14545,4304.125,11967.125,"High",0,"No listed public holiday",0
+2025-12-31,"Wednesday","KG22: Maluri","MRT Kajang",23025,4526.375,19551.375,"High",0,"No listed public holiday",0
+2025-12-31,"Wednesday","KG25: Taman Mutiara","MRT Kajang",9534,2842.25,9270.25,"High",0,"No listed public holiday",0
+2025-12-31,"Wednesday","KG34: Stadium Kajang","MRT Kajang",4164,1656.375,3625.375,"High",0,"No listed public holiday",0
+2025-12-31,"Wednesday","KJ10: KLCC","LRT Kelana Jaya",47301,6112.125,36077.125,"High",0,"No listed public holiday",0
+2025-12-31,"Wednesday","KJ11: Kampung Baru","LRT Kelana Jaya",7099,1751.875,4034.875,"High",0,"No listed public holiday",0
+2025-12-31,"Wednesday","KJ14: Pasar Seni","LRT Kelana Jaya",20022,4487.625,16966.625,"High",0,"No listed public holiday",0
+2025-12-31,"Wednesday","MR01: KL Sentral","KL Monorail",11016,5175.875,8728.875,"High",0,"No listed public holiday",0
+2025-12-31,"Wednesday","MR03: Maharajalela","KL Monorail",2111,7,2033,"High",0,"No listed public holiday",0
+2025-12-31,"Wednesday","MR04: Hang Tuah","KL Monorail",11031,1400,7938,"High",0,"No listed public holiday",0
+2025-12-31,"Wednesday","MR05: Imbi","KL Monorail",8389,2930.5,7526.5,"High",0,"No listed public holiday",0
+2025-12-31,"Wednesday","MR06: Bukit Bintang","KL Monorail",24659,5950.375,13303.375,"High",0,"No listed public holiday",0
+2025-12-31,"Wednesday","MR09: Medan Tuanku","KL Monorail",6671,1317.125,5500.125,"High",0,"No listed public holiday",0
+2025-12-31,"Wednesday","MR10: Chow Kit","KL Monorail",7029,2647,5039,"High",0,"No listed public holiday",0
+2025-12-31,"Wednesday","MR11: Titiwangsa","KL Monorail",2610,1107.375,2162.375,"High",0,"No listed public holiday",0
+2025-12-31,"Wednesday","PYL04: Sungai Buloh","MRT Putrajaya",4753,1184.875,4741.875,"High",0,"No listed public holiday",0
+2025-12-31,"Wednesday","PYL10: Kepong Baru","MRT Putrajaya",2372,152.375,2313.375,"High",0,"No listed public holiday",0
+2025-12-31,"Wednesday","PYL17: Titiwangsa","MRT Putrajaya",1146,222.5,1034.5,"High",0,"No listed public holiday",0
+2025-12-31,"Wednesday","PYL34: UPM","MRT Putrajaya",2896,-74.625,2468.375,"High",0,"No listed public holiday",0
+2025-12-31,"Wednesday","SP15: Bandar Tasik Selatan","LRT Sri Petaling",7631,3308,7438,"High",0,"No listed public holiday",0
+2025-12-31,"Wednesday","SP24: IOI Puchong Jaya","LRT Sri Petaling",4230,1708,3996,"High",0,"No listed public holiday",0
+2026-01-01,"Thursday","KG18: Bukit Bintang","MRT Kajang",32837,14778.875,31775.875,"High",1,"Tahun Baharu",1
+2026-01-01,"Thursday","KJ14: Pasar Seni","LRT Kelana Jaya",19043,4487.625,16966.625,"High",1,"Tahun Baharu",0
+2026-01-01,"Thursday","MR04: Hang Tuah","KL Monorail",8118,1400,7938,"High",1,"Tahun Baharu",0
+2026-01-01,"Thursday","MR05: Imbi","KL Monorail",8310,2930.5,7526.5,"High",1,"Tahun Baharu",0
+2026-01-01,"Thursday","MR06: Bukit Bintang","KL Monorail",16834,5950.375,13303.375,"High",1,"Tahun Baharu",0
+2026-01-01,"Thursday","MR10: Chow Kit","KL Monorail",6100,2647,5039,"High",1,"Tahun Baharu",0
+2026-01-03,"Saturday","MR06: Bukit Bintang","KL Monorail",14018,5950.375,13303.375,"High",0,"No listed public holiday",0
+2026-01-09,"Friday","SP17: Bukit Jalil","LRT Sri Petaling",5369,762,4782,"High",0,"No listed public holiday",0
+2026-01-10,"Saturday","PYL29: Sungai Besi","MRT Putrajaya",3432,357.875,2504.875,"High",0,"No listed public holiday",0
+2026-01-10,"Saturday","SP15: Bandar Tasik Selatan","LRT Sri Petaling",9472,3308,7438,"High",0,"No listed public holiday",0
+2026-01-10,"Saturday","SP16: Sungai Besi","LRT Sri Petaling",1703,412.875,1233.875,"High",0,"No listed public holiday",0
+2026-01-10,"Saturday","SP17: Bukit Jalil","LRT Sri Petaling",30318,762,4782,"High",0,"No listed public holiday",0
+2026-01-10,"Saturday","SP19: Awan Besar","LRT Sri Petaling",4121,633.625,3946.625,"High",0,"No listed public holiday",0
+2026-01-17,"Saturday","MR03: Maharajalela","KL Monorail",2241,7,2033,"High",0,"No listed public holiday",0
+2026-01-17,"Saturday","SP17: Bukit Jalil","LRT Sri Petaling",5408,762,4782,"High",0,"No listed public holiday",0
+2026-01-30,"Friday","MR03: Maharajalela","KL Monorail",2209,7,2033,"High",0,"No listed public holiday",0
+2026-01-31,"Saturday","MR03: Maharajalela","KL Monorail",2754,7,2033,"High",0,"No listed public holiday",0
+2026-01-31,"Saturday","MR04: Hang Tuah","KL Monorail",9661,1400,7938,"High",0,"No listed public holiday",0
+2026-01-31,"Saturday","MR06: Bukit Bintang","KL Monorail",13840,5950.375,13303.375,"High",0,"No listed public holiday",0
+2026-01-31,"Saturday","PYL29: Sungai Besi","MRT Putrajaya",2843,357.875,2504.875,"High",0,"No listed public holiday",0
+2026-01-31,"Saturday","SP15: Bandar Tasik Selatan","LRT Sri Petaling",7880,3308,7438,"High",0,"No listed public holiday",0
+2026-01-31,"Saturday","SP16: Sungai Besi","LRT Sri Petaling",1301,412.875,1233.875,"High",0,"No listed public holiday",0
+2026-01-31,"Saturday","SP17: Bukit Jalil","LRT Sri Petaling",27816,762,4782,"High",0,"No listed public holiday",0
+2026-01-31,"Saturday","SP19: Awan Besar","LRT Sri Petaling",4849,633.625,3946.625,"High",0,"No listed public holiday",0
+2026-01-31,"Saturday","SP24: IOI Puchong Jaya","LRT Sri Petaling",4882,1708,3996,"High",0,"No listed public holiday",0
+2026-02-01,"Sunday","KG16: Pasar Seni","MRT Kajang",10340,3074.5,9656.5,"High",1,"Hari Wilayah Persekutuan; Hari Thaipusam",0
+2026-02-01,"Sunday","KJ14: Pasar Seni","LRT Kelana Jaya",20484,4487.625,16966.625,"High",1,"Hari Wilayah Persekutuan; Hari Thaipusam",0
+2026-02-01,"Sunday","MR05: Imbi","KL Monorail",7630,2930.5,7526.5,"High",1,"Hari Wilayah Persekutuan; Hari Thaipusam",0
+2026-02-01,"Sunday","MR06: Bukit Bintang","KL Monorail",14220,5950.375,13303.375,"High",1,"Hari Wilayah Persekutuan; Hari Thaipusam",0
+2026-02-03,"Tuesday","MR01: KL Sentral","KL Monorail",5167,5175.875,8728.875,"Low",0,"No listed public holiday",0
+2026-02-06,"Friday","MR03: Maharajalela","KL Monorail",2035,7,2033,"High",0,"No listed public holiday",0
+2026-02-07,"Saturday","AG07: Masjid Jamek","LRT Ampang",12171,6058.375,11587.375,"High",0,"No listed public holiday",0
+2026-02-07,"Saturday","MR04: Hang Tuah","KL Monorail",8907,1400,7938,"High",0,"No listed public holiday",0
+2026-02-07,"Saturday","MR05: Imbi","KL Monorail",7731,2930.5,7526.5,"High",0,"No listed public holiday",0
+2026-02-08,"Sunday","KJ14: Pasar Seni","LRT Kelana Jaya",18317,4487.625,16966.625,"High",0,"No listed public holiday",0
+2026-02-13,"Friday","AG07: Masjid Jamek","LRT Ampang",11768,6058.375,11587.375,"High",0,"No listed public holiday",0
+2026-02-13,"Friday","SP15: Bandar Tasik Selatan","LRT Sri Petaling",8379,3308,7438,"High",0,"No listed public holiday",0
+2026-02-14,"Saturday","AG07: Masjid Jamek","LRT Ampang",12730,6058.375,11587.375,"High",0,"No listed public holiday",1
+2026-02-14,"Saturday","KG16: Pasar Seni","MRT Kajang",9818,3074.5,9656.5,"High",0,"No listed public holiday",0
+2026-02-14,"Saturday","KJ14: Pasar Seni","LRT Kelana Jaya",18680,4487.625,16966.625,"High",0,"No listed public holiday",0
+2026-02-14,"Saturday","MR04: Hang Tuah","KL Monorail",8487,1400,7938,"High",0,"No listed public holiday",0
+2026-02-14,"Saturday","PYL29: Sungai Besi","MRT Putrajaya",2648,357.875,2504.875,"High",0,"No listed public holiday",0
+2026-02-14,"Saturday","SP15: Bandar Tasik Selatan","LRT Sri Petaling",8926,3308,7438,"High",0,"No listed public holiday",1
+2026-02-14,"Saturday","SP16: Sungai Besi","LRT Sri Petaling",1367,412.875,1233.875,"High",0,"No listed public holiday",1
+2026-02-14,"Saturday","SP17: Bukit Jalil","LRT Sri Petaling",20479,762,4782,"High",0,"No listed public holiday",1
+2026-02-15,"Sunday","AG07: Masjid Jamek","LRT Ampang",13240,6058.375,11587.375,"High",0,"No listed public holiday",0
+2026-02-15,"Sunday","KJ14: Pasar Seni","LRT Kelana Jaya",20109,4487.625,16966.625,"High",0,"No listed public holiday",0
+2026-02-15,"Sunday","MR10: Chow Kit","KL Monorail",5053,2647,5039,"High",0,"No listed public holiday",0
+2026-02-16,"Monday","AG07: Masjid Jamek","LRT Ampang",12895,6058.375,11587.375,"High",0,"No listed public holiday",0
+2026-02-16,"Monday","KJ14: Pasar Seni","LRT Kelana Jaya",18516,4487.625,16966.625,"High",0,"No listed public holiday",0
+2026-02-17,"Tuesday","AG07: Masjid Jamek","LRT Ampang",14541,6058.375,11587.375,"High",1,"Tahun Baharu Cina",0
+2026-02-17,"Tuesday","KJ14: Pasar Seni","LRT Kelana Jaya",21194,4487.625,16966.625,"High",1,"Tahun Baharu Cina",0
+2026-02-17,"Tuesday","MR05: Imbi","KL Monorail",7615,2930.5,7526.5,"High",1,"Tahun Baharu Cina",0
+2026-02-17,"Tuesday","MR06: Bukit Bintang","KL Monorail",13422,5950.375,13303.375,"High",1,"Tahun Baharu Cina",0
+2026-02-17,"Tuesday","MR10: Chow Kit","KL Monorail",6024,2647,5039,"High",1,"Tahun Baharu Cina",0
+2026-02-20,"Friday","MR03: Maharajalela","KL Monorail",2096,7,2033,"High",0,"No listed public holiday",0
+2026-02-21,"Saturday","KG34: Stadium Kajang","MRT Kajang",1600,1656.375,3625.375,"Low",0,"No listed public holiday",0
+2026-02-21,"Saturday","MR01: KL Sentral","KL Monorail",4826,5175.875,8728.875,"Low",0,"No listed public holiday",0
+2026-02-22,"Sunday","MR01: KL Sentral","KL Monorail",4313,5175.875,8728.875,"Low",0,"No listed public holiday",0
+2026-02-22,"Sunday","SP15: Bandar Tasik Selatan","LRT Sri Petaling",7518,3308,7438,"High",0,"No listed public holiday",0
+2026-02-26,"Thursday","MR03: Maharajalela","KL Monorail",2223,7,2033,"High",0,"No listed public holiday",0
+2026-02-27,"Friday","AG07: Masjid Jamek","LRT Ampang",12256,6058.375,11587.375,"High",0,"No listed public holiday",0
+2026-02-27,"Friday","MR03: Maharajalela","KL Monorail",3064,7,2033,"High",0,"No listed public holiday",0
+2026-02-28,"Saturday","AG07: Masjid Jamek","LRT Ampang",11698,6058.375,11587.375,"High",0,"No listed public holiday",0
+2026-02-28,"Saturday","MR03: Maharajalela","KL Monorail",2467,7,2033,"High",0,"No listed public holiday",0
+2026-03-01,"Sunday","MR01: KL Sentral","KL Monorail",5015,5175.875,8728.875,"Low",0,"No listed public holiday",0
+2026-03-03,"Tuesday","MR03: Maharajalela","KL Monorail",2175,7,2033,"High",0,"No listed public holiday",0
+2026-03-04,"Wednesday","MR03: Maharajalela","KL Monorail",2342,7,2033,"High",0,"No listed public holiday",0
+2026-03-05,"Thursday","MR03: Maharajalela","KL Monorail",2510,7,2033,"High",0,"No listed public holiday",0
+2026-03-06,"Friday","AG07: Masjid Jamek","LRT Ampang",13029,6058.375,11587.375,"High",0,"No listed public holiday",4
+2026-03-06,"Friday","KJ11: Kampung Baru","LRT Kelana Jaya",4061,1751.875,4034.875,"High",0,"No listed public holiday",0
+2026-03-06,"Friday","MR03: Maharajalela","KL Monorail",3367,7,2033,"High",0,"No listed public holiday",0
+2026-03-07,"Saturday","AG06: Bandaraya","LRT Ampang",11601,-580.75,11231.25,"High",1,"Hari Nuzul Al-Quran",0
+2026-03-07,"Saturday","AG07: Masjid Jamek","LRT Ampang",15642,6058.375,11587.375,"High",1,"Hari Nuzul Al-Quran",0
+2026-03-07,"Saturday","MR03: Maharajalela","KL Monorail",3553,7,2033,"High",1,"Hari Nuzul Al-Quran",0
+2026-03-08,"Sunday","AG07: Masjid Jamek","LRT Ampang",13068,6058.375,11587.375,"High",0,"No listed public holiday",0
+2026-03-08,"Sunday","MR03: Maharajalela","KL Monorail",2204,7,2033,"High",0,"No listed public holiday",0
+2026-03-09,"Monday","MR03: Maharajalela","KL Monorail",2206,7,2033,"High",0,"No listed public holiday",0
+2026-03-10,"Tuesday","MR03: Maharajalela","KL Monorail",2600,7,2033,"High",0,"No listed public holiday",0
+2026-03-11,"Wednesday","AG07: Masjid Jamek","LRT Ampang",11590,6058.375,11587.375,"High",0,"No listed public holiday",0
+2026-03-11,"Wednesday","MR03: Maharajalela","KL Monorail",2588,7,2033,"High",0,"No listed public holiday",1
+2026-03-12,"Thursday","MR03: Maharajalela","KL Monorail",2501,7,2033,"High",0,"No listed public holiday",1
+2026-03-13,"Friday","AG07: Masjid Jamek","LRT Ampang",13225,6058.375,11587.375,"High",0,"No listed public holiday",0
+2026-03-13,"Friday","MR03: Maharajalela","KL Monorail",3709,7,2033,"High",0,"No listed public holiday",2
+2026-03-14,"Saturday","AG06: Bandaraya","LRT Ampang",13455,-580.75,11231.25,"High",0,"No listed public holiday",0
+2026-03-14,"Saturday","AG07: Masjid Jamek","LRT Ampang",15290,6058.375,11587.375,"High",0,"No listed public holiday",0
+2026-03-14,"Saturday","MR03: Maharajalela","KL Monorail",2789,7,2033,"High",0,"No listed public holiday",0
+2026-03-15,"Sunday","AG07: Masjid Jamek","LRT Ampang",13222,6058.375,11587.375,"High",0,"No listed public holiday",0
+2026-03-16,"Monday","MR03: Maharajalela","KL Monorail",2076,7,2033,"High",0,"No listed public holiday",0
+2026-03-17,"Tuesday","MR03: Maharajalela","KL Monorail",2093,7,2033,"High",0,"No listed public holiday",0
+2026-03-18,"Wednesday","AG07: Masjid Jamek","LRT Ampang",11986,6058.375,11587.375,"High",0,"No listed public holiday",0
+2026-03-18,"Wednesday","MR03: Maharajalela","KL Monorail",2064,7,2033,"High",0,"No listed public holiday",0
+2026-03-21,"Saturday","AG07: Masjid Jamek","LRT Ampang",12818,6058.375,11587.375,"High",1,"Hari Raya Puasa",0
+2026-03-21,"Saturday","KG16: Pasar Seni","MRT Kajang",9724,3074.5,9656.5,"High",1,"Hari Raya Puasa",0
+2026-03-21,"Saturday","KG34: Stadium Kajang","MRT Kajang",3690,1656.375,3625.375,"High",1,"Hari Raya Puasa",0
+2026-03-21,"Saturday","KJ14: Pasar Seni","LRT Kelana Jaya",18929,4487.625,16966.625,"High",1,"Hari Raya Puasa",0
+2026-03-21,"Saturday","MR06: Bukit Bintang","KL Monorail",14398,5950.375,13303.375,"High",1,"Hari Raya Puasa",0
+2026-03-21,"Saturday","MR10: Chow Kit","KL Monorail",6510,2647,5039,"High",1,"Hari Raya Puasa",0
+2026-03-22,"Sunday","AG07: Masjid Jamek","LRT Ampang",12480,6058.375,11587.375,"High",1,"Hari Raya Puasa (Hari Kedua)",0
+2026-03-22,"Sunday","KG16: Pasar Seni","MRT Kajang",10118,3074.5,9656.5,"High",1,"Hari Raya Puasa (Hari Kedua)",0
+2026-03-22,"Sunday","KG34: Stadium Kajang","MRT Kajang",3823,1656.375,3625.375,"High",1,"Hari Raya Puasa (Hari Kedua)",0
+2026-03-22,"Sunday","KJ14: Pasar Seni","LRT Kelana Jaya",20783,4487.625,16966.625,"High",1,"Hari Raya Puasa (Hari Kedua)",0
+2026-03-22,"Sunday","MR06: Bukit Bintang","KL Monorail",14585,5950.375,13303.375,"High",1,"Hari Raya Puasa (Hari Kedua)",0
+2026-03-22,"Sunday","MR10: Chow Kit","KL Monorail",7938,2647,5039,"High",1,"Hari Raya Puasa (Hari Kedua)",0
+2026-03-29,"Sunday","MR01: KL Sentral","KL Monorail",4978,5175.875,8728.875,"Low",0,"No listed public holiday",0
+2026-04-04,"Saturday","SP17: Bukit Jalil","LRT Sri Petaling",5368,762,4782,"High",0,"No listed public holiday",0
+2026-04-17,"Friday","SP17: Bukit Jalil","LRT Sri Petaling",6270,762,4782,"High",0,"No listed public holiday",0
+2026-04-18,"Saturday","MR04: Hang Tuah","KL Monorail",8098,1400,7938,"High",0,"No listed public holiday",0
+2026-04-18,"Saturday","SP17: Bukit Jalil","LRT Sri Petaling",10172,762,4782,"High",0,"No listed public holiday",0
+2026-04-25,"Saturday","MR04: Hang Tuah","KL Monorail",9851,1400,7938,"High",0,"No listed public holiday",0
+2026-04-26,"Sunday","MR04: Hang Tuah","KL Monorail",8254,1400,7938,"High",0,"No listed public holiday",0
+2026-04-29,"Wednesday","SP17: Bukit Jalil","LRT Sri Petaling",6475,762,4782,"High",0,"No listed public holiday",0
+2026-04-30,"Thursday","PYL34: UPM","MRT Putrajaya",2645,-74.625,2468.375,"High",0,"No listed public holiday",0
+2026-05-01,"Friday","KG16: Pasar Seni","MRT Kajang",10051,3074.5,9656.5,"High",1,"Hari Pekerja",0
+2026-05-01,"Friday","KG18: Bukit Bintang","MRT Kajang",37538,14778.875,31775.875,"High",1,"Hari Pekerja",0
+2026-05-01,"Friday","KG21: Cochrane","MRT Kajang",12617,4304.125,11967.125,"High",1,"Hari Pekerja",0
+2026-05-01,"Friday","KJ14: Pasar Seni","LRT Kelana Jaya",19576,4487.625,16966.625,"High",1,"Hari Pekerja",0
+2026-05-01,"Friday","MR01: KL Sentral","KL Monorail",8827,5175.875,8728.875,"High",1,"Hari Pekerja",0
+2026-05-01,"Friday","MR04: Hang Tuah","KL Monorail",9893,1400,7938,"High",1,"Hari Pekerja",0
+2026-05-01,"Friday","MR05: Imbi","KL Monorail",7711,2930.5,7526.5,"High",1,"Hari Pekerja",0
+2026-05-01,"Friday","MR06: Bukit Bintang","KL Monorail",17642,5950.375,13303.375,"High",1,"Hari Pekerja",0
+2026-05-02,"Saturday","KG18: Bukit Bintang","MRT Kajang",37461,14778.875,31775.875,"High",0,"No listed public holiday",0
+2026-05-02,"Saturday","KJ14: Pasar Seni","LRT Kelana Jaya",18362,4487.625,16966.625,"High",0,"No listed public holiday",0
+2026-05-02,"Saturday","MR04: Hang Tuah","KL Monorail",9416,1400,7938,"High",0,"No listed public holiday",0
+2026-05-02,"Saturday","MR06: Bukit Bintang","KL Monorail",17885,5950.375,13303.375,"High",0,"No listed public holiday",0
+2026-05-16,"Saturday","MR04: Hang Tuah","KL Monorail",7972,1400,7938,"High",0,"No listed public holiday",0
+2026-05-22,"Friday","PYL34: UPM","MRT Putrajaya",2559,-74.625,2468.375,"High",0,"No listed public holiday",0
+2026-05-23,"Saturday","KJ14: Pasar Seni","LRT Kelana Jaya",17896,4487.625,16966.625,"High",0,"No listed public holiday",0
+2026-05-23,"Saturday","SP17: Bukit Jalil","LRT Sri Petaling",13089,762,4782,"High",0,"No listed public holiday",0
+2026-05-24,"Sunday","KJ14: Pasar Seni","LRT Kelana Jaya",21203,4487.625,16966.625,"High",0,"No listed public holiday",0
+2026-05-27,"Wednesday","MR10: Chow Kit","KL Monorail",5454,2647,5039,"High",1,"Hari Raya Qurban",0
+2026-05-28,"Thursday","AG12: Miharja","LRT Ampang",646,664.125,2093.125,"Low",0,"No listed public holiday",4
+2026-05-29,"Friday","AG04: PWTC","LRT Ampang",10639,708.5,7580.5,"High",0,"No listed public holiday",2
+2026-05-30,"Saturday","AG04: PWTC","LRT Ampang",12677,708.5,7580.5,"High",0,"No listed public holiday",0
+2026-05-30,"Saturday","PYL17: Titiwangsa","MRT Putrajaya",1161,222.5,1034.5,"High",0,"No listed public holiday",0
+2026-05-31,"Sunday","AG04: PWTC","LRT Ampang",13122,708.5,7580.5,"High",1,"Hari Wesak",0
+2026-05-31,"Sunday","KJ14: Pasar Seni","LRT Kelana Jaya",20138,4487.625,16966.625,"High",1,"Hari Wesak",0
+2026-05-31,"Sunday","PYL17: Titiwangsa","MRT Putrajaya",1232,222.5,1034.5,"High",1,"Hari Wesak",0
+2026-06-01,"Monday","AG04: PWTC","LRT Ampang",15093,708.5,7580.5,"High",1,"Hari Keputeraan Rasmi Seri Paduka Baginda Yang di-Pertuan Agong",0
+2026-06-01,"Monday","KJ14: Pasar Seni","LRT Kelana Jaya",17074,4487.625,16966.625,"High",1,"Hari Keputeraan Rasmi Seri Paduka Baginda Yang di-Pertuan Agong",0
+2026-06-02,"Tuesday","AG04: PWTC","LRT Ampang",12118,708.5,7580.5,"High",1,"Hari Wesak (Replacement)",0
+2026-06-02,"Tuesday","MR01: KL Sentral","KL Monorail",5017,5175.875,8728.875,"Low",1,"Hari Wesak (Replacement)",0
+2026-06-03,"Wednesday","AG04: PWTC","LRT Ampang",11651,708.5,7580.5,"High",0,"No listed public holiday",0
+2026-06-04,"Thursday","AG04: PWTC","LRT Ampang",11837,708.5,7580.5,"High",0,"No listed public holiday",0
+2026-06-05,"Friday","AG04: PWTC","LRT Ampang",12936,708.5,7580.5,"High",0,"No listed public holiday",0
+2026-06-06,"Saturday","AG04: PWTC","LRT Ampang",17719,708.5,7580.5,"High",0,"No listed public holiday",0
+2026-06-06,"Saturday","MR04: Hang Tuah","KL Monorail",8569,1400,7938,"High",0,"No listed public holiday",0
+2026-06-06,"Saturday","SP17: Bukit Jalil","LRT Sri Petaling",20950,762,4782,"High",0,"No listed public holiday",0
+2026-06-06,"Saturday","SP19: Awan Besar","LRT Sri Petaling",4079,633.625,3946.625,"High",0,"No listed public holiday",0
+2026-06-06,"Saturday","SP24: IOI Puchong Jaya","LRT Sri Petaling",4657,1708,3996,"High",0,"No listed public holiday",0
+2026-06-07,"Sunday","AG04: PWTC","LRT Ampang",11814,708.5,7580.5,"High",0,"No listed public holiday",0
+2026-06-07,"Sunday","MR01: KL Sentral","KL Monorail",5093,5175.875,8728.875,"Low",0,"No listed public holiday",0
+2026-06-12,"Friday","MR03: Maharajalela","KL Monorail",2218,7,2033,"High",0,"No listed public holiday",0
+2026-06-16,"Tuesday","KG17: Merdeka","MRT Kajang",5480,-930.5,5155.5,"High",0,"No listed public holiday",0
+2026-06-16,"Tuesday","MR03: Maharajalela","KL Monorail",2266,7,2033,"High",0,"No listed public holiday",0
+2026-06-17,"Wednesday","AG07: Masjid Jamek","LRT Ampang",5640,6058.375,11587.375,"Low",1,"Awal Muharam (Maal Hijrah)",0
+2026-06-17,"Wednesday","MR01: KL Sentral","KL Monorail",5059,5175.875,8728.875,"Low",1,"Awal Muharam (Maal Hijrah)",0
+2026-06-20,"Saturday","SP17: Bukit Jalil","LRT Sri Petaling",9632,762,4782,"High",0,"No listed public holiday",0
+2026-06-27,"Saturday","MR04: Hang Tuah","KL Monorail",8039,1400,7938,"High",0,"No listed public holiday",0
+2026-06-29,"Monday","KG09: Bandar Utama","MRT Kajang",13939,3644.875,12197.875,"High",0,"No listed public holiday",0
+2026-06-29,"Monday","KJ27: Cgc Glenmarie","LRT Kelana Jaya",11709,-2476.5,10129.5,"High",0,"No listed public holiday",0
+2026-06-30,"Tuesday","KG09: Bandar Utama","MRT Kajang",14314,3644.875,12197.875,"High",0,"No listed public holiday",0
+2026-06-30,"Tuesday","KJ27: Cgc Glenmarie","LRT Kelana Jaya",11832,-2476.5,10129.5,"High",0,"No listed public holiday",0
+2026-07-01,"Wednesday","KG09: Bandar Utama","MRT Kajang",14536,3644.875,12197.875,"High",0,"No listed public holiday",0
+2026-07-01,"Wednesday","KJ27: Cgc Glenmarie","LRT Kelana Jaya",11738,-2476.5,10129.5,"High",0,"No listed public holiday",0
+2026-07-02,"Thursday","KG09: Bandar Utama","MRT Kajang",14131,3644.875,12197.875,"High",0,"No listed public holiday",0
+2026-07-02,"Thursday","KJ27: Cgc Glenmarie","LRT Kelana Jaya",11634,-2476.5,10129.5,"High",0,"No listed public holiday",0
+2026-07-03,"Friday","KG09: Bandar Utama","MRT Kajang",14908,3644.875,12197.875,"High",0,"No listed public holiday",0
+2026-07-03,"Friday","KJ27: Cgc Glenmarie","LRT Kelana Jaya",11732,-2476.5,10129.5,"High",0,"No listed public holiday",0
+2026-07-04,"Saturday","KG09: Bandar Utama","MRT Kajang",14575,3644.875,12197.875,"High",0,"No listed public holiday",0
+2026-07-04,"Saturday","KJ27: Cgc Glenmarie","LRT Kelana Jaya",10309,-2476.5,10129.5,"High",0,"No listed public holiday",0
+2026-07-04,"Saturday","MR04: Hang Tuah","KL Monorail",8009,1400,7938,"High",0,"No listed public holiday",0
+2026-07-06,"Monday","KG09: Bandar Utama","MRT Kajang",13591,3644.875,12197.875,"High",0,"No listed public holiday",0
+2026-07-06,"Monday","KJ27: Cgc Glenmarie","LRT Kelana Jaya",11146,-2476.5,10129.5,"High",0,"No listed public holiday",0
+2026-07-07,"Tuesday","KG09: Bandar Utama","MRT Kajang",14238,3644.875,12197.875,"High",0,"No listed public holiday",0
+2026-07-07,"Tuesday","KJ27: Cgc Glenmarie","LRT Kelana Jaya",11325,-2476.5,10129.5,"High",0,"No listed public holiday",0
+2026-07-08,"Wednesday","KG09: Bandar Utama","MRT Kajang",14630,3644.875,12197.875,"High",0,"No listed public holiday",0
+2026-07-08,"Wednesday","KJ27: Cgc Glenmarie","LRT Kelana Jaya",11747,-2476.5,10129.5,"High",0,"No listed public holiday",0
+2026-07-09,"Thursday","KG09: Bandar Utama","MRT Kajang",14569,3644.875,12197.875,"High",0,"No listed public holiday",0
+2026-07-09,"Thursday","KJ27: Cgc Glenmarie","LRT Kelana Jaya",11650,-2476.5,10129.5,"High",0,"No listed public holiday",0
+2026-07-10,"Friday","KG09: Bandar Utama","MRT Kajang",14161,3644.875,12197.875,"High",0,"No listed public holiday",1
+2026-07-10,"Friday","KJ27: Cgc Glenmarie","LRT Kelana Jaya",11339,-2476.5,10129.5,"High",0,"No listed public holiday",0
+2026-07-11,"Saturday","MR03: Maharajalela","KL Monorail",2681,7,2033,"High",0,"No listed public holiday",0
+2026-07-13,"Monday","KG09: Bandar Utama","MRT Kajang",13252,3644.875,12197.875,"High",0,"No listed public holiday",0
+2026-07-13,"Monday","KJ27: Cgc Glenmarie","LRT Kelana Jaya",11436,-2476.5,10129.5,"High",0,"No listed public holiday",0
+2026-07-14,"Tuesday","KG09: Bandar Utama","MRT Kajang",14378,3644.875,12197.875,"High",0,"No listed public holiday",0
+2026-07-14,"Tuesday","KJ27: Cgc Glenmarie","LRT Kelana Jaya",11751,-2476.5,10129.5,"High",0,"No listed public holiday",0
+2026-07-15,"Wednesday","KG09: Bandar Utama","MRT Kajang",14220,3644.875,12197.875,"High",0,"No listed public holiday",0
+2026-07-15,"Wednesday","KJ27: Cgc Glenmarie","LRT Kelana Jaya",11747,-2476.5,10129.5,"High",0,"No listed public holiday",0
+2026-07-16,"Thursday","KG09: Bandar Utama","MRT Kajang",14280,3644.875,12197.875,"High",0,"No listed public holiday",0
+2026-07-16,"Thursday","KJ27: Cgc Glenmarie","LRT Kelana Jaya",11743,-2476.5,10129.5,"High",0,"No listed public holiday",0
+2026-07-17,"Friday","KG09: Bandar Utama","MRT Kajang",14168,3644.875,12197.875,"High",0,"No listed public holiday",0
+2026-07-17,"Friday","KJ27: Cgc Glenmarie","LRT Kelana Jaya",10732,-2476.5,10129.5,"High",0,"No listed public holiday",0
+2026-07-17,"Friday","MR03: Maharajalela","KL Monorail",2064,7,2033,"High",0,"No listed public holiday",0
+2026-07-20,"Monday","KG09: Bandar Utama","MRT Kajang",12929,3644.875,12197.875,"High",0,"No listed public holiday",0
+2026-07-20,"Monday","KJ27: Cgc Glenmarie","LRT Kelana Jaya",10469,-2476.5,10129.5,"High",0,"No listed public holiday",0
+2026-07-21,"Tuesday","KG09: Bandar Utama","MRT Kajang",14030,3644.875,12197.875,"High",0,"No listed public holiday",0
+2026-07-21,"Tuesday","KJ27: Cgc Glenmarie","LRT Kelana Jaya",11561,-2476.5,10129.5,"High",0,"No listed public holiday",0
+2026-07-22,"Wednesday","KG09: Bandar Utama","MRT Kajang",14570,3644.875,12197.875,"High",0,"No listed public holiday",0
+2026-07-22,"Wednesday","KJ27: Cgc Glenmarie","LRT Kelana Jaya",11638,-2476.5,10129.5,"High",0,"No listed public holiday",0
+2026-07-23,"Thursday","KG09: Bandar Utama","MRT Kajang",14577,3644.875,12197.875,"High",0,"No listed public holiday",0
+2026-07-23,"Thursday","KJ27: Cgc Glenmarie","LRT Kelana Jaya",11637,-2476.5,10129.5,"High",0,"No listed public holiday",0
+2026-07-24,"Friday","KG09: Bandar Utama","MRT Kajang",13987,3644.875,12197.875,"High",0,"No listed public holiday",0
+2026-07-24,"Friday","KJ27: Cgc Glenmarie","LRT Kelana Jaya",11217,-2476.5,10129.5,"High",0,"No listed public holiday",0
+2026-07-24,"Friday","MR03: Maharajalela","KL Monorail",2120,7,2033,"High",0,"No listed public holiday",0
+2026-07-25,"Saturday","AG07: Masjid Jamek","LRT Ampang",12805,6058.375,11587.375,"High",0,"No listed public holiday",0
+2026-07-25,"Saturday","KG09: Bandar Utama","MRT Kajang",12673,3644.875,12197.875,"High",0,"No listed public holiday",0
+2026-07-25,"Saturday","MR03: Maharajalela","KL Monorail",6004,7,2033,"High",0,"No listed public holiday",0
+2026-07-25,"Saturday","MR04: Hang Tuah","KL Monorail",11244,1400,7938,"High",0,"No listed public holiday",0
+2026-07-25,"Saturday","MR06: Bukit Bintang","KL Monorail",13805,5950.375,13303.375,"High",0,"No listed public holiday",0
+2026-07-27,"Monday","KG09: Bandar Utama","MRT Kajang",13247,3644.875,12197.875,"High",0,"No listed public holiday",0
+2026-07-27,"Monday","KJ27: Cgc Glenmarie","LRT Kelana Jaya",11192,-2476.5,10129.5,"High",0,"No listed public holiday",0
+2026-07-28,"Tuesday","KG09: Bandar Utama","MRT Kajang",14015,3644.875,12197.875,"High",0,"No listed public holiday",0
+2026-07-28,"Tuesday","KJ27: Cgc Glenmarie","LRT Kelana Jaya",11759,-2476.5,10129.5,"High",0,"No listed public holiday",0
+2026-07-29,"Wednesday","KG09: Bandar Utama","MRT Kajang",14768,3644.875,12197.875,"High",0,"No listed public holiday",0
+2026-07-29,"Wednesday","KJ27: Cgc Glenmarie","LRT Kelana Jaya",12180,-2476.5,10129.5,"High",0,"No listed public holiday",0
+2026-07-30,"Thursday","KG09: Bandar Utama","MRT Kajang",14968,3644.875,12197.875,"High",0,"No listed public holiday",1
+2026-07-30,"Thursday","KJ27: Cgc Glenmarie","LRT Kelana Jaya",12065,-2476.5,10129.5,"High",0,"No listed public holiday",1
+2026-07-31,"Friday","KG09: Bandar Utama","MRT Kajang",15469,3644.875,12197.875,"High",0,"No listed public holiday",0
+2026-07-31,"Friday","KJ27: Cgc Glenmarie","LRT Kelana Jaya",11675,-2476.5,10129.5,"High",0,"No listed public holiday",0
+2026-07-31,"Friday","MR03: Maharajalela","KL Monorail",2114,7,2033,"High",0,"No listed public holiday",0
+2026-08-01,"Saturday","KG21: Cochrane","MRT Kajang",13950,4304.125,11967.125,"High",0,"No listed public holiday",0
+2026-08-01,"Saturday","MR03: Maharajalela","KL Monorail",2819,7,2033,"High",0,"No listed public holiday",0
+2026-08-01,"Saturday","MR04: Hang Tuah","KL Monorail",10687,1400,7938,"High",0,"No listed public holiday",0
+2026-08-02,"Sunday","MR04: Hang Tuah","KL Monorail",8186,1400,7938,"High",0,"No listed public holiday",0
+2026-08-02,"Sunday","SA24: Bandar Bukit Tinggi","LRT Shah Alam",1885,895,1641,"High",0,"No listed public holiday",0
+2026-08-03,"Monday","KG09: Bandar Utama","MRT Kajang",13455,3644.875,12197.875,"High",0,"No listed public holiday",0
+2026-08-03,"Monday","KJ27: Cgc Glenmarie","LRT Kelana Jaya",10949,-2476.5,10129.5,"High",0,"No listed public holiday",0
+2026-08-04,"Tuesday","KG09: Bandar Utama","MRT Kajang",13871,3644.875,12197.875,"High",0,"No listed public holiday",0
+2026-08-04,"Tuesday","KJ27: Cgc Glenmarie","LRT Kelana Jaya",11550,-2476.5,10129.5,"High",0,"No listed public holiday",0
+2026-08-04,"Tuesday","SA19: Jalan Meru","LRT Shah Alam",466,175.375,434.375,"High",0,"No listed public holiday",0
+2026-08-05,"Wednesday","KG09: Bandar Utama","MRT Kajang",14345,3644.875,12197.875,"High",0,"No listed public holiday",0
+2026-08-05,"Wednesday","KJ27: Cgc Glenmarie","LRT Kelana Jaya",11562,-2476.5,10129.5,"High",0,"No listed public holiday",0
+2026-08-05,"Wednesday","SA19: Jalan Meru","LRT Shah Alam",513,175.375,434.375,"High",0,"No listed public holiday",0
+2026-08-05,"Wednesday","SA24: Bandar Bukit Tinggi","LRT Shah Alam",1697,895,1641,"High",0,"No listed public holiday",0
+2026-08-06,"Thursday","KG09: Bandar Utama","MRT Kajang",14255,3644.875,12197.875,"High",0,"No listed public holiday",0
+2026-08-06,"Thursday","KJ27: Cgc Glenmarie","LRT Kelana Jaya",11465,-2476.5,10129.5,"High",0,"No listed public holiday",0
+2026-08-06,"Thursday","SA24: Bandar Bukit Tinggi","LRT Shah Alam",1642,895,1641,"High",0,"No listed public holiday",0
+2026-08-07,"Friday","KG09: Bandar Utama","MRT Kajang",14517,3644.875,12197.875,"High",0,"No listed public holiday",0
+2026-08-07,"Friday","KJ27: Cgc Glenmarie","LRT Kelana Jaya",10953,-2476.5,10129.5,"High",0,"No listed public holiday",0
+2026-08-07,"Friday","MR03: Maharajalela","KL Monorail",2260,7,2033,"High",0,"No listed public holiday",0
+2026-08-07,"Friday","SA24: Bandar Bukit Tinggi","LRT Shah Alam",1650,895,1641,"High",0,"No listed public holiday",0
+2026-08-07,"Friday","SP17: Bukit Jalil","LRT Sri Petaling",5966,762,4782,"High",0,"No listed public holiday",0
+2026-08-08,"Saturday","MR04: Hang Tuah","KL Monorail",11568,1400,7938,"High",0,"No listed public holiday",0
+2026-08-08,"Saturday","MR06: Bukit Bintang","KL Monorail",13455,5950.375,13303.375,"High",0,"No listed public holiday",0
+2026-08-08,"Saturday","SA19: Jalan Meru","LRT Shah Alam",440,175.375,434.375,"High",0,"No listed public holiday",0
+2026-08-08,"Saturday","SA20: Jambatan Kota","LRT Shah Alam",1995,721.5,1633.5,"High",0,"No listed public holiday",0
+2026-08-08,"Saturday","SA24: Bandar Bukit Tinggi","LRT Shah Alam",1836,895,1641,"High",0,"No listed public holiday",0
+2026-08-09,"Sunday","KJ14: Pasar Seni","LRT Kelana Jaya",18138,4487.625,16966.625,"High",0,"No listed public holiday",0
+2026-08-09,"Sunday","MR04: Hang Tuah","KL Monorail",9580,1400,7938,"High",0,"No listed public holiday",0
+2026-08-09,"Sunday","SA20: Jambatan Kota","LRT Shah Alam",2074,721.5,1633.5,"High",0,"No listed public holiday",0
+2026-08-09,"Sunday","SA24: Bandar Bukit Tinggi","LRT Shah Alam",1917,895,1641,"High",0,"No listed public holiday",0
+2026-08-10,"Monday","KG09: Bandar Utama","MRT Kajang",13425,3644.875,12197.875,"High",0,"No listed public holiday",0
+2026-08-10,"Monday","KJ27: Cgc Glenmarie","LRT Kelana Jaya",11065,-2476.5,10129.5,"High",0,"No listed public holiday",0
+2026-08-10,"Monday","SA24: Bandar Bukit Tinggi","LRT Shah Alam",1709,895,1641,"High",0,"No listed public holiday",0
+2026-08-11,"Tuesday","KG09: Bandar Utama","MRT Kajang",14058,3644.875,12197.875,"High",0,"No listed public holiday",0
+2026-08-11,"Tuesday","KJ27: Cgc Glenmarie","LRT Kelana Jaya",11216,-2476.5,10129.5,"High",0,"No listed public holiday",0
+2026-08-11,"Tuesday","SA19: Jalan Meru","LRT Shah Alam",470,175.375,434.375,"High",0,"No listed public holiday",0
+2026-08-12,"Wednesday","KG09: Bandar Utama","MRT Kajang",14498,3644.875,12197.875,"High",0,"No listed public holiday",1
+2026-08-12,"Wednesday","KJ27: Cgc Glenmarie","LRT Kelana Jaya",11667,-2476.5,10129.5,"High",0,"No listed public holiday",1
+2026-08-12,"Wednesday","PYL34: UPM","MRT Putrajaya",2730,-74.625,2468.375,"High",0,"No listed public holiday",3
+2026-08-12,"Wednesday","SA19: Jalan Meru","LRT Shah Alam",516,175.375,434.375,"High",0,"No listed public holiday",0
+2026-08-12,"Wednesday","SA20: Jambatan Kota","LRT Shah Alam",1785,721.5,1633.5,"High",0,"No listed public holiday",0
+2026-08-12,"Wednesday","SA24: Bandar Bukit Tinggi","LRT Shah Alam",1721,895,1641,"High",0,"No listed public holiday",0
+2026-08-13,"Thursday","KG09: Bandar Utama","MRT Kajang",14130,3644.875,12197.875,"High",0,"No listed public holiday",0
+2026-08-13,"Thursday","KJ27: Cgc Glenmarie","LRT Kelana Jaya",11257,-2476.5,10129.5,"High",0,"No listed public holiday",1
+2026-08-13,"Thursday","SA19: Jalan Meru","LRT Shah Alam",484,175.375,434.375,"High",0,"No listed public holiday",0
+2026-08-13,"Thursday","SA20: Jambatan Kota","LRT Shah Alam",1674,721.5,1633.5,"High",0,"No listed public holiday",0
+2026-08-13,"Thursday","SA24: Bandar Bukit Tinggi","LRT Shah Alam",1715,895,1641,"High",0,"No listed public holiday",0
+2026-08-14,"Friday","KG09: Bandar Utama","MRT Kajang",14012,3644.875,12197.875,"High",0,"No listed public holiday",0
+2026-08-14,"Friday","KJ27: Cgc Glenmarie","LRT Kelana Jaya",10596,-2476.5,10129.5,"High",0,"No listed public holiday",0
+2026-08-14,"Friday","MR03: Maharajalela","KL Monorail",2218,7,2033,"High",0,"No listed public holiday",0
+2026-08-14,"Friday","SA19: Jalan Meru","LRT Shah Alam",507,175.375,434.375,"High",0,"No listed public holiday",0
+2026-08-14,"Friday","SA20: Jambatan Kota","LRT Shah Alam",1834,721.5,1633.5,"High",0,"No listed public holiday",0
+2026-08-14,"Friday","SA24: Bandar Bukit Tinggi","LRT Shah Alam",1818,895,1641,"High",0,"No listed public holiday",0
+2026-08-15,"Saturday","MR04: Hang Tuah","KL Monorail",9181,1400,7938,"High",0,"No listed public holiday",0
+2026-08-17,"Monday","KG09: Bandar Utama","MRT Kajang",12970,3644.875,12197.875,"High",0,"No listed public holiday",0
+2026-08-17,"Monday","KJ27: Cgc Glenmarie","LRT Kelana Jaya",10705,-2476.5,10129.5,"High",0,"No listed public holiday",0
+2026-08-18,"Tuesday","KG09: Bandar Utama","MRT Kajang",13731,3644.875,12197.875,"High",0,"No listed public holiday",0
+2026-08-18,"Tuesday","KJ27: Cgc Glenmarie","LRT Kelana Jaya",10850,-2476.5,10129.5,"High",0,"No listed public holiday",1
+2026-08-19,"Wednesday","KG09: Bandar Utama","MRT Kajang",13850,3644.875,12197.875,"High",0,"No listed public holiday",0
+2026-08-19,"Wednesday","KJ27: Cgc Glenmarie","LRT Kelana Jaya",10911,-2476.5,10129.5,"High",0,"No listed public holiday",1
+2026-08-20,"Thursday","KG09: Bandar Utama","MRT Kajang",13507,3644.875,12197.875,"High",0,"No listed public holiday",0
+2026-08-20,"Thursday","KJ27: Cgc Glenmarie","LRT Kelana Jaya",10655,-2476.5,10129.5,"High",0,"No listed public holiday",0
+2026-08-21,"Friday","KG09: Bandar Utama","MRT Kajang",13462,3644.875,12197.875,"High",0,"No listed public holiday",0
+2026-08-21,"Friday","MR03: Maharajalela","KL Monorail",2336,7,2033,"High",0,"No listed public holiday",0
+2026-08-22,"Saturday","MR04: Hang Tuah","KL Monorail",8097,1400,7938,"High",0,"No listed public holiday",0
+2026-08-25,"Tuesday","MR01: KL Sentral","KL Monorail",4944,5175.875,8728.875,"Low",1,"Hari Keputeraan Nabi Muhammad S.A.W. (Maulidur Rasul)",0
+2026-08-26,"Wednesday","KG09: Bandar Utama","MRT Kajang",13183,3644.875,12197.875,"High",0,"No listed public holiday",0
+2026-08-26,"Wednesday","KJ27: Cgc Glenmarie","LRT Kelana Jaya",10477,-2476.5,10129.5,"High",0,"No listed public holiday",0
+2026-08-27,"Thursday","KG09: Bandar Utama","MRT Kajang",12662,3644.875,12197.875,"High",0,"No listed public holiday",0
+2026-08-27,"Thursday","KJ27: Cgc Glenmarie","LRT Kelana Jaya",10324,-2476.5,10129.5,"High",0,"No listed public holiday",0
+2026-08-28,"Friday","KG09: Bandar Utama","MRT Kajang",13039,3644.875,12197.875,"High",0,"No listed public holiday",0
+2026-08-28,"Friday","PYL33: Serdang Jaya","MRT Putrajaya",1233,53.875,1168.875,"High",0,"No listed public holiday",0
+2026-08-29,"Saturday","MR06: Bukit Bintang","KL Monorail",13970,5950.375,13303.375,"High",0,"No listed public holiday",0
+2026-08-29,"Saturday","PYL33: Serdang Jaya","MRT Putrajaya",1338,53.875,1168.875,"High",0,"No listed public holiday",0
+2026-08-30,"Sunday","AG07: Masjid Jamek","LRT Ampang",24489,6058.375,11587.375,"High",0,"No listed public holiday",0
+2026-08-30,"Sunday","KG16: Pasar Seni","MRT Kajang",10719,3074.5,9656.5,"High",0,"No listed public holiday",0
+2026-08-30,"Sunday","KG18: Bukit Bintang","MRT Kajang",36337,14778.875,31775.875,"High",0,"No listed public holiday",0
+2026-08-30,"Sunday","KG34: Stadium Kajang","MRT Kajang",10400,1656.375,3625.375,"High",0,"No listed public holiday",0
+2026-08-30,"Sunday","KJ10: KLCC","LRT Kelana Jaya",39394,6112.125,36077.125,"High",0,"No listed public holiday",0
+2026-08-30,"Sunday","KJ11: Kampung Baru","LRT Kelana Jaya",5657,1751.875,4034.875,"High",0,"No listed public holiday",0
+2026-08-30,"Sunday","KJ14: Pasar Seni","LRT Kelana Jaya",25891,4487.625,16966.625,"High",0,"No listed public holiday",0
+2026-08-30,"Sunday","MR03: Maharajalela","KL Monorail",2098,7,2033,"High",0,"No listed public holiday",0
+2026-08-30,"Sunday","MR04: Hang Tuah","KL Monorail",8945,1400,7938,"High",0,"No listed public holiday",0
+2026-08-30,"Sunday","MR05: Imbi","KL Monorail",8150,2930.5,7526.5,"High",0,"No listed public holiday",0
+2026-08-30,"Sunday","MR06: Bukit Bintang","KL Monorail",16784,5950.375,13303.375,"High",0,"No listed public holiday",0
+2026-08-30,"Sunday","MR08: Bukit Nanas","KL Monorail",6060,1232.625,6055.625,"High",0,"No listed public holiday",0
+2026-08-30,"Sunday","MR10: Chow Kit","KL Monorail",5874,2647,5039,"High",0,"No listed public holiday",0
+2026-08-30,"Sunday","PYL21: Persiaran KLCC","MRT Putrajaya",13709,-2793.375,8531.625,"High",0,"No listed public holiday",0
+2026-08-30,"Sunday","PYL33: Serdang Jaya","MRT Putrajaya",1315,53.875,1168.875,"High",0,"No listed public holiday",0
+2026-08-31,"Monday","AG07: Masjid Jamek","LRT Ampang",12313,6058.375,11587.375,"High",1,"Hari Kebangsaan",0
+2026-08-31,"Monday","KJ14: Pasar Seni","LRT Kelana Jaya",17583,4487.625,16966.625,"High",1,"Hari Kebangsaan",0
+2026-08-31,"Monday","PYL21: Persiaran KLCC","MRT Putrajaya",8549,-2793.375,8531.625,"High",1,"Hari Kebangsaan",0
+2026-08-31,"Monday","PYL41: Putrajaya Sentral","MRT Putrajaya",8952,27.875,5222.875,"High",1,"Hari Kebangsaan",0
+2026-09-02,"Wednesday","KG09: Bandar Utama","MRT Kajang",14062,3644.875,12197.875,"High",0,"No listed public holiday",0
+2026-09-02,"Wednesday","KJ27: Cgc Glenmarie","LRT Kelana Jaya",10858,-2476.5,10129.5,"High",0,"No listed public holiday",0
+2026-09-03,"Thursday","KG09: Bandar Utama","MRT Kajang",13740,3644.875,12197.875,"High",0,"No listed public holiday",0
+2026-09-03,"Thursday","KJ27: Cgc Glenmarie","LRT Kelana Jaya",10783,-2476.5,10129.5,"High",0,"No listed public holiday",0
+2026-09-04,"Friday","KG09: Bandar Utama","MRT Kajang",12980,3644.875,12197.875,"High",0,"No listed public holiday",0
+2026-09-04,"Friday","MR03: Maharajalela","KL Monorail",2139,7,2033,"High",0,"No listed public holiday",0
+2026-09-05,"Saturday","MR04: Hang Tuah","KL Monorail",8674,1400,7938,"High",0,"No listed public holiday",0
+2026-09-06,"Sunday","SA15: Seksyen 7","LRT Shah Alam",1189,1213.375,2282.375,"Low",0,"No listed public holiday",0
+2026-09-07,"Monday","KG09: Bandar Utama","MRT Kajang",12651,3644.875,12197.875,"High",0,"No listed public holiday",0
+2026-09-07,"Monday","KJ27: Cgc Glenmarie","LRT Kelana Jaya",10334,-2476.5,10129.5,"High",0,"No listed public holiday",0
+2026-09-08,"Tuesday","KG09: Bandar Utama","MRT Kajang",13331,3644.875,12197.875,"High",0,"No listed public holiday",0
+2026-09-08,"Tuesday","KJ27: Cgc Glenmarie","LRT Kelana Jaya",10507,-2476.5,10129.5,"High",0,"No listed public holiday",0
+2026-09-09,"Wednesday","KG09: Bandar Utama","MRT Kajang",13731,3644.875,12197.875,"High",0,"No listed public holiday",0
+2026-09-09,"Wednesday","KJ27: Cgc Glenmarie","LRT Kelana Jaya",10766,-2476.5,10129.5,"High",0,"No listed public holiday",0
+2026-09-10,"Thursday","KG09: Bandar Utama","MRT Kajang",13230,3644.875,12197.875,"High",0,"No listed public holiday",0
+2026-09-10,"Thursday","KJ27: Cgc Glenmarie","LRT Kelana Jaya",10373,-2476.5,10129.5,"High",0,"No listed public holiday",0
+2026-09-11,"Friday","KG09: Bandar Utama","MRT Kajang",13055,3644.875,12197.875,"High",0,"No listed public holiday",0
+2026-09-11,"Friday","MR03: Maharajalela","KL Monorail",2110,7,2033,"High",0,"No listed public holiday",0
+2026-09-12,"Saturday","MR04: Hang Tuah","KL Monorail",8033,1400,7938,"High",0,"No listed public holiday",0
+2026-09-12,"Saturday","PYL21: Persiaran KLCC","MRT Putrajaya",9676,-2793.375,8531.625,"High",0,"No listed public holiday",0
+2026-09-13,"Sunday","SA15: Seksyen 7","LRT Shah Alam",1201,1213.375,2282.375,"Low",0,"No listed public holiday",0
+2026-09-15,"Tuesday","KG09: Bandar Utama","MRT Kajang",13286,3644.875,12197.875,"High",0,"No listed public holiday",0
+2026-09-15,"Tuesday","KJ27: Cgc Glenmarie","LRT Kelana Jaya",10484,-2476.5,10129.5,"High",0,"No listed public holiday",1
+2026-09-16,"Wednesday","KG20: Tun Razak Exchange","MRT Kajang",29036,1419.75,24835.75,"High",1,"Hari Malaysia",0
+2026-09-16,"Wednesday","PYL21: Persiaran KLCC","MRT Putrajaya",9422,-2793.375,8531.625,"High",1,"Hari Malaysia",0
+2026-09-17,"Thursday","KG09: Bandar Utama","MRT Kajang",12495,3644.875,12197.875,"High",0,"No listed public holiday",0
+2026-09-20,"Sunday","MR01: KL Sentral","KL Monorail",4560,5175.875,8728.875,"Low",0,"No listed public holiday",0
+2026-09-20,"Sunday","SA15: Seksyen 7","LRT Shah Alam",1065,1213.375,2282.375,"Low",0,"No listed public holiday",0
+2026-09-20,"Sunday","SA24: Bandar Bukit Tinggi","LRT Shah Alam",810,895,1641,"Low",0,"No listed public holiday",0
+2026-09-20,"Sunday","SA26: Johan Setia","LRT Shah Alam",760,783.5,1497.5,"Low",0,"No listed public holiday",0
+2026-09-21,"Monday","KG09: Bandar Utama","MRT Kajang",12471,3644.875,12197.875,"High",0,"No listed public holiday",0
+2026-09-22,"Tuesday","KG09: Bandar Utama","MRT Kajang",13321,3644.875,12197.875,"High",0,"No listed public holiday",0
+2026-09-22,"Tuesday","KJ27: Cgc Glenmarie","LRT Kelana Jaya",10541,-2476.5,10129.5,"High",0,"No listed public holiday",0
+2026-09-23,"Wednesday","KG09: Bandar Utama","MRT Kajang",13404,3644.875,12197.875,"High",0,"No listed public holiday",0
+2026-09-23,"Wednesday","KJ27: Cgc Glenmarie","LRT Kelana Jaya",10771,-2476.5,10129.5,"High",0,"No listed public holiday",0
+2026-09-24,"Thursday","KG09: Bandar Utama","MRT Kajang",13450,3644.875,12197.875,"High",0,"No listed public holiday",0
+2026-09-24,"Thursday","KJ27: Cgc Glenmarie","LRT Kelana Jaya",10707,-2476.5,10129.5,"High",0,"No listed public holiday",1
+2026-09-25,"Friday","KG09: Bandar Utama","MRT Kajang",13608,3644.875,12197.875,"High",0,"No listed public holiday",1
+2026-09-25,"Friday","MR03: Maharajalela","KL Monorail",2228,7,2033,"High",0,"No listed public holiday",0
+2026-09-26,"Saturday","MR04: Hang Tuah","KL Monorail",8348,1400,7938,"High",0,"No listed public holiday",0
+2026-09-26,"Saturday","SA24: Bandar Bukit Tinggi","LRT Shah Alam",862,895,1641,"Low",0,"No listed public holiday",0
+2026-09-27,"Sunday","MR03: Maharajalela","KL Monorail",2046,7,2033,"High",0,"No listed public holiday",0
+2026-09-27,"Sunday","SA24: Bandar Bukit Tinggi","LRT Shah Alam",839,895,1641,"Low",0,"No listed public holiday",0
+2026-09-27,"Sunday","SA26: Johan Setia","LRT Shah Alam",753,783.5,1497.5,"Low",0,"No listed public holiday",0
+2026-09-28,"Monday","KG09: Bandar Utama","MRT Kajang",12786,3644.875,12197.875,"High",0,"No listed public holiday",0
+2026-09-28,"Monday","KJ27: Cgc Glenmarie","LRT Kelana Jaya",10292,-2476.5,10129.5,"High",0,"No listed public holiday",1
+2026-09-29,"Tuesday","KG09: Bandar Utama","MRT Kajang",13331,3644.875,12197.875,"High",0,"No listed public holiday",0
+2026-09-29,"Tuesday","KJ27: Cgc Glenmarie","LRT Kelana Jaya",10704,-2476.5,10129.5,"High",0,"No listed public holiday",0
+2026-09-30,"Wednesday","KG09: Bandar Utama","MRT Kajang",13829,3644.875,12197.875,"High",0,"No listed public holiday",0
+2026-09-30,"Wednesday","KJ27: Cgc Glenmarie","LRT Kelana Jaya",10796,-2476.5,10129.5,"High",0,"No listed public holiday",0
+2026-10-01,"Thursday","KG09: Bandar Utama","MRT Kajang",14118,3644.875,12197.875,"High",0,"No listed public holiday",0
+2026-10-01,"Thursday","KJ27: Cgc Glenmarie","LRT Kelana Jaya",10971,-2476.5,10129.5,"High",0,"No listed public holiday",0
+2026-10-01,"Thursday","SA14: UiTM Shah Alam","LRT Shah Alam",1112,213.375,1038.375,"High",0,"No listed public holiday",0
+2026-10-01,"Thursday","SA15: Seksyen 7","LRT Shah Alam",2350,1213.375,2282.375,"High",0,"No listed public holiday",0
+2026-10-02,"Friday","KG09: Bandar Utama","MRT Kajang",14873,3644.875,12197.875,"High",0,"No listed public holiday",0
+2026-10-02,"Friday","KJ27: Cgc Glenmarie","LRT Kelana Jaya",10980,-2476.5,10129.5,"High",0,"No listed public holiday",0
+2026-10-02,"Friday","MR03: Maharajalela","KL Monorail",2225,7,2033,"High",0,"No listed public holiday",0
+2026-10-02,"Friday","SA14: UiTM Shah Alam","LRT Shah Alam",1396,213.375,1038.375,"High",0,"No listed public holiday",0
+2026-10-02,"Friday","SA15: Seksyen 7","LRT Shah Alam",2743,1213.375,2282.375,"High",0,"No listed public holiday",0
+2026-10-03,"Saturday","AG07: Masjid Jamek","LRT Ampang",14816,6058.375,11587.375,"High",0,"No listed public holiday",0
+2026-10-03,"Saturday","KG16: Pasar Seni","MRT Kajang",9871,3074.5,9656.5,"High",0,"No listed public holiday",0
+2026-10-03,"Saturday","KJ14: Pasar Seni","LRT Kelana Jaya",17170,4487.625,16966.625,"High",0,"No listed public holiday",0
+2026-10-03,"Saturday","MR04: Hang Tuah","KL Monorail",9235,1400,7938,"High",0,"No listed public holiday",0
+2026-10-03,"Saturday","MR06: Bukit Bintang","KL Monorail",13308,5950.375,13303.375,"High",0,"No listed public holiday",0
+2026-10-03,"Saturday","SA14: UiTM Shah Alam","LRT Shah Alam",1071,213.375,1038.375,"High",0,"No listed public holiday",0
+2026-10-03,"Saturday","SP19: Awan Besar","LRT Sri Petaling",5215,633.625,3946.625,"High",0,"No listed public holiday",0
+2026-10-04,"Sunday","AG07: Masjid Jamek","LRT Ampang",14749,6058.375,11587.375,"High",0,"No listed public holiday",1
+2026-10-04,"Sunday","SA24: Bandar Bukit Tinggi","LRT Shah Alam",864,895,1641,"Low",0,"No listed public holiday",0
+2026-10-05,"Monday","KG09: Bandar Utama","MRT Kajang",13479,3644.875,12197.875,"High",0,"No listed public holiday",0
+2026-10-05,"Monday","KJ27: Cgc Glenmarie","LRT Kelana Jaya",10493,-2476.5,10129.5,"High",0,"No listed public holiday",0
+2026-10-06,"Tuesday","KG09: Bandar Utama","MRT Kajang",13900,3644.875,12197.875,"High",0,"No listed public holiday",0
+2026-10-06,"Tuesday","KJ27: Cgc Glenmarie","LRT Kelana Jaya",10879,-2476.5,10129.5,"High",0,"No listed public holiday",1
+2026-10-07,"Wednesday","KG09: Bandar Utama","MRT Kajang",14215,3644.875,12197.875,"High",0,"No listed public holiday",0
+2026-10-07,"Wednesday","KJ27: Cgc Glenmarie","LRT Kelana Jaya",11080,-2476.5,10129.5,"High",0,"No listed public holiday",2

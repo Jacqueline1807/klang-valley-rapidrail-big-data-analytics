@@ -1,0 +1,8 @@
+"variable","total_observations","known_observations","exposed_observations","exposed_stations","exposed_dates","unknown_observations","exposure_pct","mechanism","mode"
+"retro_rail_local_issue_candidate_primary_other_report_count",200554,200554,21,20,21,0,0.0104709953429002,"rail local issue candidate","Rail"
+"retro_rail_station_mention_primary_other_report_count",200554,200554,310,112,163,0,0.154571836014241,"rail station mention","Rail"
+"retro_rail_line_report_primary_other_report_count",200554,200554,9150,146,216,0,4.56236225654936,"rail line report","Rail"
+"retro_bus_stop_text_reference_primary_other_report_count",200554,200554,3,3,3,0,0.00149585647755717,"bus stop text reference","Bus"
+"retro_bus_stop_proximity_primary_other_report_count",200554,200554,10,6,5,0,0.00498618825852389,"bus stop proximity","Bus"
+"retro_bus_route_proximity_primary_other_report_count",200554,200554,247,90,35,0,0.12315884998554,"bus route proximity","Bus"
+"retro_bus_route_historical_primary_other_report_count",200554,200554,11,8,5,0,0.00548480708437628,"bus route historical","Bus"

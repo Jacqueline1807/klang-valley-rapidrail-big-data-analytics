@@ -1,0 +1,6 @@
+"ridership_observation_status","is_operational","eligible_for_modelling","n"
+"Operational positive ridership",TRUE,TRUE,200422
+"Pre-operational zero",FALSE,FALSE,19890
+"Operational - initial coverage uncertain",TRUE,FALSE,660
+"Operational zero ridership",TRUE,TRUE,132
+"Positive record before public opening",FALSE,FALSE,12

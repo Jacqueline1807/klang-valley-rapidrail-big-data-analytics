@@ -1,0 +1,8 @@
+"script","status","elapsed_seconds","details"
+"30_setup_and_validation.R","SUCCESS",32.7,"SUCCESS"
+"31_spark_sql.R","SUCCESS",45.8,"SUCCESS"
+"32_descriptive_temporal.R","SUCCESS",18.8,"SUCCESS"
+"33_spatial_spatiotemporal.R","SUCCESS",15.3,"SUCCESS"
+"34_disruption.R","SUCCESS",17.3,"SUCCESS"
+"35_statistics_sensitivity.R","SUCCESS",36.5,"SUCCESS"
+"36_export_and_validation.R","SUCCESS",4,"SUCCESS"

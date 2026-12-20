@@ -1,0 +1,167 @@
+"origin","station_name","rail_line","latitude","longitude","observed_days","primary_exposed_days","primary_exposure_pct"
+"AG01: Sentul Timur","Sentul Timur","LRT Ampang",3.185897,101.695217,1376,42,3.05232558139535
+"AG02: Sentul","Sentul","LRT Ampang",3.178484,101.695542,1376,42,3.05232558139535
+"AG03: Titiwangsa","Titiwangsa","LRT Ampang",3.173497,101.695367,1376,43,3.125
+"AG04: PWTC","PWTC","LRT Ampang",3.166333,101.693586,1376,43,3.125
+"AG05: Sultan Ismail","Sultan Ismail","LRT Ampang",3.161245,101.694109,1376,43,3.125
+"AG06: Bandaraya","Bandaraya","LRT Ampang",3.155567,101.694485,1376,43,3.125
+"AG07: Masjid Jamek","Masjid Jamek","LRT Ampang",3.14927,101.696377,1376,42,3.05232558139535
+"AG08: Plaza Rakyat","Plaza Rakyat","LRT Ampang",3.144049,101.702105,1376,41,2.9796511627907
+"AG09: Hang Tuah","Hang Tuah","LRT Ampang",3.140012,101.705984,1376,40,2.90697674418605
+"AG10: Pudu","Pudu","LRT Ampang",3.134879,101.711957,1376,41,2.9796511627907
+"AG11: Chan Sow Lin","Chan Sow Lin","LRT Ampang",3.128105,101.715637,1376,41,2.9796511627907
+"AG12: Miharja","Miharja","LRT Ampang",3.120973,101.717922,1376,39,2.8343023255814
+"AG13: Maluri","Maluri","LRT Ampang",3.12329,101.727283,1376,39,2.8343023255814
+"AG14: Pandan Jaya","Pandan Jaya","LRT Ampang",3.130141,101.739122,1376,39,2.8343023255814
+"AG15: Pandan Indah","Pandan Indah","LRT Ampang",3.134581,101.746509,1376,39,2.8343023255814
+"AG16: Cempaka","Cempaka","LRT Ampang",3.138324,101.752979,1376,40,2.90697674418605
+"AG17: Cahaya","Cahaya","LRT Ampang",3.140575,101.756677,1376,39,2.8343023255814
+"AG18: Ampang","Ampang","LRT Ampang",3.150318,101.760049,1376,39,2.8343023255814
+"KG04: Kwasa Damansara","Kwasa Damansara","MRT Kajang",3.176146,101.572052,1376,93,6.75872093023256
+"KG05: Kwasa Sentral","Kwasa Sentral","MRT Kajang",3.170112,101.564651,1376,63,4.57848837209302
+"KG06: Kota Damansara","Kota Damansara","MRT Kajang",3.150134,101.57869,1376,67,4.86918604651163
+"KG07: Surian","Surian","MRT Kajang",3.14948,101.593925,1376,66,4.79651162790698
+"KG08: Mutiara Damansara","Mutiara Damansara","MRT Kajang",3.155301,101.609077,1376,66,4.79651162790698
+"KG09: Bandar Utama","Bandar Utama","MRT Kajang",3.14671,101.618599,1376,66,4.79651162790698
+"KG10: TTDI","TTDI","MRT Kajang",3.13613,101.630539,1376,63,4.57848837209302
+"KG12: Phileo Damansara","Phileo Damansara","MRT Kajang",3.129864,101.642471,1376,64,4.65116279069767
+"KG13: Pusat Bandar Damansara","Pusat Bandar Damansara","MRT Kajang",3.143444,101.662857,1376,65,4.72383720930233
+"KG14: Semantan","Semantan","MRT Kajang",3.150977,101.665497,1376,66,4.79651162790698
+"KG15: Muzium Negara","Muzium Negara","MRT Kajang",3.137317,101.687336,1376,71,5.15988372093023
+"KG16: Pasar Seni","Pasar Seni","MRT Kajang",3.142293265,101.6955642,1376,71,5.15988372093023
+"KG17: Merdeka","Merdeka","MRT Kajang",3.141969,101.70205,1376,63,4.57848837209302
+"KG18: Bukit Bintang","Bukit Bintang","MRT Kajang",3.146503,101.710947,1376,65,4.72383720930233
+"KG20: Tun Razak Exchange","Tun Razak Exchange","MRT Kajang",3.142403,101.720156,1376,91,6.61337209302326
+"KG21: Cochrane","Cochrane","MRT Kajang",3.132829,101.722962,1376,63,4.57848837209302
+"KG22: Maluri","Maluri","MRT Kajang",3.123623,101.727809,1376,63,4.57848837209302
+"KG23: Taman Pertama","Taman Pertama","MRT Kajang",3.112547,101.729371,1376,63,4.57848837209302
+"KG24: Taman Midah","Taman Midah","MRT Kajang",3.104505,101.732186,1376,63,4.57848837209302
+"KG25: Taman Mutiara","Taman Mutiara","MRT Kajang",3.090989,101.740453,1376,63,4.57848837209302
+"KG26: Taman Connaught","Taman Connaught","MRT Kajang",3.079172,101.74522,1376,63,4.57848837209302
+"KG27: Taman Suntex","Taman Suntex","MRT Kajang",3.071578,101.763552,1376,63,4.57848837209302
+"KG28: Sri Raya","Sri Raya","MRT Kajang",3.062273,101.772899,1376,63,4.57848837209302
+"KG29: Bandar Tun Hussien Onn","Bandar Tun Hussien Onn","MRT Kajang",3.048223,101.775109,1376,63,4.57848837209302
+"KG30: Batu 11 Cheras","Batu 11 Cheras","MRT Kajang",3.041339,101.773383,1376,64,4.65116279069767
+"KG31: Bukit Dukung","Bukit Dukung","MRT Kajang",3.026413,101.771072,1376,64,4.65116279069767
+"KG33: Sungai Jernih","Sungai Jernih","MRT Kajang",3.000948,101.783857,1376,63,4.57848837209302
+"KG34: Stadium Kajang","Stadium Kajang","MRT Kajang",2.994514,101.786338,1376,63,4.57848837209302
+"KG35: Kajang","Kajang","MRT Kajang",2.982778,101.790278,1376,63,4.57848837209302
+"KJ01: Gombak","Gombak","LRT Kelana Jaya",3.231793,101.724427,1376,102,7.41279069767442
+"KJ02: Taman Melati","Taman Melati","LRT Kelana Jaya",3.219558,101.72197,1376,102,7.41279069767442
+"KJ03: Wangsa Maju","Wangsa Maju","LRT Kelana Jaya",3.205751,101.731796,1376,103,7.48546511627907
+"KJ04: Sri Rampai","Sri Rampai","LRT Kelana Jaya",3.199176,101.73747,1376,102,7.41279069767442
+"KJ05: Setiawangsa","Setiawangsa","LRT Kelana Jaya",3.17576,101.73584,1376,102,7.41279069767442
+"KJ06: Jelatek","Jelatek","LRT Kelana Jaya",3.167204,101.735344,1376,102,7.41279069767442
+"KJ07: Dato' Keramat","Dato' Keramat","LRT Kelana Jaya",3.16509,101.73184,1376,102,7.41279069767442
+"KJ08: Damai","Damai","LRT Kelana Jaya",3.164406,101.724489,1376,102,7.41279069767442
+"KJ09: Ampang Park","Ampang Park","LRT Kelana Jaya",3.159894,101.719017,1376,102,7.41279069767442
+"KJ10: KLCC","KLCC","LRT Kelana Jaya",3.158935,101.713287,1376,102,7.41279069767442
+"KJ11: Kampung Baru","Kampung Baru","LRT Kelana Jaya",3.161386,101.706608,1376,102,7.41279069767442
+"KJ12: Dang Wangi","Dang Wangi","LRT Kelana Jaya",3.156942,101.701975,1376,104,7.55813953488372
+"KJ13: Masjid Jamek","Masjid Jamek","LRT Kelana Jaya",3.149714,101.696815,1376,104,7.55813953488372
+"KJ14: Pasar Seni","Pasar Seni","LRT Kelana Jaya",3.142439,101.69531,1376,110,7.99418604651163
+"KJ15: KL Sentral","KL Sentral","LRT Kelana Jaya",3.13442,101.68625,1376,111,8.06686046511628
+"KJ16: Bank Rakyat Bangsar","Bank Rakyat Bangsar","LRT Kelana Jaya",3.127588,101.679062,1376,111,8.06686046511628
+"KJ17: Abdullah Hukum","Abdullah Hukum","LRT Kelana Jaya",3.118735,101.672897,1376,108,7.84883720930233
+"KJ18: Kerinchi","Kerinchi","LRT Kelana Jaya",3.115506,101.668572,1376,108,7.84883720930233
+"KJ19: Universiti","Universiti","LRT Kelana Jaya",3.114616,101.661639,1376,108,7.84883720930233
+"KJ20: Taman Jaya","Taman Jaya","LRT Kelana Jaya",3.104086,101.645248,1376,107,7.77616279069767
+"KJ21: Asia Jaya","Asia Jaya","LRT Kelana Jaya",3.104343,101.637695,1376,107,7.77616279069767
+"KJ22: Taman Paramount","Taman Paramount","LRT Kelana Jaya",3.104716,101.623192,1376,103,7.48546511627907
+"KJ23: Taman Bahagia","Taman Bahagia","LRT Kelana Jaya",3.11079,101.612856,1376,102,7.41279069767442
+"KJ24: Kelana Jaya","Kelana Jaya","LRT Kelana Jaya",3.112497,101.6043,1376,102,7.41279069767442
+"KJ25: Lembah Subang","Lembah Subang","LRT Kelana Jaya",3.112094,101.591034,1376,103,7.48546511627907
+"KJ26: Ara Damansara","Ara Damansara","LRT Kelana Jaya",3.108643,101.586372,1376,106,7.70348837209302
+"KJ27: Cgc Glenmarie","Cgc Glenmarie","LRT Kelana Jaya",3.094732,101.590622,1376,103,7.48546511627907
+"KJ28: Subang Jaya","Subang Jaya","LRT Kelana Jaya",3.08466,101.588127,1376,102,7.41279069767442
+"KJ29: SS 15","SS 15","LRT Kelana Jaya",3.075972,101.585983,1376,102,7.41279069767442
+"KJ30: SS 18","SS 18","LRT Kelana Jaya",3.067182,101.585945,1376,102,7.41279069767442
+"KJ31: USJ 7","USJ 7","LRT Kelana Jaya",3.054956,101.592194,1376,106,7.70348837209302
+"KJ32: Taipan","Taipan","LRT Kelana Jaya",3.04815,101.590233,1376,106,7.70348837209302
+"KJ33: Wawasan","Wawasan","LRT Kelana Jaya",3.035062,101.588348,1376,102,7.41279069767442
+"KJ34: USJ 21","USJ 21","LRT Kelana Jaya",3.029881,101.581711,1376,102,7.41279069767442
+"KJ35: Alam Megah","Alam Megah","LRT Kelana Jaya",3.023151,101.572029,1376,102,7.41279069767442
+"KJ36: Subang Alam","Subang Alam","LRT Kelana Jaya",3.009421,101.572281,1376,102,7.41279069767442
+"MR01: KL Sentral","KL Sentral","KL Monorail",3.132852,101.687817,1376,52,3.77906976744186
+"MR02: Tun Sambanthan","Tun Sambanthan","KL Monorail",3.13132,101.69085,1376,51,3.70639534883721
+"MR03: Maharajalela","Maharajalela","KL Monorail",3.138743,101.699268,1376,45,3.2703488372093
+"MR04: Hang Tuah","Hang Tuah","KL Monorail",3.140511,101.706029,1376,45,3.2703488372093
+"MR05: Imbi","Imbi","KL Monorail",3.14283,101.70945,1376,46,3.34302325581395
+"MR06: Bukit Bintang","Bukit Bintang","KL Monorail",3.146022,101.7115,1376,45,3.2703488372093
+"MR07: Raja Chulan","Raja Chulan","KL Monorail",3.150878,101.710432,1376,45,3.2703488372093
+"MR08: Bukit Nanas","Bukit Nanas","KL Monorail",3.156214,101.704809,1376,45,3.2703488372093
+"MR09: Medan Tuanku","Medan Tuanku","KL Monorail",3.15935,101.69888,1376,48,3.48837209302326
+"MR10: Chow Kit","Chow Kit","KL Monorail",3.167358,101.698379,1376,49,3.56104651162791
+"MR11: Titiwangsa","Titiwangsa","KL Monorail",3.173192,101.696022,1376,48,3.48837209302326
+"PYL03: Kampung Selamat","Kampung Selamat","MRT Putrajaya",3.197266,101.578499,1376,49,3.56104651162791
+"PYL04: Sungai Buloh","Sungai Buloh","MRT Putrajaya",3.206429,101.581779,1376,52,3.77906976744186
+"PYL05: Damansara Damai","Damansara Damai","MRT Putrajaya",3.199892,101.592623,1376,49,3.56104651162791
+"PYL06: Sri Damansara Barat","Sri Damansara Barat","MRT Putrajaya",3.198197,101.608302,1376,49,3.56104651162791
+"PYL07: Sri Damansara Sentral","Sri Damansara Sentral","MRT Putrajaya",3.198815,101.621396,1376,50,3.63372093023256
+"PYL08: Sri Damansara Timur","Sri Damansara Timur","MRT Putrajaya",3.207832,101.628716,1376,50,3.63372093023256
+"PYL09: Metro Prima","Metro Prima","MRT Putrajaya",3.214438,101.639402,1376,50,3.63372093023256
+"PYL10: Kepong Baru","Kepong Baru","MRT Putrajaya",3.211663,101.648193,1376,49,3.56104651162791
+"PYL11: Jinjang","Jinjang","MRT Putrajaya",3.209544,101.655829,1376,49,3.56104651162791
+"PYL12: Sri Delima","Sri Delima","MRT Putrajaya",3.207108,101.665749,1376,50,3.63372093023256
+"PYL13: Kampung Batu","Kampung Batu","MRT Putrajaya",3.205521,101.675473,1376,51,3.70639534883721
+"PYL14: Kentomen","Kentomen","MRT Putrajaya",3.19563,101.6797,1302,48,3.68663594470046
+"PYL15: Jalan Ipoh","Jalan Ipoh","MRT Putrajaya",3.189319,101.681145,1302,48,3.68663594470046
+"PYL16: Sentul Barat","Sentul Barat","MRT Putrajaya",3.179369,101.684742,1302,48,3.68663594470046
+"PYL17: Titiwangsa","Titiwangsa","MRT Putrajaya",3.17408,101.69581,1302,48,3.68663594470046
+"PYL18: Hospital Kuala Lumpur","Hospital Kuala Lumpur","MRT Putrajaya",3.17405,101.70239,1302,46,3.53302611367127
+"PYL19: Raja Uda","Raja Uda","MRT Putrajaya",3.16794,101.71017,1302,46,3.53302611367127
+"PYL20: Ampang Park","Ampang Park","MRT Putrajaya",3.16225,101.71781,1302,46,3.53302611367127
+"PYL21: Persiaran KLCC","Persiaran KLCC","MRT Putrajaya",3.15712,101.71834,1302,46,3.53302611367127
+"PYL22: Conlay","Conlay","MRT Putrajaya",3.15145,101.71801,1302,46,3.53302611367127
+"PYL24: Chan Sow Lin","Chan Sow Lin","MRT Putrajaya",3.12839,101.71663,1302,47,3.60983102918587
+"PYL27: Kuchai","Kuchai","MRT Putrajaya",3.089546,101.694124,1302,47,3.60983102918587
+"PYL28: Taman Naga Emas","Taman Naga Emas","MRT Putrajaya",3.077688,101.699867,1302,47,3.60983102918587
+"PYL29: Sungai Besi","Sungai Besi","MRT Putrajaya",3.063737,101.7084,1302,47,3.60983102918587
+"PYL31: Serdang Raya Utara","Serdang Raya Utara","MRT Putrajaya",3.041674,101.704928,1302,47,3.60983102918587
+"PYL32: Serdang Raya Selatan","Serdang Raya Selatan","MRT Putrajaya",3.028463,101.707514,1302,47,3.60983102918587
+"PYL33: Serdang Jaya","Serdang Jaya","MRT Putrajaya",3.0216,101.709,1302,47,3.60983102918587
+"PYL34: UPM","UPM","MRT Putrajaya",3.008489,101.705396,1302,47,3.60983102918587
+"PYL36: Taman Equine","Taman Equine","MRT Putrajaya",2.98942,101.67244,1302,46,3.53302611367127
+"PYL37: Putra Permai","Putra Permai","MRT Putrajaya",2.98339,101.66099,1302,46,3.53302611367127
+"PYL38: 16 Sierra","16 Sierra","MRT Putrajaya",2.964974,101.654812,1302,46,3.53302611367127
+"PYL39: Cyberjaya Utara","Cyberjaya Utara","MRT Putrajaya",2.95,101.6573,1302,47,3.60983102918587
+"PYL40: Cyberjaya City Centre","Cyberjaya City Centre","MRT Putrajaya",2.9384,101.6659,1302,46,3.53302611367127
+"PYL41: Putrajaya Sentral","Putrajaya Sentral","MRT Putrajaya",2.9313,101.6715,1302,48,3.68663594470046
+"SA01: Bandar Utama","Bandar Utama","LRT Shah Alam",3.144722,101.618611,68,0,0
+"SA02: Kayu Ara","Kayu Ara","LRT Shah Alam",3.134722,101.616667,68,0,0
+"SA03: Bandar Utama 11","Bandar Utama 11","LRT Shah Alam",3.133333,101.604444,68,0,0
+"SA05: Damansara Idaman","Damansara Idaman","LRT Shah Alam",3.122778,101.594167,68,0,0
+"SA06: Subang","Subang","LRT Shah Alam",3.106111,101.591111,68,0,0
+"SA07: Glenmarie 2","Glenmarie 2","LRT Shah Alam",3.095278,101.588611,68,0,0
+"SA09: Kerjaya","Kerjaya","LRT Shah Alam",3.082222,101.561944,68,0,0
+"SA10: Stadium Shah Alam","Stadium Shah Alam","LRT Shah Alam",3.079722,101.548889,68,0,0
+"SA12: Dato' Menteri - SA Sentral","Dato' Menteri - SA Sentral","LRT Shah Alam",3.069722,101.521111,68,0,0
+"SA14: UiTM Shah Alam","UiTM Shah Alam","LRT Shah Alam",3.0625,101.501111,68,0,0
+"SA15: Seksyen 7","Seksyen 7","LRT Shah Alam",3.067222,101.486667,68,0,0
+"SA17: Bandar Baru Klang","Bandar Baru Klang","LRT Shah Alam",3.0625,101.465556,68,0,0
+"SA18: Pasar Klang","Pasar Klang","LRT Shah Alam",3.067778,101.450833,68,0,0
+"SA19: Jalan Meru","Jalan Meru","LRT Shah Alam",3.058889,101.451944,68,0,0
+"SA20: Jambatan Kota","Jambatan Kota","LRT Shah Alam",3.047222,101.4475,68,0,0
+"SA21: Taman Selatan","Taman Selatan","LRT Shah Alam",3.026667,101.442222,68,0,0
+"SA22: Seri Andalas","Seri Andalas","LRT Shah Alam",3.015833,101.440556,68,0,0
+"SA23: Klang Jaya","Klang Jaya","LRT Shah Alam",3.005278,101.441667,68,1,1.47058823529412
+"SA24: Bandar Bukit Tinggi","Bandar Bukit Tinggi","LRT Shah Alam",2.993056,101.445833,68,0,0
+"SA26: Johan Setia","Johan Setia","LRT Shah Alam",2.976111,101.459167,68,0,0
+"SP12: Cheras","Cheras","LRT Sri Petaling",3.112609,101.714178,1376,39,2.8343023255814
+"SP13: Salak Selatan","Salak Selatan","LRT Sri Petaling",3.102201,101.706179,1376,39,2.8343023255814
+"SP14: Bandar Tun Razak","Bandar Tun Razak","LRT Sri Petaling",3.089576,101.712466,1376,39,2.8343023255814
+"SP15: Bandar Tasik Selatan","Bandar Tasik Selatan","LRT Sri Petaling",3.076058,101.711107,1376,39,2.8343023255814
+"SP16: Sungai Besi","Sungai Besi","LRT Sri Petaling",3.063842,101.708062,1376,40,2.90697674418605
+"SP17: Bukit Jalil","Bukit Jalil","LRT Sri Petaling",3.058196,101.692125,1376,40,2.90697674418605
+"SP18: Sri Petaling","Sri Petaling","LRT Sri Petaling",3.061445,101.687074,1376,40,2.90697674418605
+"SP19: Awan Besar","Awan Besar","LRT Sri Petaling",3.062131,101.670555,1376,39,2.8343023255814
+"SP20: Muhibbah","Muhibbah","LRT Sri Petaling",3.062229,101.662552,1376,39,2.8343023255814
+"SP21: Alam Sutera","Alam Sutera","LRT Sri Petaling",3.0547,101.656468,1376,39,2.8343023255814
+"SP22: Kinrara","Kinrara","LRT Sri Petaling",3.050506,101.644294,1376,39,2.8343023255814
+"SP24: IOI Puchong Jaya","IOI Puchong Jaya","LRT Sri Petaling",3.048101,101.62095,1376,41,2.9796511627907
+"SP25: Pusat Bandar Puchong","Pusat Bandar Puchong","LRT Sri Petaling",3.033194,101.616057,1376,45,3.2703488372093
+"SP26: Taman Perindustrian Puchong","Taman Perindustrian Puchong","LRT Sri Petaling",3.022814,101.613514,1376,45,3.2703488372093
+"SP27: Bandar Puteri","Bandar Puteri","LRT Sri Petaling",3.017111,101.612855,1376,43,3.125
+"SP28: Puchong Perdana","Puchong Perdana","LRT Sri Petaling",3.007913,101.605021,1376,39,2.8343023255814
+"SP29: Puchong Prima","Puchong Prima","LRT Sri Petaling",2.999808,101.596692,1376,39,2.8343023255814
+"SP31: Putra Heights","Putra Heights","LRT Sri Petaling",2.996016,101.575521,1376,125,9.08430232558139

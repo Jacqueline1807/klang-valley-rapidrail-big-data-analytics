@@ -1,0 +1,8 @@
+Member 2 analytical validation completed.
+Timestamp: 2026-12-06 17:05:45.446596
+Integrated rows: 221116
+Eligible rows: 200554
+Disruption rows: 200554
+Balanced rows: 137760 ( 123 stations )
+Spark SQL: run and cross-checked
+Checks passed: 11 / 11

@@ -1,0 +1,5 @@
+"file","size_bytes","sha256"
+"rapidrail_integrated_station_daily_2023_2026.parquet",2727624,"bdda074f99226a5a8e2e8e2ad1720acb278da75cdd8b5de79828b08754ed56ef"
+"rapidrail_integrated_feature_dictionary.csv",107662,"94e111e990c670d51f848b5475000d6893d40e924af150a0b36cad8e79bfac34"
+"rapidrail_integrated_predictor_groups.rds",1936,"546f281fca286a0bd3be5159b80e0fea5d4c884bd45a5cf9dfbac80d7e5cbd79"
+"rapidrail_final_integration_audit.rds",19461,"bf4b38ed4a6b071093d68148bfeee70be0b80c6805b7eca5b5d5733c3d320ac6"

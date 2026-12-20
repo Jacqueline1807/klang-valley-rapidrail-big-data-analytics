@@ -1,0 +1,4 @@
+"rule","stations","median_pct_difference"
+"All stations with both states",147,8.43631905334029
+">= 20 exposed and unexposed days",146,8.38269633069658
+">= 50 exposed and unexposed days",74,7.80830529514577

@@ -1,0 +1,5 @@
+"calendar_condition","observations","distinct_dates","mean_ridership","median_ridership","pct_vs_ordinary_weekday"
+"Ordinary weekday",133824,918,4161.10301590148,3014,0
+"Holiday weekday",9435,65,2772.78982511924,1687,-33.3640668225916
+"Ordinary weekend",54444,373,2816.46638748071,1826.5,-32.314427767885
+"Holiday weekend",2851,20,2945.21466152227,1720,-29.2203377261448

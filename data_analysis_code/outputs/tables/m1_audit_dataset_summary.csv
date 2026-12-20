@@ -1,0 +1,2 @@
+"total_rows","total_columns","station_identifiers","distinct_dates","first_date","last_date","modelling_eligible_rows","paired_comparison_rows","retrospective_disruption_features","publication_aware_disruption_features","historical_ridership_features","baseline_predictor_candidates","disruption_aware_predictor_candidates"
+221116,280,166,1376,2023-01-01,2026-10-07,200554,199693,123,95,4,32,127

@@ -1,0 +1,5 @@
+"exposure_group","observations","stations","dates","mean_ridership","median_ridership"
+"Neither collected exposure",191195,166,1362,3677.41977039149,2544
+"Rail only",9104,146,216,4433.49275043937,3019
+"Bus only",201,72,36,5518.21393034826,4382
+"Rail and bus",54,53,3,3282.83333333333,2911

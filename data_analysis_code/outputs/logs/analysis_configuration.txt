@@ -1,0 +1,11 @@
+list(study_start = structure(19358, class = "Date"), study_end = structure(20733, class = "Date"), 
+    expected_rows = 221116L, expected_cols = 280L, expected_stations = 166L, 
+    expected_dates = 1376L, expected_operational_rows = 201214L, 
+    expected_eligible_rows = 200554L, top_n_stations = 10L, seasonal_period = 7L, 
+    lag_days = c(1L, 7L, 14L, 28L), sparsity_thresholds = c(0.95, 
+    0.99, 1), significance_level = 0.05, confidence_level = 0.95, 
+    min_corr_pairs = 30L, min_category_exposed = 30L, min_category_stations = 5L, 
+    min_category_dates = 5L, redundancy_threshold = 0.95, random_seed = 42L, 
+    figure_dpi = 300, figure_width = 12, figure_height = 7, run_spark = TRUE, 
+    run_spatial_statistics = TRUE, run_report_window_analysis = TRUE, 
+    spark_version = "3.5", java_home = "C:/Program Files/Eclipse Adoptium/jdk-17.0.21.10002-hotspot")

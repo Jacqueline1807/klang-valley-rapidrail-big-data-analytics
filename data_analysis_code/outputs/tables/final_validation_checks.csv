@@ -1,0 +1,12 @@
+"check","passed"
+"Raw rows = 221,116",TRUE
+"Eligible rows = 200,554",TRUE
+"All EDA rows eligible",TRUE
+"All disruption rows in common report period",TRUE
+"Daily totals reconcile",TRUE
+"Station totals reconcile",TRUE
+"Line totals reconcile",TRUE
+"Monthly totals reconcile",TRUE
+"Balanced panel non-empty",TRUE
+"Balanced panel complete (280 days x 4 years)",TRUE
+"All required outputs exist and are non-empty",TRUE
