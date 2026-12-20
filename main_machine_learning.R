@@ -13,7 +13,7 @@ local({
   ))
 
   inputs <- c(
-    "01_data/rapidrail_integrated_station_daily_2023_2026.parquet",
+    "01_data/processed/rapidrail_integrated_station_daily_2023_2026.parquet",
     "04_documentation/data_dictionary/rapidrail_integrated_feature_dictionary.csv"
   )
   required <- c(scripts, inputs)
