@@ -22,7 +22,8 @@ rapidrail_prepared <- local({
   }
 
   filename <- "rapidrail_integrated_station_daily_2023_2026.parquet"
-  candidates <- unique(c(file.path(script_dir, "01_data", filename),
+  candidates <- unique(c(file.path(script_dir, "01_data", "processed", filename),
+                         file.path(script_dir, "01_data", filename),
                         file.path(script_dir, "04_documentation", "data_dictionary", filename),
                         file.path(script_dir, filename),
                          file.path(script_dir, "data", filename),
