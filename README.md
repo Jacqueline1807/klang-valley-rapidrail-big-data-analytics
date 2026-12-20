@@ -1,3 +1,5 @@
+# Klang Valley Rapid Rail Big Data Analytics
+
 ## Project Title
 
 **Spatiotemporal Analysis and Prediction of Urban Rail Travel Demand
@@ -121,7 +123,7 @@ As the collection relied on Facebook search results rather than a complete histo
 
 These supplementary inputs are provided separately in `RapidRail_Required_Inputs.zip`.
 
-The project combines structured datasets, semi-structured JSON records and unstructured announcement text.
+The project combines structured datasets (ridership records and GTFS feeds) with unstructured sources (the official holiday document and the announcement text, stored as JSON files).
 
 ## 4. Technologies and Tools
 
@@ -145,42 +147,63 @@ The project combines structured datasets, semi-structured JSON records and unstr
 
     BDA/
     |
-    |-- main.R
+    |-- main_data_engineering.R     # Data engineering pipeline (Scripts 00–29)
+    |-- main_data_analysis.R        # Data analysis pipeline (Scripts 30–36)
+    |-- main_machine_learning.R     # Predictive modelling pipeline (Steps 02–08)
     |-- README.md
     |-- .gitignore
     |-- BDA.Rproj
     |
     |-- 01_data/
-    |   |-- raw/
-    |   |-- manual/
-    |   |-- intermediate/
-    |   |-- processed/
-    |   |-- reference/
+    |   |-- raw/                    # not in repository
+    |   |-- manual/                 # not in repository
+    |   |-- intermediate/           # created when the pipeline runs
+    |   |-- processed/              # final analytical Parquet dataset
+    |   |-- reference/              # predictor groups
     |
     |-- 02_code/
-    |   |-- setup/
-    |   |-- ingestion/
-    |   |-- preprocessing/
-    |   |-- processing/
-    |   |-- integration/
+    |   |-- setup/                  # Script 00
+    |   |-- ingestion/              # Scripts 01–06
+    |   |-- preprocessing/          # Scripts 07–15
+    |   |-- processing/             # Scripts 16–28
+    |   |-- integration/            # Script 29
+    |   |-- machine_learning/       # Predictive modelling scripts 02–08
     |
     |-- 03_outputs/
-    |   |-- audit/
-    |   |-- logs/
-    |   |-- figures/
+    |   |-- Group_7_Dashboard.html  # final interactive dashboard
+    |   |-- audit/                  # final integration audit
+    |   |-- logs/                   # created when the pipeline runs
+    |   |-- machine_learning/       # created by the predictive modelling run
     |
     |-- 04_documentation/
-        |-- data_dictionary/
-        |-- references/
+    |   |-- data_dictionary/        # feature dictionary
+    |
+    |-- data_analysis_code/
+        |-- main_member2.R          # Member 2's runner for Scripts 30–36; called by main_data_analysis.R
+        |-- config/
+        |-- scripts/                # Analysis scripts 30–36 and report figures
+        |-- outputs/                # tables, figures, maps, logs, Spark execution plans
+        |-- README.md
 
-The structure represents the local project organization.
-Some source data and generated directories are excluded
-from the GitHub repository.
+Raw data, manually prepared inputs and intermediate files are
+excluded from the GitHub repository. Folders marked "created when
+the pipeline runs" are generated automatically.
 
-## 6. Data Engineering Pipeline
+The three parts use separate script numbering: data engineering
+uses 00–29, data analysis continues with 30–36, and predictive
+modelling uses its own steps 02–08.
+
+## 6. Project Pipelines
+
+The project runs as three pipelines in sequence. Data engineering
+builds the final analytical dataset, which the data analysis and
+predictive modelling pipelines then use independently.
+
+### 6.1 Data Engineering Pipeline (Scripts 00–29)
 
 The data engineering pipeline consists of 30 sequential scripts,
-organized according to their processing responsibilities.
+organized according to their processing responsibilities and
+executed through `main_data_engineering.R`.
 
 | Scripts | Processing Stage |
 |---|---|
@@ -206,6 +229,39 @@ The pipeline includes:
 12. Retrospective and publication-aware disruption feature engineering.
 13. Final Spark SQL integration.
 14. Independent data validation and analytical dataset export.
+
+### 6.2 Data Analysis Pipeline (Scripts 30–36)
+
+The data analysis pipeline consists of seven sequential scripts in
+`data_analysis_code/scripts/`, executed through `main_data_analysis.R`.
+
+| Script | Analysis Stage |
+|---|---|
+| 30 | Environment setup, data understanding, quality validation and analytical populations |
+| 31 | Apache Spark SQL analysis and Spark–R cross-check |
+| 32 | Descriptive, temporal and time-series analysis |
+| 33 | Spatial, spatiotemporal and spatial statistical analysis |
+| 34 | Disruption coverage, descriptive and relationship analysis |
+| 35 | Statistical associations and sensitivity analysis |
+| 36 | Export of results and final validation |
+
+Three additional scripts in the same folder produce the figures used
+in the technical report (`report_figure_*.R`).
+
+### 6.3 Predictive Modelling Pipeline (Steps 02–08)
+
+The predictive modelling pipeline consists of six sequential scripts
+in `02_code/machine_learning/`, executed through
+`main_machine_learning.R`. Steps 03 and 04 share one script.
+
+| Step | Modelling Stage |
+|---|---|
+| 02 | Data inspection, modelling eligibility and predictor screening |
+| 03–04 | Final predictor selection and chronological data preparation |
+| 05 | Multiple Linear Regression: validation on 2025 and refit on 2023–2025 |
+| 06 | XGBoost: chronological validation, parameter selection and final refit |
+| 07 | Final model comparison on the 2026 test period |
+| 08 | Model interpretation and residual diagnostics |
 
 ## 7. Final Analytical Dataset
 
@@ -262,7 +318,7 @@ statistical analysis or predictive models.
 
 ## 8. Member Responsibilities
 
-### Member 1 – Data Engineering
+### Jacqueline Nicole James (Member 1) – Data Engineering
 
 - Multi-source data collection and ingestion.
 - Data cleaning, preprocessing and validation.
@@ -274,7 +330,7 @@ statistical analysis or predictive models.
 - Final analytical dataset preparation.
 - Feature dictionary and integration audit.
 
-### Member 2 – Exploratory and Statistical Analysis
+### Nur Allyssa binti Roslan Sah (Member 2) – Exploratory and Statistical Analysis
 
 - Descriptive and statistical analysis.
 - Temporal ridership analysis.
@@ -283,7 +339,7 @@ statistical analysis or predictive models.
 - Assessment of disruption-ridership associations.
 - Data visualization and dashboard development.
 
-### Member 3 – Predictive Modelling
+### Batrisyia Balqis binti Begurdy (Member 3) – Predictive Modelling
 
 - Feature selection and preparation.
 - Time-based training, validation and testing split.
@@ -430,7 +486,7 @@ for (d in required_dirs) {
   dir.create(d, recursive = TRUE, showWarnings = FALSE)
 }
 
-source("main.R")
+source("main_data_engineering.R")
 ```
 
 Alternatively, execute Scripts 00 through 29 sequentially
@@ -453,7 +509,7 @@ Each processing script depends on outputs generated by earlier
 scripts. Therefore, scripts should be executed in the intended
 pipeline order.
 
-### Option C – Run the Data Analysis (Member 2)
+### Option C – Run the Data Analysis Pipeline
 
 From the project root, with the final analytical dataset in place:
 
@@ -461,17 +517,14 @@ From the project root, with the final analytical dataset in place:
 source("main_data_analysis.R")
 ```
 
-This runs the seven phase scripts in `data_analysis_code/scripts/`
-(30 to 36: validation, Spark SQL, descriptive and temporal analysis,
-spatial and spatiotemporal analysis, disruption analysis, statistics
-and final validation), then the report figures.
-A full run takes about 4 minutes. Results are written to
+This runs Scripts 30–36 (Section 6.2), then the weekly-pattern and
+busiest-station report figures. A full run takes about 4 minutes. Results are written to
 `data_analysis_code/outputs/`.
 See `data_analysis_code/README.md` for details. Spark SQL needs
 Java 17 and, on Windows, `winutils.exe`; without it the Spark step
 is skipped and the rest still runs.
 
-### Option D – Run the Predictive Modelling (Member 3)
+### Option D – Run the Predictive Modelling Pipeline
 
 From the project root, with the final analytical dataset and feature
 dictionary in place:
@@ -480,19 +533,17 @@ dictionary in place:
 source("main_machine_learning.R")
 ```
 
-This runs six sequential R scripts in `machine_learning_code/`
-(02 to 08: data inspection, predictor selection, chronological data
-partitioning, Multiple Linear Regression, XGBoost regression, model
-comparison and interpretation).
+This runs Steps 02–08 in order (Section 6.3).
 
 The predictive modelling pipeline requires the `arrow`, `ggplot2`
 and `xgboost` packages. Both models are evaluated using MAE, RMSE
 and R-squared.
 
-Results are written to `machine_learning_outputs/`, including
+Results are written to `03_outputs/machine_learning/`, including
 trained models, hyperparameter tuning results, prediction results,
 performance comparisons, feature importance, residual diagnostics
-and supporting visualizations.
+and supporting visualizations. Existing results are backed up
+before a new run.
 
 ## 11. Pipeline Outputs
 
@@ -572,6 +623,23 @@ execution plans are stored in:
 
 Additional intermediate datasets and validation audits are
 generated throughout the pipeline.
+
+### Dashboard
+
+    03_outputs/
+    Group_7_Dashboard.html
+
+A self-contained, 12-page interactive dashboard summarising the
+data engineering, data analysis and predictive modelling results.
+All charts, fonts and images are embedded in the file, so it works
+offline. GitHub displays HTML files as code, so download the file
+and open it in a web browser.
+
+### Analysis and Modelling Outputs
+
+Data analysis results are written to `data_analysis_code/outputs/`.
+Predictive modelling results are written to
+`03_outputs/machine_learning/`.
 
 ## 12. Analytical Guidelines
 
@@ -669,11 +737,11 @@ Predictive performance is evaluated using:
 ## 14. Reproducibility and Data Availability
 
 All 30 data engineering scripts were executed successfully
-in sequential order, including final dataset integration,
+in numerical order, including final dataset integration,
 validation and export.
 
-The main.R script provides a centralized entry point for
-executing the data engineering pipeline.
+The `main_data_engineering.R` script provides a centralized
+entry point for executing the data engineering pipeline.
 
 The repository provides the data engineering source code,
 final analytical dataset and supporting documentation.
@@ -692,6 +760,13 @@ The exported analytical Parquet file serves as the
 supported starting point for downstream analysis,
 visualization and predictive modelling.
 
+The data analysis and predictive modelling pipelines can be
+reproduced directly from this repository, because they only need
+the final analytical dataset and supporting files already included.
+The XGBoost model uses a fixed random seed (44103). The Spark SQL
+step of the data analysis requires Java 17 and, on Windows,
+`winutils.exe`.
+
 Online ridership datasets and GTFS feeds may be updated
 over time. Exact reproduction of the submitted dataset
 requires the original source snapshots used during
@@ -701,7 +776,7 @@ project development.
 
 The required manual workbooks and collected disruption JSON
 files are submitted separately in
-`RapidRailAnalytics_Required_Inputs.zip`.
+`RapidRail_Required_Inputs.zip`.
 
 Extract the ZIP into the project root directory to restore
 the required input folder structure before rebuilding the
@@ -718,5 +793,3 @@ AI-assisted code is acknowledged in the relevant script comments.
 **Faculty:** Faculty of Computing and Informatics
 
 **University:** Universiti Malaysia Sabah
-
-EOF~
