@@ -1,7 +1,7 @@
 
 # ============================================================
 # BIG DATA ANALYTICS GROUP PROJECT
-# Script: main.R
+# Script: main_data_engineering.R
 # Purpose: Execute the complete data engineering pipeline
 # AI-assisted (ChatGPT), 6 December 2026
 # ============================================================
