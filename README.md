@@ -471,6 +471,29 @@ See `data_analysis_code/README.md` for details. Spark SQL needs
 Java 17 and, on Windows, `winutils.exe`; without it the Spark step
 is skipped and the rest still runs.
 
+### Option D – Run the Predictive Modelling (Member 3)
+
+From the project root, with the final analytical dataset and feature
+dictionary in place:
+
+```r
+source("main_machine_learning.R")
+```
+
+This runs six sequential R scripts in `machine_learning_code/`
+(02 to 08: data inspection, predictor selection, chronological data
+partitioning, Multiple Linear Regression, XGBoost regression, model
+comparison and interpretation).
+
+The predictive modelling pipeline requires the `arrow`, `ggplot2`
+and `xgboost` packages. Both models are evaluated using MAE, RMSE
+and R-squared.
+
+Results are written to `machine_learning_outputs/`, including
+trained models, hyperparameter tuning results, prediction results,
+performance comparisons, feature importance, residual diagnostics
+and supporting visualizations.
+
 ## 11. Pipeline Outputs
 
 Successful pipeline execution produces the following
