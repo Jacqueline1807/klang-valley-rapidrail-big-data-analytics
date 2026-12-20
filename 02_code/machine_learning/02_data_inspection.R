@@ -22,7 +22,8 @@ if (basename(script_dir) == "machine_learning" && basename(dirname(script_dir)) 
 }
 
 find_input <- function(filename) {
-  paths <- unique(c(file.path(script_dir, "01_data", filename),
+  paths <- unique(c(file.path(script_dir, "01_data", "processed", filename),
+                    file.path(script_dir, "01_data", filename),
                         file.path(script_dir, "04_documentation", "data_dictionary", filename),
                         file.path(script_dir, filename),
                     file.path(script_dir, "data", filename),
